@@ -76,6 +76,7 @@ extra_javascript:
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
   - javascripts/progress.js
   - javascripts/tutor.js
+  - javascripts/explainers.js
 
 extra:
   ai_tutor:
@@ -86,6 +87,17 @@ extra:
 nav:
   - Home: index.md
   - Learning paths: learning-paths.md
+  - Explainers:
+      - explainers/index.md
+      - Compounding and SIPs: explainers/compounding.md
+      - Candlestick anatomy: explainers/candlestick.md
+      - Futures leverage and M2M: explainers/futures-leverage.md
+      - Volatility and price ranges: explainers/volatility-ranges.md
+      - Option Greeks: explainers/option-greeks.md
+      - Option payoff builder: explainers/option-payoff.md
+      - Bond prices and yields: explainers/bond-yield.md
+      - Diversification: explainers/diversification.md
+      - Position sizing simulator: explainers/position-sizing.md
   - AI tutor: ai-tutor.md
   - Modules:
       - "1. Introduction to Stock Markets": modules/01-introduction-to-stock-markets.md

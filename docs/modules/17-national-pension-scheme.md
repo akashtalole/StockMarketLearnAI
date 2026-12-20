@@ -15,6 +15,9 @@ description: "NPS tiers, investment choices, withdrawals, tax rules and how it c
 
 <div class="vt-tutor" data-module="national-pension-scheme" data-title="NPS: National Pension System" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Compounding and SIPs](../explainers/compounding.md)
+
 ## Study notes
 
 !!! warning "Rules change"

@@ -15,6 +15,9 @@ description: "Currency pairs, bullion, energy, metals and agri commodities, elec
 
 <div class="vt-tutor" data-module="commodities-currency-government-securities" data-title="Currency, Commodity, and Government Securities" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Bond prices and yields](../explainers/bond-yield.md)
+
 ## Study notes
 
 ### Currencies

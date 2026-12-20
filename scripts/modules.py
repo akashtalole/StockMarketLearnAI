@@ -43,3 +43,29 @@ VARSITY_MODULE_URL = "https://zerodha.com/varsity/module/{slug}/"
 
 def page_name(num: int, slug: str) -> str:
     return f"{num:02d}-{slug}"
+
+
+# Interactive explainers (docs/explainers/<name>.md) linked from each module page.
+EXPLAINERS = {
+    "compounding": "Compounding and SIPs",
+    "candlestick": "Candlestick anatomy",
+    "futures-leverage": "Futures leverage and M2M",
+    "volatility-ranges": "Volatility and price ranges",
+    "option-greeks": "Option Greeks",
+    "option-payoff": "Option payoff builder",
+    "bond-yield": "Bond prices and yields",
+    "diversification": "Diversification",
+    "position-sizing": "Position sizing simulator",
+}
+MODULE_EXPLAINERS = {
+    "introduction-to-stock-markets": ["compounding"],
+    "technical-analysis": ["candlestick"],
+    "futures-trading": ["futures-leverage"],
+    "option-theory": ["option-greeks", "volatility-ranges", "option-payoff"],
+    "option-strategies": ["option-payoff", "option-greeks"],
+    "commodities-currency-government-securities": ["bond-yield"],
+    "risk-management": ["diversification", "position-sizing"],
+    "trading-systems": ["position-sizing"],
+    "personalfinance": ["compounding", "bond-yield"],
+    "national-pension-scheme": ["compounding"],
+}

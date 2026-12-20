@@ -12,6 +12,7 @@ For every module you'll find:
 
 - **Study notes:** key ideas, formulas and self-check questions, written independently for this site.
 - **A chapter checklist:** every chapter links to the original lesson on Varsity, and you can tick off what you've read. Your progress is saved in your browser.
+- **Visual explainers:** interactive charts that make the trickiest ideas concrete.
 - **Learning paths and a glossary** to help you decide what to read next.
 
 <div class="grid cards" markdown>
@@ -23,6 +24,22 @@ For every module you'll find:
     Choose a path based on your goal: long-term investor, active trader, derivatives trader or personal finance.
 
     [:octicons-arrow-right-24: Learning paths](learning-paths.md)
+
+-   :material-gesture-tap: **See it move**
+
+    ---
+
+    Nine interactive explainers: SIP compounding, candlesticks, futures margin, option payoffs and Greeks, volatility, bonds, diversification and position sizing.
+
+    [:octicons-arrow-right-24: Visual explainers](explainers/index.md)
+
+-   :material-robot: **Ask the AI tutor**
+
+    ---
+
+    Every module has its own AI tutor that can explain, quiz you, make flashcards and work through examples.
+
+    [:octicons-arrow-right-24: AI tutor](ai-tutor.md)
 
 -   :material-book-alphabet: **Lost in jargon?**
 

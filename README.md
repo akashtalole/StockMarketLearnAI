@@ -8,6 +8,7 @@ The site has:
 
 - A page for each of the 17 Varsity modules, with original study notes (key ideas, formulas, self-check questions).
 - A checklist of every chapter, linking to the original lesson on zerodha.com, with progress saved in the browser.
+- **Nine interactive visual explainers** (`docs/explainers/`): SIP compounding, candlestick anatomy, futures leverage and M2M, volatility ranges, option Greeks, an option payoff builder, bond prices and yields, diversification and a position sizing simulator. Vanilla JS and SVG in `docs/javascripts/explainers.js`, no external libraries.
 - Learning paths, a glossary, search, and dark mode.
 - **An AI tutor on every module page.** It's backed by 17 [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents), one per module, and offers free-form Q&A plus one-click *Explain simply*, *Quiz me*, *Flashcards* and *Worked example* (calculations run in Python). See [docs/ai-tutor.md](docs/ai-tutor.md).
 
