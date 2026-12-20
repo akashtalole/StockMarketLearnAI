@@ -1,0 +1,100 @@
+site_name: Varsity Study Companion
+site_description: An unofficial study guide to the free Zerodha Varsity modules on Indian stock markets, trading and personal finance.
+site_url: https://akashtalole.github.io/StockMarketLearnAI/
+repo_url: https://github.com/akashtalole/StockMarketLearnAI
+repo_name: akashtalole/StockMarketLearnAI
+edit_uri: edit/main/docs/
+copyright: >-
+  Study notes &copy; StockMarketLearnAI contributors.
+  Varsity lessons are &copy; Zerodha and are linked, not reproduced.
+  Not investment advice.
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: material/school
+    repo: fontawesome/brands/github
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/progress.js
+
+nav:
+  - Home: index.md
+  - Learning paths: learning-paths.md
+  - Modules:
+      - "1. Introduction to Stock Markets": modules/01-introduction-to-stock-markets.md
+      - "2. Technical Analysis": modules/02-technical-analysis.md
+      - "3. Fundamental Analysis": modules/03-fundamental-analysis.md
+      - "4. Futures Trading": modules/04-futures-trading.md
+      - "5. Options Theory for Professional Trading": modules/05-option-theory.md
+      - "6. Option Strategies": modules/06-option-strategies.md
+      - "7. Markets and Taxation": modules/07-markets-and-taxation.md
+      - "8. Currency, Commodity, and Government Securities": modules/08-commodities-currency-government-securities.md
+      - "9. Risk Management and Trading Psychology": modules/09-risk-management.md
+      - "10. Trading Systems": modules/10-trading-systems.md
+      - "11. Personal Finance – Mutual Funds": modules/11-personalfinance.md
+      - "12. Innerworth – Mind over Markets": modules/12-innerworth.md
+      - "13. Integrated Financial Modelling": modules/13-financial-modelling.md
+      - "14. Personal Finance – Insurance": modules/14-insurance.md
+      - "15. Sector Analysis": modules/15-sector-analysis.md
+      - "16. Social Stock Exchanges (SSEs)": modules/16-social-stock-exchanges-sses.md
+      - "17. NPS: National Pension System": modules/17-national-pension-scheme.md
+  - Glossary: glossary.md
+  - About: about.md

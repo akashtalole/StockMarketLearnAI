@@ -1,0 +1,57 @@
+:root {
+  --vp-accent: #387ed1;
+}
+
+.vp-badge {
+  display: inline-block;
+  margin: 0 0.4rem 0.4rem 0;
+  padding: 0.1rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-default-fg-color);
+}
+
+.vp-summary {
+  margin: 1rem 0;
+}
+
+.vp-bar {
+  display: inline-block;
+  vertical-align: middle;
+  width: 8rem;
+  height: 0.5rem;
+  margin-right: 0.5rem;
+  border-radius: 0.25rem;
+  background: var(--md-default-fg-color--lightest);
+  overflow: hidden;
+}
+
+.vp-summary .vp-bar {
+  width: 14rem;
+}
+
+.vp-bar > span {
+  display: block;
+  height: 100%;
+  background: var(--vp-accent);
+  transition: width 0.2s ease;
+}
+
+.vp-text {
+  font-size: 0.75rem;
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+}
+
+.vp-check {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+  accent-color: var(--vp-accent);
+}
+
+.md-typeset table:not([class]) td:last-child {
+  text-align: center;
+}

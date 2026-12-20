@@ -1,0 +1,3536 @@
+[
+ {
+  "slug": "introduction-to-stock-markets",
+  "url": "https://zerodha.com/varsity/module/introduction-to-stock-markets/",
+  "chapters": [
+   {
+    "title": "The Need to Invest",
+    "url": "https://zerodha.com/varsity/chapter/the-need-to-invest/"
+   },
+   {
+    "title": "Regulators, the guardians of capital markets",
+    "url": "https://zerodha.com/varsity/chapter/regulators/"
+   },
+   {
+    "title": "Market Intermediaries in Stock Markets explained",
+    "url": "https://zerodha.com/varsity/chapter/financial-intermediaries/"
+   },
+   {
+    "title": "The IPO Markets (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/the-ipo-markets-part-1/"
+   },
+   {
+    "title": "The IPO Markets (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/the-ipo-markets-part-2/"
+   },
+   {
+    "title": "The Stock Markets",
+    "url": "https://zerodha.com/varsity/chapter/the-stock-markets/"
+   },
+   {
+    "title": "Stock market index explained: Sensex, Nifty & how they work",
+    "url": "https://zerodha.com/varsity/chapter/the-stock-markets-index/"
+   },
+   {
+    "title": "Commonly Used Jargons",
+    "url": "https://zerodha.com/varsity/chapter/commonly-used-jargons/"
+   },
+   {
+    "title": "The Trading Terminal",
+    "url": "https://zerodha.com/varsity/chapter/the-trading-terminal/"
+   },
+   {
+    "title": "Clearing and Settlement Process",
+    "url": "https://zerodha.com/varsity/chapter/clearing-and-settlement-process/"
+   },
+   {
+    "title": "Corporate actions and impact on stock prices",
+    "url": "https://zerodha.com/varsity/chapter/five-corporate-actions-and-its-impact-on-stock-prices/"
+   },
+   {
+    "title": "Key Events and Their Impact on Markets",
+    "url": "https://zerodha.com/varsity/chapter/key-events-and-their-impact-on-markets/"
+   },
+   {
+    "title": "Getting started",
+    "url": "https://zerodha.com/varsity/chapter/getting-started/"
+   },
+   {
+    "title": "Supplementary note – Rights, OFS, FPO",
+    "url": "https://zerodha.com/varsity/chapter/supplementary-note-ipo-ofs-fpo/"
+   },
+   {
+    "title": "Supplementary note – The 20 market depth or level 3 data",
+    "url": "https://zerodha.com/varsity/chapter/supplementary-note-the-20-market-depth/"
+   }
+  ]
+ },
+ {
+  "slug": "technical-analysis",
+  "url": "https://zerodha.com/varsity/module/technical-analysis/",
+  "chapters": [
+   {
+    "title": "Background",
+    "url": "https://zerodha.com/varsity/chapter/background/"
+   },
+   {
+    "title": "Introducing Technical Analysis",
+    "url": "https://zerodha.com/varsity/chapter/introducing-technical-analysis/"
+   },
+   {
+    "title": "The Chart Types",
+    "url": "https://zerodha.com/varsity/chapter/chart-types/"
+   },
+   {
+    "title": "Getting Started with Candlesticks",
+    "url": "https://zerodha.com/varsity/chapter/getting-started-candlesticks/"
+   },
+   {
+    "title": "Single Candlestick patterns (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-1/"
+   },
+   {
+    "title": "Single Candlestick patterns (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-2/"
+   },
+   {
+    "title": "Single Candlestick patterns (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/single-candlestick-patterns-part-3/"
+   },
+   {
+    "title": "Multiple candlestick patterns (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/multiple-candlestick-patterns-part-1/"
+   },
+   {
+    "title": "Multiple Candlestick Patterns (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/multiple-candlestick-patterns-part-2/"
+   },
+   {
+    "title": "Multiple Candlestick Patterns (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/multiple-candlestick-patterns-part-3/"
+   },
+   {
+    "title": "The Support and Resistance",
+    "url": "https://zerodha.com/varsity/chapter/support-resistance/"
+   },
+   {
+    "title": "Volumes",
+    "url": "https://zerodha.com/varsity/chapter/volumes/"
+   },
+   {
+    "title": "Moving Averages",
+    "url": "https://zerodha.com/varsity/chapter/moving-averages/"
+   },
+   {
+    "title": "Indicators (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/indicators-part-1/"
+   },
+   {
+    "title": "Indicators (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/indicators-part-2/"
+   },
+   {
+    "title": "The Fibonacci Retracements",
+    "url": "https://zerodha.com/varsity/chapter/fibonacci-retracements/"
+   },
+   {
+    "title": "The Dow Theory (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/dow-theory-part-1/"
+   },
+   {
+    "title": "The Dow Theory (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/dow-theory-part-2/"
+   },
+   {
+    "title": "The Finale – Helping you get started",
+    "url": "https://zerodha.com/varsity/chapter/finale-helping-get-started/"
+   },
+   {
+    "title": "Other indicators",
+    "url": "https://zerodha.com/varsity/chapter/supplementary-notes-1/"
+   },
+   {
+    "title": "Interesting features on TradingView",
+    "url": "https://zerodha.com/varsity/chapter/interesting-features-on-tradingview/"
+   },
+   {
+    "title": "The Central Pivot Range",
+    "url": "https://zerodha.com/varsity/chapter/the-central-pivot-range/"
+   }
+  ]
+ },
+ {
+  "slug": "fundamental-analysis",
+  "url": "https://zerodha.com/varsity/module/fundamental-analysis/",
+  "chapters": [
+   {
+    "title": "Introduction to Fundamental Analysis",
+    "url": "https://zerodha.com/varsity/chapter/introduction-fundamental-analysis/"
+   },
+   {
+    "title": "Mindset of an Investor",
+    "url": "https://zerodha.com/varsity/chapter/mindset-investor/"
+   },
+   {
+    "title": "How to Read the Annual Report of a Company",
+    "url": "https://zerodha.com/varsity/chapter/read-annual-report-company/"
+   },
+   {
+    "title": "Understanding the P&L Statement (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/understanding-pl-statement-part1/"
+   },
+   {
+    "title": "Understanding P&L Statement (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/understanding-pl-statement-part2/"
+   },
+   {
+    "title": "Understanding Balance Sheet Statement (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/understanding-balance-sheet-statement-part-1/"
+   },
+   {
+    "title": "Understanding the Balance Sheet Statement (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/understanding-balance-sheet-statement-part-2/"
+   },
+   {
+    "title": "The Cash Flow statement",
+    "url": "https://zerodha.com/varsity/chapter/cash-flow-statement/"
+   },
+   {
+    "title": "The Financial Ratio Analysis (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/financial-ratio-analysis/"
+   },
+   {
+    "title": "The Financial Ratio Analysis (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/financial-ratios-part-2/"
+   },
+   {
+    "title": "The Financial Ratio Analysis (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/financial-ratios-part-3/"
+   },
+   {
+    "title": "The Investment Due Diligence",
+    "url": "https://zerodha.com/varsity/chapter/investment-due-diligence/"
+   },
+   {
+    "title": "Equity Research (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/equity-research-part-1/"
+   },
+   {
+    "title": "DCF Primer",
+    "url": "https://zerodha.com/varsity/chapter/dcf-primer/"
+   },
+   {
+    "title": "Equity Research (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/equity-research-part-2/"
+   },
+   {
+    "title": "The Finale",
+    "url": "https://zerodha.com/varsity/chapter/finale/"
+   }
+  ]
+ },
+ {
+  "slug": "futures-trading",
+  "url": "https://zerodha.com/varsity/module/futures-trading/",
+  "chapters": [
+   {
+    "title": "Background – Forwards Market",
+    "url": "https://zerodha.com/varsity/chapter/background-forwards-market/"
+   },
+   {
+    "title": "Introducing Futures Contract",
+    "url": "https://zerodha.com/varsity/chapter/introducing-futures-contract/"
+   },
+   {
+    "title": "The Futures Trade",
+    "url": "https://zerodha.com/varsity/chapter/futures-trade/"
+   },
+   {
+    "title": "Leverage & Payoff",
+    "url": "https://zerodha.com/varsity/chapter/leverage-payoff/"
+   },
+   {
+    "title": "Margin & M2M",
+    "url": "https://zerodha.com/varsity/chapter/margin-m2m/"
+   },
+   {
+    "title": "Margin Calculator (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/margin-calculator-part-1/"
+   },
+   {
+    "title": "Margin Calculator (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/margin-calculator-part-2/"
+   },
+   {
+    "title": "All about Shorting",
+    "url": "https://zerodha.com/varsity/chapter/shorting/"
+   },
+   {
+    "title": "The Nifty Futures",
+    "url": "https://zerodha.com/varsity/chapter/nifty-futures/"
+   },
+   {
+    "title": "The Futures Pricing",
+    "url": "https://zerodha.com/varsity/chapter/futures-pricing/"
+   },
+   {
+    "title": "Hedging with Futures",
+    "url": "https://zerodha.com/varsity/chapter/hedging-futures/"
+   },
+   {
+    "title": "Open Interest",
+    "url": "https://zerodha.com/varsity/chapter/open-interest/"
+   },
+   {
+    "title": "Quick Note on Physical Settlement",
+    "url": "https://zerodha.com/varsity/chapter/quick-note-on-physical-settlement/"
+   }
+  ]
+ },
+ {
+  "slug": "option-theory",
+  "url": "https://zerodha.com/varsity/module/option-theory/",
+  "chapters": [
+   {
+    "title": "Call Option Basics",
+    "url": "https://zerodha.com/varsity/chapter/call-option-basics/"
+   },
+   {
+    "title": "Basic Option Jargons",
+    "url": "https://zerodha.com/varsity/chapter/basic-option-jargons/"
+   },
+   {
+    "title": "Buying a Call Option",
+    "url": "https://zerodha.com/varsity/chapter/buying-a-call-option/"
+   },
+   {
+    "title": "Selling/Writing a Call Option",
+    "url": "https://zerodha.com/varsity/chapter/sellingwriting-a-call-option/"
+   },
+   {
+    "title": "The Put Option Buying",
+    "url": "https://zerodha.com/varsity/chapter/the-put-option-buying/"
+   },
+   {
+    "title": "The Put Option selling",
+    "url": "https://zerodha.com/varsity/chapter/the-put-option-selling/"
+   },
+   {
+    "title": "Summarizing Call & Put Options",
+    "url": "https://zerodha.com/varsity/chapter/summarizing-call-put-options/"
+   },
+   {
+    "title": "Moneyness of an Option Contract",
+    "url": "https://zerodha.com/varsity/chapter/moneyness-of-an-option-contract/"
+   },
+   {
+    "title": "The Option Greeks (Delta) Part 1",
+    "url": "https://zerodha.com/varsity/chapter/the-option-greeks-delta-part-1/"
+   },
+   {
+    "title": "Delta (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/delta-part-2/"
+   },
+   {
+    "title": "Delta (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/delta-part-3/"
+   },
+   {
+    "title": "Gamma (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/gamma-part-1/"
+   },
+   {
+    "title": "Gamma (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/gamma-part-2/"
+   },
+   {
+    "title": "Theta",
+    "url": "https://zerodha.com/varsity/chapter/theta/"
+   },
+   {
+    "title": "Volatility Basics",
+    "url": "https://zerodha.com/varsity/chapter/understanding-volatility-part-1/"
+   },
+   {
+    "title": "Volatility Calculation (Historical)",
+    "url": "https://zerodha.com/varsity/chapter/volatility-calculation-historical/"
+   },
+   {
+    "title": "Volatility & Normal Distribution",
+    "url": "https://zerodha.com/varsity/chapter/volatility-normal-distribution/"
+   },
+   {
+    "title": "Volatility Applications",
+    "url": "https://zerodha.com/varsity/chapter/volatility-applications/"
+   },
+   {
+    "title": "Vega",
+    "url": "https://zerodha.com/varsity/chapter/vega/"
+   },
+   {
+    "title": "Greek Interactions",
+    "url": "https://zerodha.com/varsity/chapter/greek-interactions/"
+   },
+   {
+    "title": "Greek Calculator",
+    "url": "https://zerodha.com/varsity/chapter/greek-calculator/"
+   },
+   {
+    "title": "Re-introducing Call & Put Options",
+    "url": "https://zerodha.com/varsity/chapter/re-introducing-call-put-options/"
+   },
+   {
+    "title": "Case studies – wrapping it all up!",
+    "url": "https://zerodha.com/varsity/chapter/case-studies-wrapping-it-all-up/"
+   },
+   {
+    "title": "Quick note on Physical Settlement",
+    "url": "https://zerodha.com/varsity/chapter/quick-note-on-physical-settlement-2/"
+   },
+   {
+    "title": "Options M2M and P&L calculation",
+    "url": "https://zerodha.com/varsity/chapter/options-m2m-and-pl/"
+   }
+  ]
+ },
+ {
+  "slug": "option-strategies",
+  "url": "https://zerodha.com/varsity/module/option-strategies/",
+  "chapters": [
+   {
+    "title": "Orientation",
+    "url": "https://zerodha.com/varsity/chapter/orientation/"
+   },
+   {
+    "title": "Bull Call Spread",
+    "url": "https://zerodha.com/varsity/chapter/bull-call-spread/"
+   },
+   {
+    "title": "Bull Put Spread",
+    "url": "https://zerodha.com/varsity/chapter/bull-put-spread/"
+   },
+   {
+    "title": "Call Ratio Back Spread",
+    "url": "https://zerodha.com/varsity/chapter/call-ratio-back-spread/"
+   },
+   {
+    "title": "Bear Call Ladder",
+    "url": "https://zerodha.com/varsity/chapter/bear-call-ladder/"
+   },
+   {
+    "title": "Synthetic Long & Arbitrage",
+    "url": "https://zerodha.com/varsity/chapter/synthetic-long-arbitrage/"
+   },
+   {
+    "title": "Bear Put Spread",
+    "url": "https://zerodha.com/varsity/chapter/bear-put-spread/"
+   },
+   {
+    "title": "Bear Call Spread",
+    "url": "https://zerodha.com/varsity/chapter/bear-call-spread/"
+   },
+   {
+    "title": "Put Ratio Back spread",
+    "url": "https://zerodha.com/varsity/chapter/put-ratio-back-spread/"
+   },
+   {
+    "title": "The Long Straddle",
+    "url": "https://zerodha.com/varsity/chapter/the-long-straddle/"
+   },
+   {
+    "title": "The Short Straddle",
+    "url": "https://zerodha.com/varsity/chapter/the-short-straddle/"
+   },
+   {
+    "title": "The Long & Short Strangle",
+    "url": "https://zerodha.com/varsity/chapter/the-long-short-strangle/"
+   },
+   {
+    "title": "Max Pain & PCR Ratio",
+    "url": "https://zerodha.com/varsity/chapter/max-pain-pcr-ratio/"
+   },
+   {
+    "title": "Iron Condor",
+    "url": "https://zerodha.com/varsity/chapter/iron-condor/"
+   }
+  ]
+ },
+ {
+  "slug": "markets-and-taxation",
+  "url": "https://zerodha.com/varsity/module/markets-and-taxation/",
+  "chapters": [
+   {
+    "title": "Introduction (Setting the Context)",
+    "url": "https://zerodha.com/varsity/chapter/introduction-setting-the-context/"
+   },
+   {
+    "title": "Basics",
+    "url": "https://zerodha.com/varsity/chapter/basics/"
+   },
+   {
+    "title": "Classifying Your Market Activity",
+    "url": "https://zerodha.com/varsity/chapter/classifying-your-market-activity/"
+   },
+   {
+    "title": "Taxation for Investors",
+    "url": "https://zerodha.com/varsity/chapter/taxation-for-investors/"
+   },
+   {
+    "title": "Taxation for Traders",
+    "url": "https://zerodha.com/varsity/chapter/taxation-for-traders/"
+   },
+   {
+    "title": "Turnover, Balance Sheet, and P&L",
+    "url": "https://zerodha.com/varsity/chapter/turnover-balance-sheet-and-pl/"
+   },
+   {
+    "title": "ITR Forms (The Finale)",
+    "url": "https://zerodha.com/varsity/chapter/itr-forms/"
+   },
+   {
+    "title": "Foreign Stocks and Taxation",
+    "url": "https://zerodha.com/varsity/chapter/foreign-stocks-and-taxation/"
+   }
+  ]
+ },
+ {
+  "slug": "commodities-currency-government-securities",
+  "url": "https://zerodha.com/varsity/module/commodities-currency-government-securities/",
+  "chapters": [
+   {
+    "title": "Currency Basics",
+    "url": "https://zerodha.com/varsity/chapter/currency-basics/"
+   },
+   {
+    "title": "Reference Rates & Impact of events",
+    "url": "https://zerodha.com/varsity/chapter/reference-rates-impact-of-events/"
+   },
+   {
+    "title": "Impact of events (Brexit) & Interest Rate Parity",
+    "url": "https://zerodha.com/varsity/chapter/impact-of-events-brexit-interest-rate-parity/"
+   },
+   {
+    "title": "The USD INR Pair (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/the-usd-inr-pair/"
+   },
+   {
+    "title": "The USD INR Pair (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/the-usd-inr-pair-part-2/"
+   },
+   {
+    "title": "EUR, GBP, and JPY",
+    "url": "https://zerodha.com/varsity/chapter/eur-gbp-and-jpy/"
+   },
+   {
+    "title": "Gold (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/gold-part-1/"
+   },
+   {
+    "title": "Gold (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/gold-part-2/"
+   },
+   {
+    "title": "Silver",
+    "url": "https://zerodha.com/varsity/chapter/silver/"
+   },
+   {
+    "title": "Crude Oil (Part 1), digging the past",
+    "url": "https://zerodha.com/varsity/chapter/crude-oil-part-1-digging-the-past/"
+   },
+   {
+    "title": "Crude Oil (Part 2), the crude oil eco system",
+    "url": "https://zerodha.com/varsity/chapter/crude-oil-part-2-the-crude-oil-eco-system/"
+   },
+   {
+    "title": "Crude Oil (Part 3), the crude oil contract",
+    "url": "https://zerodha.com/varsity/chapter/crude-oil-part-3-the-crude-oil-contract/"
+   },
+   {
+    "title": "Copper & Aluminium",
+    "url": "https://zerodha.com/varsity/chapter/copper-aluminium/"
+   },
+   {
+    "title": "Lead & Nickel",
+    "url": "https://zerodha.com/varsity/chapter/lead-nickel/"
+   },
+   {
+    "title": "Cardamom & Mentha Oil",
+    "url": "https://zerodha.com/varsity/chapter/cardamom-mentha-oil/"
+   },
+   {
+    "title": "Natural Gas",
+    "url": "https://zerodha.com/varsity/chapter/natural-gas/"
+   },
+   {
+    "title": "Commodity Options",
+    "url": "https://zerodha.com/varsity/chapter/commodity-options/"
+   },
+   {
+    "title": "Cross Currency Pairs",
+    "url": "https://zerodha.com/varsity/chapter/cross-currency-pairs/"
+   },
+   {
+    "title": "Government Securities",
+    "url": "https://zerodha.com/varsity/chapter/government-securities/"
+   },
+   {
+    "title": "Electricity Derivatives",
+    "url": "https://zerodha.com/varsity/chapter/electricity-derivatives/"
+   }
+  ]
+ },
+ {
+  "slug": "risk-management",
+  "url": "https://zerodha.com/varsity/module/risk-management/",
+  "chapters": [
+   {
+    "title": "Orientation note",
+    "url": "https://zerodha.com/varsity/chapter/orientation-note/"
+   },
+   {
+    "title": "Risk (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/risk-part-1/"
+   },
+   {
+    "title": "Risk (Part 2) – Variance & Covariance",
+    "url": "https://zerodha.com/varsity/chapter/risk-part-2-variance-covariance/"
+   },
+   {
+    "title": "Risk (Part 3) – Variance & Covariance Matrix",
+    "url": "https://zerodha.com/varsity/chapter/risk-part-3-_variance-covariance-matrix/"
+   },
+   {
+    "title": "Risk (Part 4) – Correlation Matrix & Portfolio Variance",
+    "url": "https://zerodha.com/varsity/chapter/risk-part-4-correlation-matrix-portfolio-variance/"
+   },
+   {
+    "title": "Equity Curve",
+    "url": "https://zerodha.com/varsity/chapter/equity-curve/"
+   },
+   {
+    "title": "Expected Returns",
+    "url": "https://zerodha.com/varsity/chapter/expected-returns/"
+   },
+   {
+    "title": "Portfolio Optimization (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/port-opt/"
+   },
+   {
+    "title": "Portfolio Optimization (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/po2/"
+   },
+   {
+    "title": "Value at Risk",
+    "url": "https://zerodha.com/varsity/chapter/var/"
+   },
+   {
+    "title": "Position Sizing for active trader",
+    "url": "https://zerodha.com/varsity/chapter/position-sizing/"
+   },
+   {
+    "title": "Position Sizing for active traders (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/position-sizing-active-traders-part-2/"
+   },
+   {
+    "title": "Position Sizing for active traders (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/position-sizing-active-traders-part-3/"
+   },
+   {
+    "title": "Kelly’s Criterion",
+    "url": "https://zerodha.com/varsity/chapter/kellys-criterion/"
+   },
+   {
+    "title": "Trading Biases",
+    "url": "https://zerodha.com/varsity/chapter/trading-biases/"
+   },
+   {
+    "title": "Trading Biases (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/tradingbiases-p2/"
+   }
+  ]
+ },
+ {
+  "slug": "trading-systems",
+  "url": "https://zerodha.com/varsity/module/trading-systems/",
+  "chapters": [
+   {
+    "title": "What to expect?",
+    "url": "https://zerodha.com/varsity/chapter/what-to-expect/"
+   },
+   {
+    "title": "Pair Trading logic",
+    "url": "https://zerodha.com/varsity/chapter/pair-trading-basics/"
+   },
+   {
+    "title": "Pair Trading, Method 1, Chapter 1 (PTM1, C1) -Tracking Pairs",
+    "url": "https://zerodha.com/varsity/chapter/tracking-pairs/"
+   },
+   {
+    "title": "PTM1, C2 – Pair stats",
+    "url": "https://zerodha.com/varsity/chapter/pair-stats/"
+   },
+   {
+    "title": "PTM1, C3 – Pre trade setup",
+    "url": "https://zerodha.com/varsity/chapter/pre-trade-setup/"
+   },
+   {
+    "title": "PTM1, C4 – The Density Curve",
+    "url": "https://zerodha.com/varsity/chapter/the-density-curve/"
+   },
+   {
+    "title": "PTM1,C5 – The Pair Trade",
+    "url": "https://zerodha.com/varsity/chapter/the-pair-trade/"
+   },
+   {
+    "title": "Pair trade Method 2, Chapter 1 (PTM2, C1) – Straight line Equation",
+    "url": "https://zerodha.com/varsity/chapter/straight-line-equation/"
+   },
+   {
+    "title": "PTM2, C2 – Linear Regression",
+    "url": "https://zerodha.com/varsity/chapter/linear-regression/"
+   },
+   {
+    "title": "PTM2, C3 – The Error Ratio",
+    "url": "https://zerodha.com/varsity/chapter/the-error-ratio/"
+   },
+   {
+    "title": "PTM2, C4 – The ADF test",
+    "url": "https://zerodha.com/varsity/chapter/the-adf-test/"
+   },
+   {
+    "title": "Trade Identification",
+    "url": "https://zerodha.com/varsity/chapter/trade-identification/"
+   },
+   {
+    "title": "Live Example -1",
+    "url": "https://zerodha.com/varsity/chapter/live-example/"
+   },
+   {
+    "title": "Live Example – 2",
+    "url": "https://zerodha.com/varsity/chapter/live-example-2/"
+   },
+   {
+    "title": "Calendar Spreads",
+    "url": "https://zerodha.com/varsity/chapter/calendar-spreads/"
+   },
+   {
+    "title": "Momentum Portfolios",
+    "url": "https://zerodha.com/varsity/chapter/momentum-portfolios/"
+   }
+  ]
+ },
+ {
+  "slug": "personalfinance",
+  "url": "https://zerodha.com/varsity/module/personalfinance/",
+  "chapters": [
+   {
+    "title": "Background and Orientation",
+    "url": "https://zerodha.com/varsity/chapter/background-and-orientation/"
+   },
+   {
+    "title": "Personal Finance Math (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/personal-finance-math-part-1/"
+   },
+   {
+    "title": "Personal Finance Math (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/personal-finance-math-part-2/"
+   },
+   {
+    "title": "The retirement problem (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/the-retirement-problem-part-1/"
+   },
+   {
+    "title": "The retirement problem (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/the-retirement-problem-part-2/"
+   },
+   {
+    "title": "Introduction to Mutual Funds",
+    "url": "https://zerodha.com/varsity/chapter/introduction-to-mutual-funds/"
+   },
+   {
+    "title": "Concept of fund & NAV",
+    "url": "https://zerodha.com/varsity/chapter/concept-of-fund-nav/"
+   },
+   {
+    "title": "The mutual fund fact-sheet",
+    "url": "https://zerodha.com/varsity/chapter/the-mutual-fund-fact-sheet/"
+   },
+   {
+    "title": "The Equity scheme (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/the-equity-scheme-part-1/"
+   },
+   {
+    "title": "Equity Scheme (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/equity-scheme-part-2/"
+   },
+   {
+    "title": "The Debt funds (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/the-debt-funds-part-1/"
+   },
+   {
+    "title": "The Debt funds (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/the-debt-funds-part-2/"
+   },
+   {
+    "title": "The Debt funds (Part 3)",
+    "url": "https://zerodha.com/varsity/chapter/the-debt-funds-part-3/"
+   },
+   {
+    "title": "The Debt Funds (Part 4)",
+    "url": "https://zerodha.com/varsity/chapter/the-debt-funds-part-4/"
+   },
+   {
+    "title": "Investing in Bonds",
+    "url": "https://zerodha.com/varsity/chapter/investing-in-bonds/"
+   },
+   {
+    "title": "Index Funds",
+    "url": "https://zerodha.com/varsity/chapter/introduction-to-index-funds/"
+   },
+   {
+    "title": "Arbitrage Funds",
+    "url": "https://zerodha.com/varsity/chapter/arbitrage-funds/"
+   },
+   {
+    "title": "Measuring Mutual fund Returns",
+    "url": "https://zerodha.com/varsity/chapter/measuring-mutual-fund-returns/"
+   },
+   {
+    "title": "Rolling Returns",
+    "url": "https://zerodha.com/varsity/chapter/rolling-returns/"
+   },
+   {
+    "title": "Mutual fund Expense Ratio, Direct, and Regular plans",
+    "url": "https://zerodha.com/varsity/chapter/mutual-fund-expense-ratio-direct-and-regular-plans/"
+   },
+   {
+    "title": "Mutual Benchmarking",
+    "url": "https://zerodha.com/varsity/chapter/mutual-benchmarking/"
+   },
+   {
+    "title": "Mutual Fund Beta, SD, and Sharpe Ratio",
+    "url": "https://zerodha.com/varsity/chapter/mutual-fund-risk-metrics/"
+   },
+   {
+    "title": "Sortino and the Capture Ratios",
+    "url": "https://zerodha.com/varsity/chapter/sortino-and-the-capture-ratios/"
+   },
+   {
+    "title": "How to analyse an Equity Mutual fund?",
+    "url": "https://zerodha.com/varsity/chapter/how-to-analyse-an-equity-mutual-fund/"
+   },
+   {
+    "title": "How to analyze a debt mutual fund?",
+    "url": "https://zerodha.com/varsity/chapter/how-to-analyze-a-debt-mutual-fund/"
+   },
+   {
+    "title": "The Mutual Fund Portfolio",
+    "url": "https://zerodha.com/varsity/chapter/the-mutual-fund-portfolio/"
+   },
+   {
+    "title": "Smart-beta funds",
+    "url": "https://zerodha.com/varsity/chapter/smart-beta-funds/"
+   },
+   {
+    "title": "Asset Allocation, An Introduction",
+    "url": "https://zerodha.com/varsity/chapter/asset-allocation-an-introduction/"
+   },
+   {
+    "title": "Exchange-traded funds (ETF)",
+    "url": "https://zerodha.com/varsity/chapter/exchange-traded-funds-etf/"
+   },
+   {
+    "title": "Basics of Macro Economics",
+    "url": "https://zerodha.com/varsity/chapter/basics-of-macro-economics/"
+   },
+   {
+    "title": "Personal finance review (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/personal-finance-review-part-1/"
+   },
+   {
+    "title": "Personal finance review (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/personal-finance-review-part-2/"
+   },
+   {
+    "title": "Know your fund",
+    "url": "https://zerodha.com/varsity/chapter/know-your-fund/"
+   }
+  ]
+ },
+ {
+  "slug": "innerworth",
+  "url": "https://zerodha.com/varsity/module/innerworth/",
+  "chapters": [
+   {
+    "title": "Introducing ‘Innerworth – Mind over markets’",
+    "url": "https://zerodha.com/varsity/chapter/introducing-innerworth-mind-over-markets/"
+   },
+   {
+    "title": "Accurate Perceptions of Loss and Risk Aversion",
+    "url": "https://zerodha.com/varsity/chapter/accurate-perceptions-of-loss-and-risk-aversion/"
+   },
+   {
+    "title": "Accepting Criticism",
+    "url": "https://zerodha.com/varsity/chapter/accepting-criticism/"
+   },
+   {
+    "title": "Trading Capital: Size Matters",
+    "url": "https://zerodha.com/varsity/chapter/trading-capital-size-matters/"
+   },
+   {
+    "title": "Action Oriented and Winning",
+    "url": "https://zerodha.com/varsity/chapter/action-oriented-and-winning/"
+   },
+   {
+    "title": "Focus on the Action, Not the Prize",
+    "url": "https://zerodha.com/varsity/chapter/focus-on-the-action-not-the-prize/"
+   },
+   {
+    "title": "Detailed Action Plans: A Precursor For Trading Success",
+    "url": "https://zerodha.com/varsity/chapter/detailed-action-plans-a-precursor-for-trading-success/"
+   },
+   {
+    "title": "A Trading Fable",
+    "url": "https://zerodha.com/varsity/chapter/a-trading-fable/"
+   },
+   {
+    "title": "It’s Easier to Face Fear than Avoid It",
+    "url": "https://zerodha.com/varsity/chapter/its-easier-to-face-fear-than-avoid-it/"
+   },
+   {
+    "title": "Regret: A Powerful Emotion You Must Face",
+    "url": "https://zerodha.com/varsity/chapter/regret-a-powerful-emotion-you-must-face/"
+   },
+   {
+    "title": "The Unconscious Drive to Fail",
+    "url": "https://zerodha.com/varsity/chapter/the-unconscious-drive-to-fail/"
+   },
+   {
+    "title": "False Consensus Effects",
+    "url": "https://zerodha.com/varsity/chapter/false-consensus-effects/"
+   },
+   {
+    "title": "Making Sense of it All",
+    "url": "https://zerodha.com/varsity/chapter/making-sense-of-it-all/"
+   },
+   {
+    "title": "Fear of a Sudden Turn of Events",
+    "url": "https://zerodha.com/varsity/chapter/fear-of-a-sudden-turn-of-events/"
+   },
+   {
+    "title": "Refuting Core Beliefs: A Remedy for the Fear of Failure",
+    "url": "https://zerodha.com/varsity/chapter/refuting-core-beliefs-a-remedy-for-the-fear-of-failure/"
+   },
+   {
+    "title": "Paralyzed by a Fear of Failure",
+    "url": "https://zerodha.com/varsity/chapter/paralyzed-by-a-fear-of-failure/"
+   },
+   {
+    "title": "Getting Worked Up For Nothing",
+    "url": "https://zerodha.com/varsity/chapter/getting-worked-up-for-nothing/"
+   },
+   {
+    "title": "Loss is Feedback, Not Failure",
+    "url": "https://zerodha.com/varsity/chapter/loss-is-feedback-not-failure/"
+   },
+   {
+    "title": "First in Line and Ready for Action",
+    "url": "https://zerodha.com/varsity/chapter/first-in-line-and-ready-for-action/"
+   },
+   {
+    "title": "The Flexible Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-flexible-trader/"
+   },
+   {
+    "title": "Flexible and Open to Possibilities",
+    "url": "https://zerodha.com/varsity/chapter/flexible-and-open-to-possibilities/"
+   },
+   {
+    "title": "The Flexible and Disciplined Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-flexible-and-disciplined-trader/"
+   },
+   {
+    "title": "Be Flexible Enough to Stand Aside",
+    "url": "https://zerodha.com/varsity/chapter/be-flexible-enough-to-stand-aside/"
+   },
+   {
+    "title": "Peak Performance Trading",
+    "url": "https://zerodha.com/varsity/chapter/peak-performance-trading/"
+   },
+   {
+    "title": "The Fly and the Tree",
+    "url": "https://zerodha.com/varsity/chapter/the-fly-and-the-tree/"
+   },
+   {
+    "title": "Focused on the Trade",
+    "url": "https://zerodha.com/varsity/chapter/focused-on-the-trade/"
+   },
+   {
+    "title": "Concentrate On the Trade",
+    "url": "https://zerodha.com/varsity/chapter/concentrate-on-the-trade/"
+   },
+   {
+    "title": "Focusing on the Positive",
+    "url": "https://zerodha.com/varsity/chapter/focusing-on-the-positive/"
+   },
+   {
+    "title": "Knowing when to Fold",
+    "url": "https://zerodha.com/varsity/chapter/knowing-when-to-fold/"
+   },
+   {
+    "title": "Following your Passion",
+    "url": "https://zerodha.com/varsity/chapter/following-your-passion/"
+   },
+   {
+    "title": "Forward Thinking",
+    "url": "https://zerodha.com/varsity/chapter/forward-thinking/"
+   },
+   {
+    "title": "The Right Frame of Reference",
+    "url": "https://zerodha.com/varsity/chapter/the-right-frame-of-reference/"
+   },
+   {
+    "title": "Trading offers Freedom",
+    "url": "https://zerodha.com/varsity/chapter/trading-offers-freedom/"
+   },
+   {
+    "title": "Free and Easy Trading",
+    "url": "https://zerodha.com/varsity/chapter/free-and-easy-trading/"
+   },
+   {
+    "title": "Free Up Psychological Energy by Relieving Stress",
+    "url": "https://zerodha.com/varsity/chapter/free-up-psychological-energy-by-relieving-stress/"
+   },
+   {
+    "title": "Organize your Workspace and Relieve Stress",
+    "url": "https://zerodha.com/varsity/chapter/organize-your-workspace-and-relieve-stress/"
+   },
+   {
+    "title": "Market Frustration: Stay Calm; It’s not Personal",
+    "url": "https://zerodha.com/varsity/chapter/market-frustration-stay-calm-its-not-personal/"
+   },
+   {
+    "title": "Building Up Frustration Tolerance",
+    "url": "https://zerodha.com/varsity/chapter/building-up-frustration-tolerance/"
+   },
+   {
+    "title": "Fear of Success: Is it relevant for Traders?",
+    "url": "https://zerodha.com/varsity/chapter/fear-of-success-is-it-relevant-for-traders/"
+   },
+   {
+    "title": "Take Responsibility and Take Control",
+    "url": "https://zerodha.com/varsity/chapter/take-responsibility-and-take-control/"
+   },
+   {
+    "title": "The Mindset of a Professional Gambler",
+    "url": "https://zerodha.com/varsity/chapter/the-mindset-of-a-professional-gambler/"
+   },
+   {
+    "title": "Closing the Gap",
+    "url": "https://zerodha.com/varsity/chapter/closing-the-gap/"
+   },
+   {
+    "title": "Developing New Trading Ideas",
+    "url": "https://zerodha.com/varsity/chapter/developing-new-trading-ideas/"
+   },
+   {
+    "title": "Back On the Right Course",
+    "url": "https://zerodha.com/varsity/chapter/back-on-the-right-course/"
+   },
+   {
+    "title": "Take Credit for Your Efforts",
+    "url": "https://zerodha.com/varsity/chapter/take-credit-for-your-efforts/"
+   },
+   {
+    "title": "Getting Ready to Trade",
+    "url": "https://zerodha.com/varsity/chapter/getting-ready-to-trade/"
+   },
+   {
+    "title": "Realistic Optimism Keeps You Grounded",
+    "url": "https://zerodha.com/varsity/chapter/realistic-optimism-keeps-you-grounded/"
+   },
+   {
+    "title": "Don’t Forget to Take a Break",
+    "url": "https://zerodha.com/varsity/chapter/dont-forget-to-take-a-break/"
+   },
+   {
+    "title": "They Say it Couldn’t be Done",
+    "url": "https://zerodha.com/varsity/chapter/they-say-it-couldnt-be-done/"
+   },
+   {
+    "title": "Waiting for the Payoff",
+    "url": "https://zerodha.com/varsity/chapter/waiting-for-the-payoff/"
+   },
+   {
+    "title": "Modest and Realistic Goals",
+    "url": "https://zerodha.com/varsity/chapter/modest-and-realistic-goals/"
+   },
+   {
+    "title": "Clear and Specific Goals",
+    "url": "https://zerodha.com/varsity/chapter/clear-and-specific-goals/"
+   },
+   {
+    "title": "Setting Goals for the New Year",
+    "url": "https://zerodha.com/varsity/chapter/setting-goals-for-the-new-year/"
+   },
+   {
+    "title": "Goal Setting Enhances Motivation",
+    "url": "https://zerodha.com/varsity/chapter/goal-setting-enhances-motivation/"
+   },
+   {
+    "title": "Go For It",
+    "url": "https://zerodha.com/varsity/chapter/go-for-it/"
+   },
+   {
+    "title": "The Golden Mean: Real Trading Phenomenon or Just Wishful Thinking?",
+    "url": "https://zerodha.com/varsity/chapter/the-golden-mean-real-trading-phenomenon-or-just-wishful-thinking/"
+   },
+   {
+    "title": "Putting Up a Good Fight",
+    "url": "https://zerodha.com/varsity/chapter/putting-up-a-good-fight/"
+   },
+   {
+    "title": "A Good Mood Is More Important Than You Think",
+    "url": "https://zerodha.com/varsity/chapter/a-good-mood-is-more-important-than-you-think/"
+   },
+   {
+    "title": "The Dynamics of Greed",
+    "url": "https://zerodha.com/varsity/chapter/the-dynamics-of-greed/"
+   },
+   {
+    "title": "Don’t Be a Grinch: Relax and Seek Out Balance",
+    "url": "https://zerodha.com/varsity/chapter/dont-be-a-grinch-relax-and-seek-out-balance/"
+   },
+   {
+    "title": "Grounded and Objective",
+    "url": "https://zerodha.com/varsity/chapter/grounded-and-objective/"
+   },
+   {
+    "title": "A Guidebook for Work Productivity",
+    "url": "https://zerodha.com/varsity/chapter/a-guidebook-for-work-productivity/"
+   },
+   {
+    "title": "Conquering Guilt and Moving Forward",
+    "url": "https://zerodha.com/varsity/chapter/conquering-guilt-and-moving-forward/"
+   },
+   {
+    "title": "Working Through Guilt and Moving On",
+    "url": "https://zerodha.com/varsity/chapter/working-through-guilt-and-moving-on/"
+   },
+   {
+    "title": "Guilt: Protection Or Distraction",
+    "url": "https://zerodha.com/varsity/chapter/guilt-protection-or-distraction/"
+   },
+   {
+    "title": "Going With Your Gut",
+    "url": "https://zerodha.com/varsity/chapter/going-with-your-gut/"
+   },
+   {
+    "title": "Cold, Hard Facts: Look Honestly and Make Adjustments",
+    "url": "https://zerodha.com/varsity/chapter/cold-hard-facts-look-honestly-and-make-adjustments/"
+   },
+   {
+    "title": "A Good Hard Look at the Facts",
+    "url": "https://zerodha.com/varsity/chapter/a-good-hard-look-at-the-facts/"
+   },
+   {
+    "title": "Commitment to Trading: Why It’s So Difficult",
+    "url": "https://zerodha.com/varsity/chapter/commitment-to-trading-why-its-so-difficult/"
+   },
+   {
+    "title": "Head-and-Shoulders Pattern is a Psychological Map",
+    "url": "https://zerodha.com/varsity/chapter/head-and-shoulders-pattern-is-a-psychological-map/"
+   },
+   {
+    "title": "A Healthy Approach to Trading Success",
+    "url": "https://zerodha.com/varsity/chapter/a-healthy-approach-to-trading-success/"
+   },
+   {
+    "title": "Having, Doing, and Being: Which State of Mind Drives You?",
+    "url": "https://zerodha.com/varsity/chapter/having-doing-and-being-which-state-of-mind-drives-you/"
+   },
+   {
+    "title": "The Conscious Member of the Herd",
+    "url": "https://zerodha.com/varsity/chapter/you-may-be-giving-into-a-natural-inclination-to-follow-the-crowd-it-may-seem-routine-but-if-you-arent-fully-conscious-of-your-actions-you-may-find-yourself-giving-back-profits/"
+   },
+   {
+    "title": "The Herd Mentality",
+    "url": "https://zerodha.com/varsity/chapter/the-herd-mentality/"
+   },
+   {
+    "title": "Pulling the Trigger Decisively",
+    "url": "https://zerodha.com/varsity/chapter/pulling-the-trigger-decisively/"
+   },
+   {
+    "title": "Hesitation: A Plethora of Reasons",
+    "url": "https://zerodha.com/varsity/chapter/hesitation-a-plethora-of-reasons/"
+   },
+   {
+    "title": "Trading in a Higher Psychological Sphere",
+    "url": "https://zerodha.com/varsity/chapter/trading-in-a-higher-psychological-sphere/"
+   },
+   {
+    "title": "The Highly Motivated Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-highly-motivated-trader/"
+   },
+   {
+    "title": "Everything Seems Obvious In Hindsight",
+    "url": "https://zerodha.com/varsity/chapter/everything-seems-obvious-in-hindsight/"
+   },
+   {
+    "title": "The Benefits of Hindsight",
+    "url": "https://zerodha.com/varsity/chapter/the-benefits-of-hindsight/"
+   },
+   {
+    "title": "The Future Is Never Certain",
+    "url": "https://zerodha.com/varsity/chapter/the-future-is-never-certain/"
+   },
+   {
+    "title": "Using the Success History Search To Cultivate a Winning Attitude",
+    "url": "https://zerodha.com/varsity/chapter/using-the-success-history-search-to-cultivate-a-winning-attitude/"
+   },
+   {
+    "title": "Don’t Dig the Hole Deeper",
+    "url": "https://zerodha.com/varsity/chapter/dont-dig-the-hole-deeper/"
+   },
+   {
+    "title": "Trading From Home: Avoiding the Traps",
+    "url": "https://zerodha.com/varsity/chapter/trading-from-home-avoiding-the-traps/"
+   },
+   {
+    "title": "High Hopes",
+    "url": "https://zerodha.com/varsity/chapter/high-hopes/"
+   },
+   {
+    "title": "Next Time You Get a Hot Tip…Beware",
+    "url": "https://zerodha.com/varsity/chapter/next-time-you-get-a-hot-tipbeware/"
+   },
+   {
+    "title": "It’s How You Play the Game That Matters",
+    "url": "https://zerodha.com/varsity/chapter/its-how-you-play-the-game-that-matters/"
+   },
+   {
+    "title": "A Humble and Modest Approach",
+    "url": "https://zerodha.com/varsity/chapter/a-humble-and-modest-approach/"
+   },
+   {
+    "title": "Winning Traders Are Humble",
+    "url": "https://zerodha.com/varsity/chapter/winning-traders-are-humble/"
+   },
+   {
+    "title": "The Humble Trader is the Winning Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-humble-trader-is-the-winning-trader/"
+   },
+   {
+    "title": "Humility",
+    "url": "https://zerodha.com/varsity/chapter/humility/"
+   },
+   {
+    "title": "Striving for an Ideal: Art or Science?",
+    "url": "https://zerodha.com/varsity/chapter/striving-for-an-ideal-art-or-science/"
+   },
+   {
+    "title": "Idealism: Dare to Dream",
+    "url": "https://zerodha.com/varsity/chapter/idealism-dare-to-dream/"
+   },
+   {
+    "title": "Striving for Ideals",
+    "url": "https://zerodha.com/varsity/chapter/striving-for-ideals/"
+   },
+   {
+    "title": "How Much Are You Making?",
+    "url": "https://zerodha.com/varsity/chapter/how-much-are-you-making/"
+   },
+   {
+    "title": "Intuition: It May Be Illogical But It’s A Trader’s Most Valuable Asset",
+    "url": "https://zerodha.com/varsity/chapter/intuition-it-may-be-illogical-but-its-a-traders-most-valuable-asset/"
+   },
+   {
+    "title": "The Power of Positive Imagery",
+    "url": "https://zerodha.com/varsity/chapter/the-power-of-positive-imagery/"
+   },
+   {
+    "title": "It’s Not Personal",
+    "url": "https://zerodha.com/varsity/chapter/its-not-personal/"
+   },
+   {
+    "title": "Acting On Impulse",
+    "url": "https://zerodha.com/varsity/chapter/acting-on-impulse/"
+   },
+   {
+    "title": "Controlling Your Impulses",
+    "url": "https://zerodha.com/varsity/chapter/controlling-your-impulses/"
+   },
+   {
+    "title": "Impulsive Trading: Possible Causes and Cures",
+    "url": "https://zerodha.com/varsity/chapter/impulsive-trading-possible-causes-and-cures/"
+   },
+   {
+    "title": "Impulse Control Strategies",
+    "url": "https://zerodha.com/varsity/chapter/impulse-control-strategies/"
+   },
+   {
+    "title": "Impulse Buys",
+    "url": "https://zerodha.com/varsity/chapter/impulse-buys/"
+   },
+   {
+    "title": "Facing Temptation With Discipline",
+    "url": "https://zerodha.com/varsity/chapter/facing-temptation-with-discipline/"
+   },
+   {
+    "title": "Increasing the Odds of Success",
+    "url": "https://zerodha.com/varsity/chapter/increasing-the-odds-of-success/"
+   },
+   {
+    "title": "The Independent Minded Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-independent-minded-trader/"
+   },
+   {
+    "title": "The Independent and Confident Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-independent-and-confident-trader/"
+   },
+   {
+    "title": "Independent Minded and Carefree",
+    "url": "https://zerodha.com/varsity/chapter/independent-minded-and-carefree/"
+   },
+   {
+    "title": "Striving for Independence",
+    "url": "https://zerodha.com/varsity/chapter/striving-for-independence/"
+   },
+   {
+    "title": "Information Anxiety",
+    "url": "https://zerodha.com/varsity/chapter/information-anxiety/"
+   },
+   {
+    "title": "In the Mood",
+    "url": "https://zerodha.com/varsity/chapter/in-the-mood/"
+   },
+   {
+    "title": "Discovering Your Inner-worth",
+    "url": "https://zerodha.com/varsity/chapter/discovering-your-inner-worth/"
+   },
+   {
+    "title": "Looking Inward For Your Mental Edge",
+    "url": "https://zerodha.com/varsity/chapter/looking-inward-for-your-mental-edge/"
+   },
+   {
+    "title": "Mastering the Inner-game",
+    "url": "https://zerodha.com/varsity/chapter/mastering-the-inner-game/"
+   },
+   {
+    "title": "Appreciating Your Inner-worth",
+    "url": "https://zerodha.com/varsity/chapter/appreciating-your-inner-worth/"
+   },
+   {
+    "title": "Putting the Trade in the Right Perspective",
+    "url": "https://zerodha.com/varsity/chapter/putting-the-trade-in-the-right-perspective/"
+   },
+   {
+    "title": "Insufficient Justification",
+    "url": "https://zerodha.com/varsity/chapter/insufficient-justification/"
+   },
+   {
+    "title": "Stay in the Moment",
+    "url": "https://zerodha.com/varsity/chapter/stay-in-the-moment/"
+   },
+   {
+    "title": "Buy on Weakness, Sell on Strength: An Example of a Contrary Approach",
+    "url": "https://zerodha.com/varsity/chapter/buy-on-weakness-sell-on-strength-an-example-of-a-contrary-approach/"
+   },
+   {
+    "title": "The Intuitive Mind",
+    "url": "https://zerodha.com/varsity/chapter/the-intuitive-mind/"
+   },
+   {
+    "title": "Trusting Your Intuition",
+    "url": "https://zerodha.com/varsity/chapter/trusting-your-intuition/"
+   },
+   {
+    "title": "Trusting Your Intuition Part 2",
+    "url": "https://zerodha.com/varsity/chapter/trusting-your-intuition-part-2/"
+   },
+   {
+    "title": "Using Your Intuition",
+    "url": "https://zerodha.com/varsity/chapter/using-your-intuition/"
+   },
+   {
+    "title": "The Intuitive Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-intuitive-trader/"
+   },
+   {
+    "title": "When Intuition Fails",
+    "url": "https://zerodha.com/varsity/chapter/when-intuition-fails/"
+   },
+   {
+    "title": "Investing in Yourself",
+    "url": "https://zerodha.com/varsity/chapter/investing-in-yourself/"
+   },
+   {
+    "title": "Getting the Job Done",
+    "url": "https://zerodha.com/varsity/chapter/getting-the-job-done/"
+   },
+   {
+    "title": "An Action-Oriented Approach",
+    "url": "https://zerodha.com/varsity/chapter/an-action-oriented-approach/"
+   },
+   {
+    "title": "Be Adaptive",
+    "url": "https://zerodha.com/varsity/chapter/be-adaptive/"
+   },
+   {
+    "title": "Addicted to Trading",
+    "url": "https://zerodha.com/varsity/chapter/addicted-to-trading/"
+   },
+   {
+    "title": "Transformed Through Adversity",
+    "url": "https://zerodha.com/varsity/chapter/transformed-through-adversity/"
+   },
+   {
+    "title": "Affirm To Win",
+    "url": "https://zerodha.com/varsity/chapter/affirm-to-win/"
+   },
+   {
+    "title": "What Is a Good Company?",
+    "url": "https://zerodha.com/varsity/chapter/what-is-a-good-company/"
+   },
+   {
+    "title": "All By Myself and Loving It",
+    "url": "https://zerodha.com/varsity/chapter/all-by-myself-and-loving-it/"
+   },
+   {
+    "title": "You Don’t Need To Be Perfect To Win",
+    "url": "https://zerodha.com/varsity/chapter/you-dont-need-to-be-perfect-to-win/"
+   },
+   {
+    "title": "Alternative Rewards: A Way to Keep Trading During Setbacks",
+    "url": "https://zerodha.com/varsity/chapter/alternative-rewards-a-way-to-keep-trading-during-setbacks/"
+   },
+   {
+    "title": "Driving Ambition",
+    "url": "https://zerodha.com/varsity/chapter/driving-ambition/"
+   },
+   {
+    "title": "A Must Trade: Sometimes It’s Better To Stand Aside",
+    "url": "https://zerodha.com/varsity/chapter/a-must-trade-sometimes-its-better-to-stand-aside/"
+   },
+   {
+    "title": "Analysis Paralysis",
+    "url": "https://zerodha.com/varsity/chapter/analysis-paralysis/"
+   },
+   {
+    "title": "Anticipating Outcomes",
+    "url": "https://zerodha.com/varsity/chapter/anticipating-outcomes/"
+   },
+   {
+    "title": "Avoid a Potential Disaster: Anticipate Earnings Reports",
+    "url": "https://zerodha.com/varsity/chapter/avoid-a-potential-disaster-anticipate-earnings-reports/"
+   },
+   {
+    "title": "Don’t Be Caught Off-Guard: The Art of Anticipation",
+    "url": "https://zerodha.com/varsity/chapter/dont-be-caught-off-guard-the-art-of-anticipation/"
+   },
+   {
+    "title": "Keeping Up Appearances: A Dangerous Activity",
+    "url": "https://zerodha.com/varsity/chapter/keeping-up-appearances-a-dangerous-activity/"
+   },
+   {
+    "title": "Getting in Sync with the Market",
+    "url": "https://zerodha.com/varsity/chapter/getting-in-sync-with-the-market/"
+   },
+   {
+    "title": "Don’t Get Too Attached",
+    "url": "https://zerodha.com/varsity/chapter/dont-get-too-attached/"
+   },
+   {
+    "title": "The Automatic Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-automatic-trader/"
+   },
+   {
+    "title": "Dare To Be Average",
+    "url": "https://zerodha.com/varsity/chapter/dare-to-be-average/"
+   },
+   {
+    "title": "Avoid Denial: Confront Unacceptable Ideas",
+    "url": "https://zerodha.com/varsity/chapter/avoid-denial-confront-unacceptable-ideas/"
+   },
+   {
+    "title": "The Background Factors That Throw Us Off",
+    "url": "https://zerodha.com/varsity/chapter/the-background-factors-that-throw-us-off/"
+   },
+   {
+    "title": "One More Thing in the Back of Your Mind",
+    "url": "https://zerodha.com/varsity/chapter/one-more-thing-in-the-back-of-your-mind/"
+   },
+   {
+    "title": "When You Fall Off the Horse",
+    "url": "https://zerodha.com/varsity/chapter/when-you-fall-off-the-horse/"
+   },
+   {
+    "title": "Getting Back Up",
+    "url": "https://zerodha.com/varsity/chapter/getting-back-up/"
+   },
+   {
+    "title": "Emotional Baggage: How to Unload It",
+    "url": "https://zerodha.com/varsity/chapter/emotional-baggage-how-to-unload-it/"
+   },
+   {
+    "title": "Happy Traders Seek Out Balance",
+    "url": "https://zerodha.com/varsity/chapter/happy-traders-seek-out-balance/"
+   },
+   {
+    "title": "Balanced Optimism",
+    "url": "https://zerodha.com/varsity/chapter/balanced-optimism/"
+   },
+   {
+    "title": "Beaten But Still Hanging In There",
+    "url": "https://zerodha.com/varsity/chapter/beaten-but-still-hanging-in-there/"
+   },
+   {
+    "title": "Beat Stress Before It Beats You",
+    "url": "https://zerodha.com/varsity/chapter/beat-stress-before-it-beats-you/"
+   },
+   {
+    "title": "Who’s Behind the Curtain?",
+    "url": "https://zerodha.com/varsity/chapter/whos-behind-the-curtain/"
+   },
+   {
+    "title": "Appreciating the Beauty of the Markets",
+    "url": "https://zerodha.com/varsity/chapter/appreciating-the-beauty-of-the-markets/"
+   },
+   {
+    "title": "The Best Laid Plans",
+    "url": "https://zerodha.com/varsity/chapter/the-best-laid-plans/"
+   },
+   {
+    "title": "Don’t Be Afraid To Be Yourself",
+    "url": "https://zerodha.com/varsity/chapter/dont-be-afraid-to-be-yourself/"
+   },
+   {
+    "title": "How Accurately Do You Track Your Performance?",
+    "url": "https://zerodha.com/varsity/chapter/how-accurately-do-you-track-your-performance/"
+   },
+   {
+    "title": "Getting Ready for the One Big Moment",
+    "url": "https://zerodha.com/varsity/chapter/getting-ready-for-the-one-big-moment/"
+   },
+   {
+    "title": "The Big Picture",
+    "url": "https://zerodha.com/varsity/chapter/the-big-picture/"
+   },
+   {
+    "title": "Taking Big Risks",
+    "url": "https://zerodha.com/varsity/chapter/taking-big-risks/"
+   },
+   {
+    "title": "The Big Win",
+    "url": "https://zerodha.com/varsity/chapter/the-big-win/"
+   },
+   {
+    "title": "Paying Your Dues",
+    "url": "https://zerodha.com/varsity/chapter/paying-your-dues/"
+   },
+   {
+    "title": "Fighting Boredom",
+    "url": "https://zerodha.com/varsity/chapter/fighting-boredom/"
+   },
+   {
+    "title": "Don’t Overwork: Take a Break",
+    "url": "https://zerodha.com/varsity/chapter/dont-overwork-take-a-break/"
+   },
+   {
+    "title": "Breaking Away From the Herd",
+    "url": "https://zerodha.com/varsity/chapter/breaking-away-from-the-herd/"
+   },
+   {
+    "title": "The Breakeven Point",
+    "url": "https://zerodha.com/varsity/chapter/the-breakeven-point/"
+   },
+   {
+    "title": "Out with the old and in with the new",
+    "url": "https://zerodha.com/varsity/chapter/out-with-the-old-and-in-with-the-new/"
+   },
+   {
+    "title": "Looking on the Bright Side",
+    "url": "https://zerodha.com/varsity/chapter/looking-on-the-bright-side/"
+   },
+   {
+    "title": "A Brutally Honest Look",
+    "url": "https://zerodha.com/varsity/chapter/a-brutally-honest-look/"
+   },
+   {
+    "title": "Easing the Burden of Decision",
+    "url": "https://zerodha.com/varsity/chapter/easing-the-burden-of-decision/"
+   },
+   {
+    "title": "Hustle and Bustle Trading",
+    "url": "https://zerodha.com/varsity/chapter/hustle-and-bustle-trading/"
+   },
+   {
+    "title": "Stranded But Profitable",
+    "url": "https://zerodha.com/varsity/chapter/stranded-but-profitable/"
+   },
+   {
+    "title": "Staying Calm Under Pressure",
+    "url": "https://zerodha.com/varsity/chapter/staying-calm-under-pressure/"
+   },
+   {
+    "title": "Maintaining a Carefree Attitude",
+    "url": "https://zerodha.com/varsity/chapter/maintaining-a-carefree-attitude/"
+   },
+   {
+    "title": "Carefree and Easy",
+    "url": "https://zerodha.com/varsity/chapter/carefree-and-easy/"
+   },
+   {
+    "title": "Cautious Optimism",
+    "url": "https://zerodha.com/varsity/chapter/cautious-optimism/"
+   },
+   {
+    "title": "The Centered Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-centered-trader/"
+   },
+   {
+    "title": "Motivated To Change",
+    "url": "https://zerodha.com/varsity/chapter/motivated-to-change/"
+   },
+   {
+    "title": "What Do You Do When the Markets Change?",
+    "url": "https://zerodha.com/varsity/chapter/what-do-you-do-when-the-markets-change/"
+   },
+   {
+    "title": "Classic Chart Patterns: Know How to Use Them",
+    "url": "https://zerodha.com/varsity/chapter/classic-chart-patterns-know-how-to-use-them/"
+   },
+   {
+    "title": "Accepting the Chaos",
+    "url": "https://zerodha.com/varsity/chapter/accepting-the-chaos/"
+   },
+   {
+    "title": "Clear and Immediate Payoffs",
+    "url": "https://zerodha.com/varsity/chapter/clear-and-immediate-payoffs/"
+   },
+   {
+    "title": "At Least You Know What to Expect",
+    "url": "https://zerodha.com/varsity/chapter/at-least-you-know-what-to-expect/"
+   },
+   {
+    "title": "Facing the Cold, Hard Facts",
+    "url": "https://zerodha.com/varsity/chapter/facing-the-cold-hard-facts/"
+   },
+   {
+    "title": "The Big Comeback",
+    "url": "https://zerodha.com/varsity/chapter/the-big-comeback/"
+   },
+   {
+    "title": "Appreciating Your Comfort Zone",
+    "url": "https://zerodha.com/varsity/chapter/appreciating-your-comfort-zone/"
+   },
+   {
+    "title": "Going All the Way",
+    "url": "https://zerodha.com/varsity/chapter/going-all-the-way/"
+   },
+   {
+    "title": "Matching Commitments To Expectations",
+    "url": "https://zerodha.com/varsity/chapter/matching-commitments-to-expectations/"
+   },
+   {
+    "title": "Commit to Trading Success",
+    "url": "https://zerodha.com/varsity/chapter/commit-to-trading-success/"
+   },
+   {
+    "title": "Comparisons Can Be Harmful To Your Ego",
+    "url": "https://zerodha.com/varsity/chapter/comparisons-can-be-harmful-to-your-ego/"
+   },
+   {
+    "title": "The Detrimental Comparison",
+    "url": "https://zerodha.com/varsity/chapter/the-detrimental-comparison/"
+   },
+   {
+    "title": "Keep to Yourself and Trade Independently",
+    "url": "https://zerodha.com/varsity/chapter/keep-to-yourself-and-trade-independently/"
+   },
+   {
+    "title": "The Competitive Spirit: Learn to Tame It",
+    "url": "https://zerodha.com/varsity/chapter/the-competitive-spirit-learn-to-tame-it/"
+   },
+   {
+    "title": "Drawn to Complexity: When Keeping it Simple is Better",
+    "url": "https://zerodha.com/varsity/chapter/drawn-to-complexity-when-keeping-it-simple-is-better/"
+   },
+   {
+    "title": "Complex and Always in Flux",
+    "url": "https://zerodha.com/varsity/chapter/complex-and-always-in-flux/"
+   },
+   {
+    "title": "Full and Intense Concentration",
+    "url": "https://zerodha.com/varsity/chapter/full-and-intense-concentration/"
+   },
+   {
+    "title": "The Art of Concentration",
+    "url": "https://zerodha.com/varsity/chapter/the-art-of-concentration/"
+   },
+   {
+    "title": "Self-confidence: A Prerequisite for Financial Success",
+    "url": "https://zerodha.com/varsity/chapter/self-confidence-a-prerequisite-for-financial-success/"
+   },
+   {
+    "title": "The Confident Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-confident-trader/"
+   },
+   {
+    "title": "The Self-Confident Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-self-confident-trader/"
+   },
+   {
+    "title": "Pleasant Moods Reduce Confirmation Bias",
+    "url": "https://zerodha.com/varsity/chapter/pleasant-moods-reduce-confirmation-bias/"
+   },
+   {
+    "title": "Don’t Be Afraid to Go Your Own Way",
+    "url": "https://zerodha.com/varsity/chapter/dont-be-afraid-to-go-your-own-way/"
+   },
+   {
+    "title": "You Can Go Your Own Way",
+    "url": "https://zerodha.com/varsity/chapter/you-can-go-your-own-way/"
+   },
+   {
+    "title": "The Consistent Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-consistent-trader/"
+   },
+   {
+    "title": "The Quest for Consistency",
+    "url": "https://zerodha.com/varsity/chapter/the-quest-for-consistency/"
+   },
+   {
+    "title": "Don’t Catch a Bad Mood",
+    "url": "https://zerodha.com/varsity/chapter/dont-catch-a-bad-mood/"
+   },
+   {
+    "title": "Contagious Behavior of the Mass",
+    "url": "https://zerodha.com/varsity/chapter/contagious-behavior-of-the-mass/"
+   },
+   {
+    "title": "Contagious Moods: Don’t Catch a Bad Mood",
+    "url": "https://zerodha.com/varsity/chapter/contagious-moods-dont-catch-a-bad-mood/"
+   },
+   {
+    "title": "Overcoming an Emotional Vulnerability to Losses",
+    "url": "https://zerodha.com/varsity/chapter/overcoming-an-emotional-vulnerability-to-losses/"
+   },
+   {
+    "title": "Don’t Let Your Profits Define Your Self-Worth",
+    "url": "https://zerodha.com/varsity/chapter/dont-let-your-profits-define-your-self-worth/"
+   },
+   {
+    "title": "Going Your Own Way",
+    "url": "https://zerodha.com/varsity/chapter/going-your-own-way/"
+   },
+   {
+    "title": "Breaking Away From the Masses",
+    "url": "https://zerodha.com/varsity/chapter/breaking-away-from-the-masses/"
+   },
+   {
+    "title": "The Courage to Follow Your Gut",
+    "url": "https://zerodha.com/varsity/chapter/the-courage-to-follow-your-gut/"
+   },
+   {
+    "title": "Controlling Your Impulses",
+    "url": "https://zerodha.com/varsity/chapter/controlling-your-impulses-2/"
+   },
+   {
+    "title": "Self-Controlled and Profitable",
+    "url": "https://zerodha.com/varsity/chapter/self-controlled-and-profitable/"
+   },
+   {
+    "title": "Self-Control: A Limited Resource",
+    "url": "https://zerodha.com/varsity/chapter/self-control-a-limited-resource/"
+   },
+   {
+    "title": "Coping with Uncertainty",
+    "url": "https://zerodha.com/varsity/chapter/coping-with-uncertainty/"
+   },
+   {
+    "title": "Learn the Rules Before You Decide to Break Them",
+    "url": "https://zerodha.com/varsity/chapter/learn-the-rules-before-you-decide-to-break-them/"
+   },
+   {
+    "title": "How Do You Talk Trading?",
+    "url": "https://zerodha.com/varsity/chapter/how-do-you-talk-trading/"
+   },
+   {
+    "title": "Coping Gracefully",
+    "url": "https://zerodha.com/varsity/chapter/coping-gracefully/"
+   },
+   {
+    "title": "Coping Skillfully To Achieve Success",
+    "url": "https://zerodha.com/varsity/chapter/coping-skillfully-to-achieve-success/"
+   },
+   {
+    "title": "The Courageous Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-courageous-trader/"
+   },
+   {
+    "title": "Cracking Under Pressure",
+    "url": "https://zerodha.com/varsity/chapter/cracking-under-pressure/"
+   },
+   {
+    "title": "Your Creative Potential",
+    "url": "https://zerodha.com/varsity/chapter/your-creative-potential/"
+   },
+   {
+    "title": "Creative, Winning Trading Plans",
+    "url": "https://zerodha.com/varsity/chapter/creative-winning-trading-plans/"
+   },
+   {
+    "title": "A New Creative Idea",
+    "url": "https://zerodha.com/varsity/chapter/a-new-creative-idea/"
+   },
+   {
+    "title": "Behavioral Finance: A More Credible Field",
+    "url": "https://zerodha.com/varsity/chapter/behavioral-finance-a-more-credible-field/"
+   },
+   {
+    "title": "Maintaining a Crystal Clear Perspective",
+    "url": "https://zerodha.com/varsity/chapter/maintaining-a-crystal-clear-perspective/"
+   },
+   {
+    "title": "The Cynic and the Realist",
+    "url": "https://zerodha.com/varsity/chapter/the-cynic-and-the-realist/"
+   },
+   {
+    "title": "For the Love of Data",
+    "url": "https://zerodha.com/varsity/chapter/for-the-love-of-data/"
+   },
+   {
+    "title": "Matching Expectations To Skill Level",
+    "url": "https://zerodha.com/varsity/chapter/matching-expectations-to-skill-level/"
+   },
+   {
+    "title": "Decisive and Responsible Trading",
+    "url": "https://zerodha.com/varsity/chapter/decisive-and-responsible-trading/"
+   },
+   {
+    "title": "Taking Quick, Decisive Action",
+    "url": "https://zerodha.com/varsity/chapter/taking-quick-decisive-action/"
+   },
+   {
+    "title": "Decision-Making Biases: A Primer",
+    "url": "https://zerodha.com/varsity/chapter/decision-making-biases-a-primer/"
+   },
+   {
+    "title": "Decision Making Styles",
+    "url": "https://zerodha.com/varsity/chapter/decision-making-styles/"
+   },
+   {
+    "title": "Realistically on the Defensive",
+    "url": "https://zerodha.com/varsity/chapter/realistically-on-the-defensive/"
+   },
+   {
+    "title": "The Cautious and Deliberate Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-cautious-and-deliberate-trader/"
+   },
+   {
+    "title": "Trying to Stay Detached",
+    "url": "https://zerodha.com/varsity/chapter/trying-to-stay-detached/"
+   },
+   {
+    "title": "Stay Detached and Impersonal: It’s Not Always About You",
+    "url": "https://zerodha.com/varsity/chapter/stay-detached-and-impersonal-its-not-always-about-you/"
+   },
+   {
+    "title": "Don’t Take It Personally",
+    "url": "https://zerodha.com/varsity/chapter/dont-take-it-personally/"
+   },
+   {
+    "title": "Detached and Objective",
+    "url": "https://zerodha.com/varsity/chapter/detached-and-objective/"
+   },
+   {
+    "title": "Diary of Your Thoughts",
+    "url": "https://zerodha.com/varsity/chapter/dairy-of-your-thoughts/"
+   },
+   {
+    "title": "Stop Kicking Yourself For Making An Obvious Mistake",
+    "url": "https://zerodha.com/varsity/chapter/stop-kicking-yourself-for-making-an-obvious-mistake/"
+   },
+   {
+    "title": "Winning Traders Are Disciplined",
+    "url": "https://zerodha.com/varsity/chapter/winning-traders-are-disciplined/"
+   },
+   {
+    "title": "Dynamics of Discipline",
+    "url": "https://zerodha.com/varsity/chapter/dynamics-of-discipline/"
+   },
+   {
+    "title": "Maintaining Discipline",
+    "url": "https://zerodha.com/varsity/chapter/maintaining-discipline/"
+   },
+   {
+    "title": "Increasing Discipline and Self-Control",
+    "url": "https://zerodha.com/varsity/chapter/increasing-discipline-and-self-control/"
+   },
+   {
+    "title": "Discipline Takes Practice",
+    "url": "https://zerodha.com/varsity/chapter/discipline-takes-practice/"
+   },
+   {
+    "title": "Discipline and Self Control: Monitor It and Increase It",
+    "url": "https://zerodha.com/varsity/chapter/discipline-and-self-control-monitor-it-and-increase-it/"
+   },
+   {
+    "title": "The Quest for Discipline",
+    "url": "https://zerodha.com/varsity/chapter/the-quest-for-discipline/"
+   },
+   {
+    "title": "Maintaining Discipline: When Past Choices Influence Future Decisions",
+    "url": "https://zerodha.com/varsity/chapter/maintaining-discipline-when-past-choices-influence-future-decisions/"
+   },
+   {
+    "title": "The Disconnected Self",
+    "url": "https://zerodha.com/varsity/chapter/the-disconnected-self/"
+   },
+   {
+    "title": "False Hope",
+    "url": "https://zerodha.com/varsity/chapter/false-hope/"
+   },
+   {
+    "title": "Extreme Patience",
+    "url": "https://zerodha.com/varsity/chapter/extreme-patience/"
+   },
+   {
+    "title": "Building On What You Do Best",
+    "url": "https://zerodha.com/varsity/chapter/building-on-what-you-do-best/"
+   },
+   {
+    "title": "They Say It Couldn’t Be Done",
+    "url": "https://zerodha.com/varsity/chapter/they-say-it-couldnt-be-done-2/"
+   },
+   {
+    "title": "The Drama of the Markets",
+    "url": "https://zerodha.com/varsity/chapter/the-drama-of-the-markets/"
+   },
+   {
+    "title": "The Drawdown Mentality",
+    "url": "https://zerodha.com/varsity/chapter/the-drawdown-mentality/"
+   },
+   {
+    "title": "Don’t Make a Drawdown Even Worse",
+    "url": "https://zerodha.com/varsity/chapter/dont-make-a-drawdown-even-worse/"
+   },
+   {
+    "title": "Just Drop It and Move On",
+    "url": "https://zerodha.com/varsity/chapter/just-drop-it-and-move-on/"
+   },
+   {
+    "title": "Are You Preparing For a Crash?",
+    "url": "https://zerodha.com/varsity/chapter/are-you-preparing-for-a-crash/"
+   },
+   {
+    "title": "Developing Your Psychological Edge",
+    "url": "https://zerodha.com/varsity/chapter/developing-your-psychological-edge/"
+   },
+   {
+    "title": "The Efficient and Successful Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-efficient-and-successful-trader/"
+   },
+   {
+    "title": "Taking It One Step at a Time",
+    "url": "https://zerodha.com/varsity/chapter/taking-it-one-step-at-a-time/"
+   },
+   {
+    "title": "Slowing Building Up True Self-Confidence",
+    "url": "https://zerodha.com/varsity/chapter/slowing-building-up-true-self-confidence/"
+   },
+   {
+    "title": "A Big Ego Boost",
+    "url": "https://zerodha.com/varsity/chapter/a-big-ego-boost/"
+   },
+   {
+    "title": "The Big Ego: Knowing When To Control It",
+    "url": "https://zerodha.com/varsity/chapter/the-big-ego-knowing-when-to-control-it/"
+   },
+   {
+    "title": "Combating Ego Shock",
+    "url": "https://zerodha.com/varsity/chapter/combating-ego-shock/"
+   },
+   {
+    "title": "Motivating Emotions",
+    "url": "https://zerodha.com/varsity/chapter/motivating-emotions/"
+   },
+   {
+    "title": "Emotion Control Isn’t Emotional Suppression",
+    "url": "https://zerodha.com/varsity/chapter/emotion-control-isnt-emotional-suppression/"
+   },
+   {
+    "title": "The Emotionally Controlled Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-emotionally-controlled-trader/"
+   },
+   {
+    "title": "Emotional Influences on Trading Decisions",
+    "url": "https://zerodha.com/varsity/chapter/emotional-influences-on-trading-decisions/"
+   },
+   {
+    "title": "Building Up Your Emotional Resilience",
+    "url": "https://zerodha.com/varsity/chapter/building-up-your-emotional-resilience/"
+   },
+   {
+    "title": "A Time and Place For Emotions",
+    "url": "https://zerodha.com/varsity/chapter/a-time-and-place-for-emotions/"
+   },
+   {
+    "title": "Emotions in Context",
+    "url": "https://zerodha.com/varsity/chapter/emotions-in-context/"
+   },
+   {
+    "title": "Emotions and Trading",
+    "url": "https://zerodha.com/varsity/chapter/emotions-and-trading/"
+   },
+   {
+    "title": "Do the Ends Justify the Means?",
+    "url": "https://zerodha.com/varsity/chapter/do-the-ends-justify-the-means/"
+   },
+   {
+    "title": "Enjoying the Trading Experience",
+    "url": "https://zerodha.com/varsity/chapter/enjoying-the-trading-experience/"
+   },
+   {
+    "title": "Your Proper Trading Environment",
+    "url": "https://zerodha.com/varsity/chapter/your-proper-trading-environment/"
+   },
+   {
+    "title": "Genuine Self-Esteem: The Key to Independent Thinking",
+    "url": "https://zerodha.com/varsity/chapter/genuine-self-esteem-the-key-to-independent-thinking/"
+   },
+   {
+    "title": "Win or Lose: You Are A Winner Every Day",
+    "url": "https://zerodha.com/varsity/chapter/win-or-lose-you-are-a-winner-every-day/"
+   },
+   {
+    "title": "Fighting the Boredom",
+    "url": "https://zerodha.com/varsity/chapter/fighting-the-boredom/"
+   },
+   {
+    "title": "Expanding Your Psychological Limits",
+    "url": "https://zerodha.com/varsity/chapter/expanding-your-psychological-limits/"
+   },
+   {
+    "title": "Getting Even With the Markets",
+    "url": "https://zerodha.com/varsity/chapter/getting-even-with-the-markets/"
+   },
+   {
+    "title": "Set Realistic Expectations",
+    "url": "https://zerodha.com/varsity/chapter/set-realistic-expectations/"
+   },
+   {
+    "title": "Accepting a Potential Loss: A Skill to Develop",
+    "url": "https://zerodha.com/varsity/chapter/accepting-a-potential-loss-a-skill-to-develop/"
+   },
+   {
+    "title": "Learning By Doing: The Benefits of Gaining Real World Experience",
+    "url": "https://zerodha.com/varsity/chapter/learning-by-doing-the-benefits-of-gaining-real-world-experience/"
+   },
+   {
+    "title": "Getting the Job Done",
+    "url": "https://zerodha.com/varsity/chapter/getting-the-job-done-2/"
+   },
+   {
+    "title": "Don’t Deliberate; Just Do It",
+    "url": "https://zerodha.com/varsity/chapter/dont-deliberate-just-do-it/"
+   },
+   {
+    "title": "Trading With Discipline",
+    "url": "https://zerodha.com/varsity/chapter/trading-with-discipline/"
+   },
+   {
+    "title": "Justified versus Unjustified Wins",
+    "url": "https://zerodha.com/varsity/chapter/justified-versus-unjustified-wins/"
+   },
+   {
+    "title": "Riding the Wave Works…Sometimes",
+    "url": "https://zerodha.com/varsity/chapter/riding-the-wave-workssometimes/"
+   },
+   {
+    "title": "Keep It to Yourself",
+    "url": "https://zerodha.com/varsity/chapter/keep-it-to-yourself/"
+   },
+   {
+    "title": "The Art of Knowing",
+    "url": "https://zerodha.com/varsity/chapter/the-art-of-knowing/"
+   },
+   {
+    "title": "Acknowledge Limitations But Think Positively",
+    "url": "https://zerodha.com/varsity/chapter/acknowledge-limitations-but-think-positively/"
+   },
+   {
+    "title": "Consider All Possibilities",
+    "url": "https://zerodha.com/varsity/chapter/consider-all-possibilities/"
+   },
+   {
+    "title": "Seeking Learning Goals",
+    "url": "https://zerodha.com/varsity/chapter/learning-from-past-mistakes/"
+   },
+   {
+    "title": "Goal Setting: Don’t Set Performance Goals Too High",
+    "url": "https://zerodha.com/varsity/chapter/goal-setting-dont-set-performance-goals-too-high/"
+   },
+   {
+    "title": "Learning From Past Mistakes",
+    "url": "https://zerodha.com/varsity/chapter/learning-from-past-mistakes-2/"
+   },
+   {
+    "title": "Accepting Inconsistency and Uncertainty",
+    "url": "https://zerodha.com/varsity/chapter/accepting-inconsistency-and-uncertainty/"
+   },
+   {
+    "title": "Letting Go of the Past",
+    "url": "https://zerodha.com/varsity/chapter/letting-go-of-the-past/"
+   },
+   {
+    "title": "Psychological Limits of the Mind",
+    "url": "https://zerodha.com/varsity/chapter/psychological-limits-of-the-mind/"
+   },
+   {
+    "title": "The Little Things That Get In The Way",
+    "url": "https://zerodha.com/varsity/chapter/thinking-of-the-big-picture/"
+   },
+   {
+    "title": "Living With Reality",
+    "url": "https://zerodha.com/varsity/chapter/living-with-reality/"
+   },
+   {
+    "title": "Thinking of the Big Picture",
+    "url": "https://zerodha.com/varsity/chapter/thinking-of-the-big-picture-2/"
+   },
+   {
+    "title": "Losing Your Money and Objectivity",
+    "url": "https://zerodha.com/varsity/chapter/losing-your-money-and-objectivity/"
+   },
+   {
+    "title": "Cutting Your Losses",
+    "url": "https://zerodha.com/varsity/chapter/cutting-your-losses/"
+   },
+   {
+    "title": "The Complex Emotions of Loss",
+    "url": "https://zerodha.com/varsity/chapter/the-complex-emotions-of-loss/"
+   },
+   {
+    "title": "Taking a Loss: Getting Over It Isn’t Always Easy",
+    "url": "https://zerodha.com/varsity/chapter/taking-a-loss-getting-over-it-isnt-always-easy/"
+   },
+   {
+    "title": "Learning How to Take a Loss",
+    "url": "https://zerodha.com/varsity/chapter/learning-how-to-take-a-loss/"
+   },
+   {
+    "title": "It’s Just a Loss, Isn’t It?",
+    "url": "https://zerodha.com/varsity/chapter/its-just-a-loss-isnt-it/"
+   },
+   {
+    "title": "Turning a Loss Into a Gain",
+    "url": "https://zerodha.com/varsity/chapter/turning-a-loss-into-a-gain/"
+   },
+   {
+    "title": "Don’t Let a Setback Get You Down",
+    "url": "https://zerodha.com/varsity/chapter/dont-let-a-setback-get-you-down/"
+   },
+   {
+    "title": "Rekindle Your Hidden Passion for Trading",
+    "url": "https://zerodha.com/varsity/chapter/rekindle-your-hidden-passion-for-trading/"
+   },
+   {
+    "title": "The Lottery Mindset",
+    "url": "https://zerodha.com/varsity/chapter/the-lottery-mindset/"
+   },
+   {
+    "title": "Trading for the Pure Love of the Game",
+    "url": "https://zerodha.com/varsity/chapter/trading-for-the-pure-love-of-the-game/"
+   },
+   {
+    "title": "When Low Probability Setups Seem Attractive",
+    "url": "https://zerodha.com/varsity/chapter/when-low-probability-setups-seem-attractive/"
+   },
+   {
+    "title": "Enduring Success",
+    "url": "https://zerodha.com/varsity/chapter/enduring-success/"
+   },
+   {
+    "title": "Don’t Make the Odds Even Lower",
+    "url": "https://zerodha.com/varsity/chapter/dont-make-the-odds-even-lower/"
+   },
+   {
+    "title": "Money Management and the Big Picture",
+    "url": "https://zerodha.com/varsity/chapter/money-management-and-the-big-picture/"
+   },
+   {
+    "title": "Staying Calm Through the Ups and Downs",
+    "url": "https://zerodha.com/varsity/chapter/staying-calm-through-the-ups-and-downs/"
+   },
+   {
+    "title": "The Dangers of Anthropomorphizing the Market",
+    "url": "https://zerodha.com/varsity/chapter/the-dangers-of-anthropomorphizing-the-market/"
+   },
+   {
+    "title": "Staying Ahead of Market Moods",
+    "url": "https://zerodha.com/varsity/chapter/staying-ahead-of-market-moods/"
+   },
+   {
+    "title": "Another Martha Story",
+    "url": "https://zerodha.com/varsity/chapter/another-martha-story/"
+   },
+   {
+    "title": "Media News and the Behavior of the Masses",
+    "url": "https://zerodha.com/varsity/chapter/media-news-and-the-behavior-of-the-masses/"
+   },
+   {
+    "title": "Sharpening Your Mental Edge",
+    "url": "https://zerodha.com/varsity/chapter/sharpening-your-mental-edge/"
+   },
+   {
+    "title": "Remember to Celebrate: You Deserve It",
+    "url": "https://zerodha.com/varsity/chapter/remember-to-celebrate-you-deserve-it/"
+   },
+   {
+    "title": "Mean Reversion: When Prices Fail to Meet Expectations",
+    "url": "https://zerodha.com/varsity/chapter/mean-reversion-when-prices-fail-to-meet-expectations/"
+   },
+   {
+    "title": "A Quiet and Meditative Place",
+    "url": "https://zerodha.com/varsity/chapter/a-quiet-and-meditative-place/"
+   },
+   {
+    "title": "Moving Beyond Mediocrity",
+    "url": "https://zerodha.com/varsity/chapter/moving-beyond-mediocrity/"
+   },
+   {
+    "title": "It’s About You and No One Else",
+    "url": "https://zerodha.com/varsity/chapter/its-about-you-and-no-one-else/"
+   },
+   {
+    "title": "Increasing Mental Capacity",
+    "url": "https://zerodha.com/varsity/chapter/increasing-mental-capacity/"
+   },
+   {
+    "title": "The Disciplined Mindset",
+    "url": "https://zerodha.com/varsity/chapter/the-disciplined-mindset/"
+   },
+   {
+    "title": "Minimizing the Impact",
+    "url": "https://zerodha.com/varsity/chapter/minimizing-the-impact/"
+   },
+   {
+    "title": "Matching Your Trading Goals To Your Skills",
+    "url": "https://zerodha.com/varsity/chapter/matching-your-trading-goals-to-your-skills/"
+   },
+   {
+    "title": "Fear of Leaving Money on the Table",
+    "url": "https://zerodha.com/varsity/chapter/fear-of-leaving-money-on-the-table/"
+   },
+   {
+    "title": "Appreciating the Moment",
+    "url": "https://zerodha.com/varsity/chapter/appreciating-the-moment/"
+   },
+   {
+    "title": "Building Mental Momentum",
+    "url": "https://zerodha.com/varsity/chapter/building-mental-momentum/"
+   },
+   {
+    "title": "It’s For the Money",
+    "url": "https://zerodha.com/varsity/chapter/its-for-the-money/"
+   },
+   {
+    "title": "Mood Repair: How To Do It and When It Works",
+    "url": "https://zerodha.com/varsity/chapter/controlling-your-mood-and-maintaining-discipline/"
+   },
+   {
+    "title": "Mood Repair: How To Do It and When It Works",
+    "url": "https://zerodha.com/varsity/chapter/mood-repair-how-to-do-it-and-when-it-works/"
+   },
+   {
+    "title": "Getting Motivated and Ready to Go",
+    "url": "https://zerodha.com/varsity/chapter/getting-motivated-and-ready-to-go/"
+   },
+   {
+    "title": "Motivating Images",
+    "url": "https://zerodha.com/varsity/chapter/motivating-images/"
+   },
+   {
+    "title": "Trading in a Higher Psychological Sphere",
+    "url": "https://zerodha.com/varsity/chapter/trading-in-a-higher-psychological-sphere-2/"
+   },
+   {
+    "title": "Take Time to Recover",
+    "url": "https://zerodha.com/varsity/chapter/take-time-to-recover/"
+   },
+   {
+    "title": "Don’t Hesitate, Move On",
+    "url": "https://zerodha.com/varsity/chapter/dont-hesitate-move-on/"
+   },
+   {
+    "title": "Taking on Greater Levels of Risk",
+    "url": "https://zerodha.com/varsity/chapter/taking-on-greater-levels-of-risk/"
+   },
+   {
+    "title": "Learning To Let Go",
+    "url": "https://zerodha.com/varsity/chapter/learning-to-let-go/"
+   },
+   {
+    "title": "The Multi-faceted Self Concept",
+    "url": "https://zerodha.com/varsity/chapter/the-multi-faceted-self-concept/"
+   },
+   {
+    "title": "Fighting Murphy’s Law",
+    "url": "https://zerodha.com/varsity/chapter/fighting-murphys-law/"
+   },
+   {
+    "title": "Don’t Be So Grandiose",
+    "url": "https://zerodha.com/varsity/chapter/dont-be-so-grandiose/"
+   },
+   {
+    "title": "The Natural Born Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-natural-born-trader/"
+   },
+   {
+    "title": "You Don’t Always Need To Be Right",
+    "url": "https://zerodha.com/varsity/chapter/you-dont-always-need-to-be-right/"
+   },
+   {
+    "title": "A Fresh Start",
+    "url": "https://zerodha.com/varsity/chapter/a-fresh-start/"
+   },
+   {
+    "title": "A Brand New Day",
+    "url": "https://zerodha.com/varsity/chapter/a-brand-new-day/"
+   },
+   {
+    "title": "Giving Into the Markets",
+    "url": "https://zerodha.com/varsity/chapter/giving-into-the-markets/"
+   },
+   {
+    "title": "Seeing a Creative New Idea",
+    "url": "https://zerodha.com/varsity/chapter/seeing-a-creative-new-idea/"
+   },
+   {
+    "title": "Accepting the Uncertainty of the Markets",
+    "url": "https://zerodha.com/varsity/chapter/accepting-the-uncertainty-of-the-markets/"
+   },
+   {
+    "title": "The Mindset of the Short Term Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-mindset-of-the-short-term-trader/"
+   },
+   {
+    "title": "The News of the Day",
+    "url": "https://zerodha.com/varsity/chapter/the-news-of-the-day/"
+   },
+   {
+    "title": "Plans for the New Year",
+    "url": "https://zerodha.com/varsity/chapter/plans-for-the-new-year/"
+   },
+   {
+    "title": "Trying Not to Care",
+    "url": "https://zerodha.com/varsity/chapter/trying-not-to-care/"
+   },
+   {
+    "title": "Nothing to Lose",
+    "url": "https://zerodha.com/varsity/chapter/nothing-to-lose/"
+   },
+   {
+    "title": "What’s Next?",
+    "url": "https://zerodha.com/varsity/chapter/whats-next/"
+   },
+   {
+    "title": "Objectify the Trade",
+    "url": "https://zerodha.com/varsity/chapter/objectify-the-trade/"
+   },
+   {
+    "title": "Don’t Take It Personally: Objectify",
+    "url": "https://zerodha.com/varsity/chapter/dont-take-it-personally-objectify/"
+   },
+   {
+    "title": "Finding Objectivity in the Face of Uncertainty",
+    "url": "https://zerodha.com/varsity/chapter/finding-objectivity-in-the-face-of-uncertainty/"
+   },
+   {
+    "title": "Objective and Unemotional: The Ideal Mindset",
+    "url": "https://zerodha.com/varsity/chapter/objective-and-unemotional-the-ideal-mindset/"
+   },
+   {
+    "title": "It’s Not Personal: Staying Detached and Objective",
+    "url": "https://zerodha.com/varsity/chapter/its-not-personal-staying-detached-and-objective/"
+   },
+   {
+    "title": "Remembering the Obvious",
+    "url": "https://zerodha.com/varsity/chapter/remembering-the-obvious/"
+   },
+   {
+    "title": "Accentuate the Obvious",
+    "url": "https://zerodha.com/varsity/chapter/accentuate-the-obvious/"
+   },
+   {
+    "title": "Overconfidence: Old Habits are Hard to Break",
+    "url": "https://zerodha.com/varsity/chapter/overconfidence-old-habits-are-hard-to-break/"
+   },
+   {
+    "title": "Flexible and Open to Change",
+    "url": "https://zerodha.com/varsity/chapter/flexible-and-open-to-change/"
+   },
+   {
+    "title": "Open to All Possibilities",
+    "url": "https://zerodha.com/varsity/chapter/open-to-all-possibilities/"
+   },
+   {
+    "title": "Winning Traders Are Flexible",
+    "url": "https://zerodha.com/varsity/chapter/winning-traders-are-flexible/"
+   },
+   {
+    "title": "Don’t Self-Sabotage: Think Optimistically and Take Advantage of New Market Opportunities",
+    "url": "https://zerodha.com/varsity/chapter/dont-self-sabotage-think-optimistically-and-take-advantage-of-new-market-opportunities/"
+   },
+   {
+    "title": "Persistence In the Face of Uncertainty",
+    "url": "https://zerodha.com/varsity/chapter/persistence-in-the-face-of-uncertainty/"
+   },
+   {
+    "title": "Unrealistic Optimism and Misperceptions of Risk",
+    "url": "https://zerodha.com/varsity/chapter/unrealistic-optimism-and-misperceptions-of-risk/"
+   },
+   {
+    "title": "Cool and Organized",
+    "url": "https://zerodha.com/varsity/chapter/cool-and-organized/"
+   },
+   {
+    "title": "The Origins of Self-Sabotage",
+    "url": "https://zerodha.com/varsity/chapter/the-origins-of-self-sabotage/"
+   },
+   {
+    "title": "Coping with Uncertainty",
+    "url": "https://zerodha.com/varsity/chapter/coping-with-uncertainty-2/"
+   },
+   {
+    "title": "Don’t Overanalyze: Just Trade",
+    "url": "https://zerodha.com/varsity/chapter/dont-overanalyze-just-trade/"
+   },
+   {
+    "title": "Learning to Defeat Past Learning and Instincts",
+    "url": "https://zerodha.com/varsity/chapter/learning-to-defeat-past-learning-and-instincts/"
+   },
+   {
+    "title": "Overcoming Big Setbacks",
+    "url": "https://zerodha.com/varsity/chapter/overcoming-big-setbacks/"
+   },
+   {
+    "title": "Walking the Tightrope Between Confidence and Overconfidence",
+    "url": "https://zerodha.com/varsity/chapter/walking-the-tightrope-between-confidence-and-overconfidence/"
+   },
+   {
+    "title": "Handling Unexpected Success and Controlling Overconfidence",
+    "url": "https://zerodha.com/varsity/chapter/handling-unexpected-success-and-controlling-overconfidence/"
+   },
+   {
+    "title": "Confident But Not Over-Confident",
+    "url": "https://zerodha.com/varsity/chapter/confident-but-not-over-confident/"
+   },
+   {
+    "title": "Overconfidence, Risk, and Rewards",
+    "url": "https://zerodha.com/varsity/chapter/overconfidence-risk-and-rewards/"
+   },
+   {
+    "title": "Overconfidence: The Behavioral View",
+    "url": "https://zerodha.com/varsity/chapter/overconfidence-the-behavioral-view/"
+   },
+   {
+    "title": "Overconfidence: Cognitive Information Processing",
+    "url": "https://zerodha.com/varsity/chapter/overconfidence-cognitive-information-processing/"
+   },
+   {
+    "title": "Controlling Overconfidence",
+    "url": "https://zerodha.com/varsity/chapter/overconfidence-the-behavioral-view-2/"
+   },
+   {
+    "title": "The Benefits of Under-Trading",
+    "url": "https://zerodha.com/varsity/chapter/the-benefits-of-under-trading/"
+   },
+   {
+    "title": "Overtrading and Bad Ideas",
+    "url": "https://zerodha.com/varsity/chapter/overtrading-and-bad-ideas/"
+   },
+   {
+    "title": "Your Own Worst Enemy",
+    "url": "https://zerodha.com/varsity/chapter/your-own-worst-enemy/"
+   },
+   {
+    "title": "Finding Your Own Style",
+    "url": "https://zerodha.com/varsity/chapter/finding-your-own-style/"
+   },
+   {
+    "title": "Working on Your Own Terms",
+    "url": "https://zerodha.com/varsity/chapter/working-on-your-own-terms/"
+   },
+   {
+    "title": "In Your Own Time and On Your Own Terms",
+    "url": "https://zerodha.com/varsity/chapter/in-your-own-time-and-on-your-own-terms/"
+   },
+   {
+    "title": "The Calm, Perceptive Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-calm-perceptive-trader/"
+   },
+   {
+    "title": "Dealing With Panic",
+    "url": "https://zerodha.com/varsity/chapter/dealing-with-panic/"
+   },
+   {
+    "title": "In a State of Panic",
+    "url": "https://zerodha.com/varsity/chapter/in-a-state-of-panic/"
+   },
+   {
+    "title": "Paradox of Control",
+    "url": "https://zerodha.com/varsity/chapter/paradox-of-control/"
+   },
+   {
+    "title": "The Paranoid Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-paranoid-trader/"
+   },
+   {
+    "title": "Holiday Parties: Stay Humble and Quiet",
+    "url": "https://zerodha.com/varsity/chapter/holiday-parties-stay-humble-and-quiet/"
+   },
+   {
+    "title": "Passion in Everyday Life",
+    "url": "https://zerodha.com/varsity/chapter/passion-in-everyday-life/"
+   },
+   {
+    "title": "Money Isn’t Everything",
+    "url": "https://zerodha.com/varsity/chapter/money-isnt-everything/"
+   },
+   {
+    "title": "Following a Passion for Trading",
+    "url": "https://zerodha.com/varsity/chapter/following-a-passion-for-trading/"
+   },
+   {
+    "title": "It’s Not the Money, But the Challenge",
+    "url": "https://zerodha.com/varsity/chapter/its-not-the-money-but-the-challenge/"
+   },
+   {
+    "title": "Conquering Passivity",
+    "url": "https://zerodha.com/varsity/chapter/conquering-passivity/"
+   },
+   {
+    "title": "Overcoming the Past",
+    "url": "https://zerodha.com/varsity/chapter/overcoming-the-past/"
+   },
+   {
+    "title": "Patience is a Virtue",
+    "url": "https://zerodha.com/varsity/chapter/patience-is-a-virtue/"
+   },
+   {
+    "title": "The Winning Trader is the Patient Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-winning-trader-is-the-patient-trader/"
+   },
+   {
+    "title": "Waiting Patiently For Your Financial Dreams To Come True",
+    "url": "https://zerodha.com/varsity/chapter/waiting-patiently-for-your-financial-dreams-to-come-true/"
+   },
+   {
+    "title": "Flow and the Peak Performance Mindset",
+    "url": "https://zerodha.com/varsity/chapter/flow-and-the-peak-performance-mindset/"
+   },
+   {
+    "title": "You Don’t Need to Be Perfect",
+    "url": "https://zerodha.com/varsity/chapter/you-dont-need-to-be-perfect/"
+   },
+   {
+    "title": "Reach for the Sky, But Don’t Overdo It",
+    "url": "https://zerodha.com/varsity/chapter/reach-for-the-sky-but-dont-overdo-it/"
+   },
+   {
+    "title": "Making a Change and Making It Stick",
+    "url": "https://zerodha.com/varsity/chapter/making-a-change-and-making-it-stick/"
+   },
+   {
+    "title": "Staging A Comeback",
+    "url": "https://zerodha.com/varsity/chapter/staging-a-comeback/"
+   },
+   {
+    "title": "The Anatomy of Persistence",
+    "url": "https://zerodha.com/varsity/chapter/the-anatomy-of-persistence/"
+   },
+   {
+    "title": "The Ideal Trader Personality: Finding the Right Blend",
+    "url": "https://zerodha.com/varsity/chapter/the-ideal-trader-personality-finding-the-right-blend/"
+   },
+   {
+    "title": "Viewing a Single Trade from the Right Perspective",
+    "url": "https://zerodha.com/varsity/chapter/viewing-a-single-trade-from-the-right-perspective/"
+   },
+   {
+    "title": "Pessimistic Biases",
+    "url": "https://zerodha.com/varsity/chapter/pessimistic-biases/"
+   },
+   {
+    "title": "Pick Yourself Up and Move On",
+    "url": "https://zerodha.com/varsity/chapter/pick-yourself-up-and-move-on/"
+   },
+   {
+    "title": "Don’t Plan to Fail",
+    "url": "https://zerodha.com/varsity/chapter/dont-plan-to-fail/"
+   },
+   {
+    "title": "Taking the Plunge",
+    "url": "https://zerodha.com/varsity/chapter/taking-the-plunge/"
+   },
+   {
+    "title": "Trader as Pollster",
+    "url": "https://zerodha.com/varsity/chapter/trader-as-pollster/"
+   },
+   {
+    "title": "Considering All Possibilities",
+    "url": "https://zerodha.com/varsity/chapter/considering-all-possibilities/"
+   },
+   {
+    "title": "It Makes Sense When You Think About It, Doesn’t It?",
+    "url": "https://zerodha.com/varsity/chapter/it-makes-sense-when-you-think-about-it-doesnt-it/"
+   },
+   {
+    "title": "Power and Control",
+    "url": "https://zerodha.com/varsity/chapter/power-and-control/"
+   },
+   {
+    "title": "The Difference Between What Should Happen and What Does Happen",
+    "url": "https://zerodha.com/varsity/chapter/the-difference-between-what-should-happen-and-what-does-happen/"
+   },
+   {
+    "title": "Self-Control Takes Practice",
+    "url": "https://zerodha.com/varsity/chapter/self-control-takes-practice/"
+   },
+   {
+    "title": "Preparing for Losses",
+    "url": "https://zerodha.com/varsity/chapter/preparing-for-losses/"
+   },
+   {
+    "title": "Under Pressure",
+    "url": "https://zerodha.com/varsity/chapter/under-pressure/"
+   },
+   {
+    "title": "Too Proud to Think Clearly",
+    "url": "https://zerodha.com/varsity/chapter/too-proud-to-think-clearly/"
+   },
+   {
+    "title": "It’s the Process that Matters, Not the Prize",
+    "url": "https://zerodha.com/varsity/chapter/its-the-process-that-matters-not-the-prize/"
+   },
+   {
+    "title": "Your Mood May Bias Your Estimates of Success",
+    "url": "https://zerodha.com/varsity/chapter/your-mood-may-bias-your-estimates-of-success/"
+   },
+   {
+    "title": "Thinking in Terms of Probabilities",
+    "url": "https://zerodha.com/varsity/chapter/thinking-in-terms-of-probabilities/"
+   },
+   {
+    "title": "The Unbridled Quest for Profits",
+    "url": "https://zerodha.com/varsity/chapter/the-unbridled-quest-for-profits/"
+   },
+   {
+    "title": "The Proper Mindset",
+    "url": "https://zerodha.com/varsity/chapter/the-proper-mindset/"
+   },
+   {
+    "title": "A Little Extra Protection Goes a Long Way",
+    "url": "https://zerodha.com/varsity/chapter/a-little-extra-protection-goes-a-long-way/"
+   },
+   {
+    "title": "Psychic Income",
+    "url": "https://zerodha.com/varsity/chapter/psychic-income/"
+   },
+   {
+    "title": "The Extra Weight of Psychological Baggage",
+    "url": "https://zerodha.com/varsity/chapter/the-extra-weight-of-psychological-baggage/"
+   },
+   {
+    "title": "The Masses Can Be Right…Sometimes",
+    "url": "https://zerodha.com/varsity/chapter/the-masses-can-be-rightsometimes/"
+   },
+   {
+    "title": "For the Pure Love of the Game",
+    "url": "https://zerodha.com/varsity/chapter/for-the-pure-love-of-the-game/"
+   },
+   {
+    "title": "A Little Extra Protection Goes a Long Way",
+    "url": "https://zerodha.com/varsity/chapter/a-little-extra-protection-goes-a-long-way-2/"
+   },
+   {
+    "title": "Trading With Purpose",
+    "url": "https://zerodha.com/varsity/chapter/trading-with-purpose/"
+   },
+   {
+    "title": "Putting Up a Strong Defense",
+    "url": "https://zerodha.com/varsity/chapter/putting-up-a-strong-defense/"
+   },
+   {
+    "title": "Quick Decisions",
+    "url": "https://zerodha.com/varsity/chapter/quick-decisions/"
+   },
+   {
+    "title": "Rambo Trader",
+    "url": "https://zerodha.com/varsity/chapter/rambo-trader/"
+   },
+   {
+    "title": "Beliefs About Randomness: Do They Impact Profits?",
+    "url": "https://zerodha.com/varsity/chapter/beliefs-about-randomness-do-they-impact-profits/"
+   },
+   {
+    "title": "Psyched Up and Ready For Action",
+    "url": "https://zerodha.com/varsity/chapter/psyched-up-and-ready-for-action/"
+   },
+   {
+    "title": "Thinking Realistically, Even If It Hurts",
+    "url": "https://zerodha.com/varsity/chapter/thinking-realistically-even-if-it-hurts/"
+   },
+   {
+    "title": "Realistic Levels of Commitment",
+    "url": "https://zerodha.com/varsity/chapter/realistic-levels-of-commitment/"
+   },
+   {
+    "title": "The Utility of an Optimistic Outlook",
+    "url": "https://zerodha.com/varsity/chapter/the-utility-of-an-optimistic-outlook/"
+   },
+   {
+    "title": "Realistic Goals, Realistic Profits",
+    "url": "https://zerodha.com/varsity/chapter/realistic-goals-realistic-profits/"
+   },
+   {
+    "title": "Optimistic Yet Realistic",
+    "url": "https://zerodha.com/varsity/chapter/optimistic-yet-realistic/"
+   },
+   {
+    "title": "Calm, Relaxed, and Ready to Trade",
+    "url": "https://zerodha.com/varsity/chapter/calm-relaxed-and-ready-to-trade/"
+   },
+   {
+    "title": "Realistic and Ready to Trade",
+    "url": "https://zerodha.com/varsity/chapter/realistic-and-ready-to-trade/"
+   },
+   {
+    "title": "The Need for Reassurance",
+    "url": "https://zerodha.com/varsity/chapter/the-need-for-reassurance/"
+   },
+   {
+    "title": "Rebuilding Momentum",
+    "url": "https://zerodha.com/varsity/chapter/rebuilding-momentum/"
+   },
+   {
+    "title": "Reduce Stress During the Trading Day",
+    "url": "https://zerodha.com/varsity/chapter/reduce-stress-during-the-trading-day/"
+   },
+   {
+    "title": "Conditioned Reflexes",
+    "url": "https://zerodha.com/varsity/chapter/conditioned-reflexes/"
+   },
+   {
+    "title": "Controlled and Relaxed",
+    "url": "https://zerodha.com/varsity/chapter/controlled-and-relaxed/"
+   },
+   {
+    "title": "Making A New Beginning",
+    "url": "https://zerodha.com/varsity/chapter/making-a-new-beginning/"
+   },
+   {
+    "title": "Mean Reversion: Missing Expectations",
+    "url": "https://zerodha.com/varsity/chapter/mean-reversion-missing-expectations/"
+   },
+   {
+    "title": "Regaining Poise, Focus, and Profitability",
+    "url": "https://zerodha.com/varsity/chapter/c-focus-and-profitability/"
+   },
+   {
+    "title": "The New Year: A Time for Psychological Renewal",
+    "url": "https://zerodha.com/varsity/chapter/the-new-year-a-time-for-psychological-renewal/"
+   },
+   {
+    "title": "Disappointment and Regret: The Other Trading Emotions",
+    "url": "https://zerodha.com/varsity/chapter/disappointment-and-regret-the-other-trading-emotions/"
+   },
+   {
+    "title": "Seeking Pride and Avoiding Regret",
+    "url": "https://zerodha.com/varsity/chapter/seeking-pride-and-avoiding-regret/"
+   },
+   {
+    "title": "Controlling Disappointment and Regret",
+    "url": "https://zerodha.com/varsity/chapter/controlling-disappointment-and-regret/"
+   },
+   {
+    "title": "The Dynamics of Regret",
+    "url": "https://zerodha.com/varsity/chapter/the-dynamics-of-regret/"
+   },
+   {
+    "title": "When Regret Motivates",
+    "url": "https://zerodha.com/varsity/chapter/when-regret-motivates/"
+   },
+   {
+    "title": "Reprogramming Your Instincts",
+    "url": "https://zerodha.com/varsity/chapter/resilient-and-ready-for-profits/"
+   },
+   {
+    "title": "Resilient and Ready For Profits",
+    "url": "https://zerodha.com/varsity/chapter/resilient-and-ready-for-profits-2/"
+   },
+   {
+    "title": "Don’t Seek Revenge",
+    "url": "https://zerodha.com/varsity/chapter/dont-seek-revenge/"
+   },
+   {
+    "title": "Don’t Forget to Reward Yourself",
+    "url": "https://zerodha.com/varsity/chapter/dont-forget-to-reward-yourself/"
+   },
+   {
+    "title": "Everyone Needs R & R",
+    "url": "https://zerodha.com/varsity/chapter/everyone-needs-r-r/"
+   },
+   {
+    "title": "New Year’s Resolutions: How to Keep Them",
+    "url": "https://zerodha.com/varsity/chapter/new-years-resolutions-how-to-keep-them/"
+   },
+   {
+    "title": "Riding Through the Downers",
+    "url": "https://zerodha.com/varsity/chapter/riding-through-the-downers/"
+   },
+   {
+    "title": "Don’t Stress Out: Rest Up During the Holidays",
+    "url": "https://zerodha.com/varsity/chapter/dont-stress-out-rest-up-during-the-holidays/"
+   },
+   {
+    "title": "Mad and Ready for Action",
+    "url": "https://zerodha.com/varsity/chapter/mad-and-ready-for-action/"
+   },
+   {
+    "title": "Rested, Relaxed, and Ready for the Market Action",
+    "url": "https://zerodha.com/varsity/chapter/rested-relaxed-and-ready-for-the-market-action/"
+   },
+   {
+    "title": "Take a Break, Relax, and Rejuvenate",
+    "url": "https://zerodha.com/varsity/chapter/take-a-break-relax-and-rejuvenate/"
+   },
+   {
+    "title": "Curbing a Vengeful Spirit",
+    "url": "https://zerodha.com/varsity/chapter/curbing-a-vengeful-spirit/"
+   },
+   {
+    "title": "Setting the Right Goals: It Makes All the Difference",
+    "url": "https://zerodha.com/varsity/chapter/setting-the-right-goals-it-makes-all-the-difference/"
+   },
+   {
+    "title": "The Right Mindset",
+    "url": "https://zerodha.com/varsity/chapter/the-right-mindset/"
+   },
+   {
+    "title": "Finding the Right Mindset",
+    "url": "https://zerodha.com/varsity/chapter/finding-the-right-mindset/"
+   },
+   {
+    "title": "Is Risk Management Really Important?",
+    "url": "https://zerodha.com/varsity/chapter/is-risk-management-really-important/"
+   },
+   {
+    "title": "To Risk or Not to Risk",
+    "url": "https://zerodha.com/varsity/chapter/to-risk-or-not-to-risk/"
+   },
+   {
+    "title": "Cut Your Losses",
+    "url": "https://zerodha.com/varsity/chapter/cut-your-losses/"
+   },
+   {
+    "title": "Searching for a Winning Strategy",
+    "url": "https://zerodha.com/varsity/chapter/searching-for-a-winning-strategy/"
+   },
+   {
+    "title": "Protecting Your Interests",
+    "url": "https://zerodha.com/varsity/chapter/protecting-your-interests/"
+   },
+   {
+    "title": "Taking the Risk and Living with the Consequences",
+    "url": "https://zerodha.com/varsity/chapter/taking-the-risk-and-living-with-the-consequences/"
+   },
+   {
+    "title": "Risk Aversion: The Trader’s Fundamental Handicap",
+    "url": "https://zerodha.com/varsity/chapter/risk-aversion-the-traders-fundamental-handicap/"
+   },
+   {
+    "title": "Always Manage Risk",
+    "url": "https://zerodha.com/varsity/chapter/always-manage-risk/"
+   },
+   {
+    "title": "Accepting Uncertainty and Risk",
+    "url": "https://zerodha.com/varsity/chapter/accepting-uncertainty-and-risk/"
+   },
+   {
+    "title": "Accepting and Reducing Risk",
+    "url": "https://zerodha.com/varsity/chapter/accepting-and-reducing-risk/"
+   },
+   {
+    "title": "Taking Risks and Reaping Rewards",
+    "url": "https://zerodha.com/varsity/chapter/taking-risks-and-reaping-rewards/"
+   },
+   {
+    "title": "Risk Seeking: A Lack of Discipline May Be Personal",
+    "url": "https://zerodha.com/varsity/chapter/risk-seeking-a-lack-of-discipline-may-be-personal/"
+   },
+   {
+    "title": "Security or Excitement: Which Do You Prefer?",
+    "url": "https://zerodha.com/varsity/chapter/security-or-excitement-which-do-you-prefer/"
+   },
+   {
+    "title": "Rock Solid Confidence",
+    "url": "https://zerodha.com/varsity/chapter/rock-solid-confidence/"
+   },
+   {
+    "title": "Rogue Trader: Hiding Out From Yourself and Others",
+    "url": "https://zerodha.com/varsity/chapter/rogue-trader-hiding-out-from-yourself-and-others/"
+   },
+   {
+    "title": "Don’t Get Stuck in a Rut: Get Out Fast",
+    "url": "https://zerodha.com/varsity/chapter/dont-get-stuck-in-a-rut-get-out-fast/"
+   },
+   {
+    "title": "Self-Sabotage: Identify the Tendency Early",
+    "url": "https://zerodha.com/varsity/chapter/self-sabotage-identify-the-tendency-early/"
+   },
+   {
+    "title": "The Right Place at the Right Time",
+    "url": "https://zerodha.com/varsity/chapter/the-right-place-at-the-right-time/"
+   },
+   {
+    "title": "Rosy Glow Optimists Versus Defensive Pessimists",
+    "url": "https://zerodha.com/varsity/chapter/rosy-glow-optimists-versus-defensive-pessimists/"
+   },
+   {
+    "title": "Risk Tolerance: How Much Safety Do You Need?",
+    "url": "https://zerodha.com/varsity/chapter/risk-tolerance-how-much-safety-do-you-need/"
+   },
+   {
+    "title": "Relatively Safe Trading",
+    "url": "https://zerodha.com/varsity/chapter/relatively-safe-trading/"
+   },
+   {
+    "title": "Detailed Trading Plans: The Ultimate Safety Net",
+    "url": "https://zerodha.com/varsity/chapter/detailed-trading-plans-the-ultimate-safety-net/"
+   },
+   {
+    "title": "Running Hot and Cold",
+    "url": "https://zerodha.com/varsity/chapter/running-hot-and-cold/"
+   },
+   {
+    "title": "The Rush of the Pit",
+    "url": "https://zerodha.com/varsity/chapter/the-rush-of-the-pit/"
+   },
+   {
+    "title": "Caught in a Psychological Slump",
+    "url": "https://zerodha.com/varsity/chapter/caught-in-a-psychological-slump/"
+   },
+   {
+    "title": "Rumination: Don’t Make Losses Even Worse",
+    "url": "https://zerodha.com/varsity/chapter/rumination-dont-make-losses-even-worse/"
+   },
+   {
+    "title": "Beliefs About Money: A Possible Source of Self-Sabotage",
+    "url": "https://zerodha.com/varsity/chapter/beliefs-about-money-a-possible-source-of-self-sabotage/"
+   },
+   {
+    "title": "Discipline in Everyday Life",
+    "url": "https://zerodha.com/varsity/chapter/discipline-in-everyday-life/"
+   },
+   {
+    "title": "The Doubting Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-doubting-trader/"
+   },
+   {
+    "title": "Setting Goals",
+    "url": "https://zerodha.com/varsity/chapter/setting-goals/"
+   },
+   {
+    "title": "The Drive To Succeed",
+    "url": "https://zerodha.com/varsity/chapter/the-drive-to-succeed/"
+   },
+   {
+    "title": "Sure and Steady Progress",
+    "url": "https://zerodha.com/varsity/chapter/sure-and-steady-progress/"
+   },
+   {
+    "title": "The Thoughtful and Aware Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-thoughtful-and-aware-trader/"
+   },
+   {
+    "title": "Increasing Self-Control",
+    "url": "https://zerodha.com/varsity/chapter/increasing-self-control/"
+   },
+   {
+    "title": "Cutting Emotional Strings That Bind Losses to Ego",
+    "url": "https://zerodha.com/varsity/chapter/cutting-emotional-strings-that-bind-losses-to-ego/"
+   },
+   {
+    "title": "The Self-Fulfilling Prophecy",
+    "url": "https://zerodha.com/varsity/chapter/the-self-fulfilling-prophecy/"
+   },
+   {
+    "title": "Dynamics of Self-Control",
+    "url": "https://zerodha.com/varsity/chapter/dynamics-of-self-control/"
+   },
+   {
+    "title": "The Self Control Experiment",
+    "url": "https://zerodha.com/varsity/chapter/the-self-control-experiment/"
+   },
+   {
+    "title": "Shifting Gears",
+    "url": "https://zerodha.com/varsity/chapter/shifting-gears/"
+   },
+   {
+    "title": "I Should Have Known…",
+    "url": "https://zerodha.com/varsity/chapter/i-should-have-known/"
+   },
+   {
+    "title": "Sifting Through the News",
+    "url": "https://zerodha.com/varsity/chapter/sifting-through-the-news/"
+   },
+   {
+    "title": "The Search for Significance",
+    "url": "https://zerodha.com/varsity/chapter/the-search-for-significance/"
+   },
+   {
+    "title": "Slips Can Be Expected",
+    "url": "https://zerodha.com/varsity/chapter/slips-can-be-expected/"
+   },
+   {
+    "title": "Taking Slow Easy Steps",
+    "url": "https://zerodha.com/varsity/chapter/taking-slow-easy-steps/"
+   },
+   {
+    "title": "Are You Really In a Slump?",
+    "url": "https://zerodha.com/varsity/chapter/are-you-really-in-a-slump/"
+   },
+   {
+    "title": "Surviving a Slump",
+    "url": "https://zerodha.com/varsity/chapter/surviving-a-slump/"
+   },
+   {
+    "title": "Small Things Matter Too",
+    "url": "https://zerodha.com/varsity/chapter/small-things-matter-too/"
+   },
+   {
+    "title": "Self-Monitoring: Facing Facts and Taking Action",
+    "url": "https://zerodha.com/varsity/chapter/self-monitoring-facing-facts-and-taking-action/"
+   },
+   {
+    "title": "Socially Responsible Investing",
+    "url": "https://zerodha.com/varsity/chapter/socially-responsible-investing/"
+   },
+   {
+    "title": "Enhancing Performance Through Social Support",
+    "url": "https://zerodha.com/varsity/chapter/enhancing-performance-through-social-support/"
+   },
+   {
+    "title": "The Sporting Life",
+    "url": "https://zerodha.com/varsity/chapter/the-sporting-life/"
+   },
+   {
+    "title": "The Standard Error: Why the Opinion of the Masses Can Never Be Measured Precisely",
+    "url": "https://zerodha.com/varsity/chapter/the-standard-error-why-the-opinion-of-the-masses-can-never-be-measured-precisely/"
+   },
+   {
+    "title": "High Standards: Can They Ever Be Too High?",
+    "url": "https://zerodha.com/varsity/chapter/high-standards-can-they-ever-be-too-high/"
+   },
+   {
+    "title": "In a Trading State of Mind",
+    "url": "https://zerodha.com/varsity/chapter/in-a-trading-state-of-mind/"
+   },
+   {
+    "title": "In a Trading State of Mind 2",
+    "url": "https://zerodha.com/varsity/chapter/in-a-trading-state-of-mind-2/"
+   },
+   {
+    "title": "Stay Detached from the Outcome of Your Trades",
+    "url": "https://zerodha.com/varsity/chapter/stay-detached-from-the-outcome-of-your-trades/"
+   },
+   {
+    "title": "Stay Objective",
+    "url": "https://zerodha.com/varsity/chapter/stay-objective/"
+   },
+   {
+    "title": "Stay Calm, Relaxed, and Ready: Don’t Crack Under Pressure",
+    "url": "https://zerodha.com/varsity/chapter/stay-calm-relaxed-and-ready-dont-crack-under-pressure/"
+   },
+   {
+    "title": "The Advertiser’s Dream",
+    "url": "https://zerodha.com/varsity/chapter/the-advertisers-dream/"
+   },
+   {
+    "title": "Stereotyped Trading",
+    "url": "https://zerodha.com/varsity/chapter/stereotyped-trading/"
+   },
+   {
+    "title": "Sticking to the Plan",
+    "url": "https://zerodha.com/varsity/chapter/sticking-to-the-plan/"
+   },
+   {
+    "title": "Seeking Out Protection In a Risky World",
+    "url": "https://zerodha.com/varsity/chapter/seeking-out-protection-in-a-risky-world/"
+   },
+   {
+    "title": "The Psychology of Stops",
+    "url": "https://zerodha.com/varsity/chapter/the-psychology-of-stops/"
+   },
+   {
+    "title": "Stressed Out and Vulnerable",
+    "url": "https://zerodha.com/varsity/chapter/stressed-out-and-vulnerable/"
+   },
+   {
+    "title": "The Mentally Tough Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-mentally-tough-trader/"
+   },
+   {
+    "title": "The Stress Free Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-stress-free-trader/"
+   },
+   {
+    "title": "Controlling Stress Ensures Lasting Success",
+    "url": "https://zerodha.com/varsity/chapter/controlling-stress-ensures-lasting-success/"
+   },
+   {
+    "title": "Are You Stressed Out?",
+    "url": "https://zerodha.com/varsity/chapter/are-you-stressed-out/"
+   },
+   {
+    "title": "Controlling Fear through Stress Prevention",
+    "url": "https://zerodha.com/varsity/chapter/controlling-fear-through-stress-prevention/"
+   },
+   {
+    "title": "Striving for Consistency",
+    "url": "https://zerodha.com/varsity/chapter/striving-for-consistency/"
+   },
+   {
+    "title": "Stuck and Paralyzed",
+    "url": "https://zerodha.com/varsity/chapter/stuck-and-paralyzed/"
+   },
+   {
+    "title": "Finding the Right Fit Between Your Personality and Trading Style",
+    "url": "https://zerodha.com/varsity/chapter/finding-the-right-fit-between-your-personality-and-trading-style/"
+   },
+   {
+    "title": "Does Your Personality Style Influence Your Trading Decisions?",
+    "url": "https://zerodha.com/varsity/chapter/does-your-personality-style-influence-your-trading-decisions/"
+   },
+   {
+    "title": "Subconscious Influences on Trading Decisions",
+    "url": "https://zerodha.com/varsity/chapter/subconscious-influences-on-trading-decisions/"
+   },
+   {
+    "title": "Staying Successful",
+    "url": "https://zerodha.com/varsity/chapter/staying-successful/"
+   },
+   {
+    "title": "Sunk Cost Effect",
+    "url": "https://zerodha.com/varsity/chapter/sunk-cost-effect/"
+   },
+   {
+    "title": "Sunk Costs in Everyday Life and in Trading",
+    "url": "https://zerodha.com/varsity/chapter/sunk-costs-in-everyday-life-and-in-trading/"
+   },
+   {
+    "title": "Sunk Costs",
+    "url": "https://zerodha.com/varsity/chapter/sunk-costs/"
+   },
+   {
+    "title": "The Influence of Sunk Costs",
+    "url": "https://zerodha.com/varsity/chapter/the-influence-of-sunk-costs/"
+   },
+   {
+    "title": "Going Your Own Way",
+    "url": "https://zerodha.com/varsity/chapter/going-your-own-way-2/"
+   },
+   {
+    "title": "Support and Resistance: More Solid than Ever",
+    "url": "https://zerodha.com/varsity/chapter/support-and-resistance-more-solid-than-ever/"
+   },
+   {
+    "title": "A Little Too Big Headed",
+    "url": "https://zerodha.com/varsity/chapter/a-little-too-big-headed/"
+   },
+   {
+    "title": "Can’t Pull the Trigger: There Are Alternatives",
+    "url": "https://zerodha.com/varsity/chapter/cant-pull-the-trigger-there-are-alternatives/"
+   },
+   {
+    "title": "Taking Responsibility and Taking Control",
+    "url": "https://zerodha.com/varsity/chapter/taking-responsibility-and-taking-control/"
+   },
+   {
+    "title": "Looking Inward and Gaining Control",
+    "url": "https://zerodha.com/varsity/chapter/looking-inward-and-gaining-control/"
+   },
+   {
+    "title": "Take It Easy: Work Around Your Natural Inclinations",
+    "url": "https://zerodha.com/varsity/chapter/take-it-easy-work-around-your-natural-inclinations/"
+   },
+   {
+    "title": "Develop Your Skill Set: Taking a Loss",
+    "url": "https://zerodha.com/varsity/chapter/develop-your-skill-set-taking-a-loss/"
+   },
+   {
+    "title": "Take Profits and Relax",
+    "url": "https://zerodha.com/varsity/chapter/take-profits-and-relax/"
+   },
+   {
+    "title": "It’s Not My Fault: Why It’s So Hard to Take Responsibility",
+    "url": "https://zerodha.com/varsity/chapter/its-not-my-fault-why-its-so-hard-to-take-responsibility/"
+   },
+   {
+    "title": "The Need to Take Risks",
+    "url": "https://zerodha.com/varsity/chapter/the-need-to-take-risks/"
+   },
+   {
+    "title": "Staying On Target",
+    "url": "https://zerodha.com/varsity/chapter/staying-on-target/"
+   },
+   {
+    "title": "Testing Your Intuition",
+    "url": "https://zerodha.com/varsity/chapter/testing-your-intuition/"
+   },
+   {
+    "title": "Happy Thanksgiving",
+    "url": "https://zerodha.com/varsity/chapter/happy-thanksgiving/"
+   },
+   {
+    "title": "A Long and Winding Road",
+    "url": "https://zerodha.com/varsity/chapter/a-long-and-winding-road/"
+   },
+   {
+    "title": "The Gambling Analogy: Consider the Advantages",
+    "url": "https://zerodha.com/varsity/chapter/the-gambling-analogy-consider-the-advantages/"
+   },
+   {
+    "title": "The Intrinsic Rewards of Trading",
+    "url": "https://zerodha.com/varsity/chapter/the-intrinsic-rewards-of-trading/"
+   },
+   {
+    "title": "Thinking Optimistically",
+    "url": "https://zerodha.com/varsity/chapter/thinking-optimistically/"
+   },
+   {
+    "title": "Third Eye View",
+    "url": "https://zerodha.com/varsity/chapter/third-eye-view/"
+   },
+   {
+    "title": "A Tale of Three Traders",
+    "url": "https://zerodha.com/varsity/chapter/a-tale-of-three-traders/"
+   },
+   {
+    "title": "The Thrill Seekers",
+    "url": "https://zerodha.com/varsity/chapter/the-thrill-seekers/"
+   },
+   {
+    "title": "Fighting the Urge to Seek Out Excitement",
+    "url": "https://zerodha.com/varsity/chapter/fighting-the-urge-to-seek-out-excitement/"
+   },
+   {
+    "title": "The Efficient Trader",
+    "url": "https://zerodha.com/varsity/chapter/the-efficient-trader/"
+   },
+   {
+    "title": "Time Flies: But It’s Only Fun When You Get Work Done",
+    "url": "https://zerodha.com/varsity/chapter/time-flies-but-its-only-fun-when-you-get-work-done/"
+   },
+   {
+    "title": "Be Receptive to Multiple Time Frames",
+    "url": "https://zerodha.com/varsity/chapter/be-receptive-to-multiple-time-frames/"
+   },
+   {
+    "title": "Manage Your Time",
+    "url": "https://zerodha.com/varsity/chapter/manage-your-time/"
+   },
+   {
+    "title": "Timely and Decisive Action",
+    "url": "https://zerodha.com/varsity/chapter/timely-and-decisive-action/"
+   },
+   {
+    "title": "Risk Tolerance: Knowing Your Limitations and Working Around Them",
+    "url": "https://zerodha.com/varsity/chapter/risk-tolerance-knowing-your-limitations-and-working-around-them/"
+   },
+   {
+    "title": "Confident But Not Over-Confident",
+    "url": "https://zerodha.com/varsity/chapter/confident-but-not-over-confident-2/"
+   },
+   {
+    "title": "Top Down versus Bottom Up Stock Picking Strategies",
+    "url": "https://zerodha.com/varsity/chapter/top-down-versus-bottom-up-stock-picking-strategies/"
+   },
+   {
+    "title": "Building Emotional Toughness",
+    "url": "https://zerodha.com/varsity/chapter/building-emotional-toughness/"
+   },
+   {
+    "title": "Knowing When to Walk Away",
+    "url": "https://zerodha.com/varsity/chapter/knowing-when-to-walk-away/"
+   },
+   {
+    "title": "Controlling Your Trading Emotions",
+    "url": "https://zerodha.com/varsity/chapter/controlling-your-trading-emotions/"
+   }
+  ]
+ },
+ {
+  "slug": "financial-modelling",
+  "url": "https://zerodha.com/varsity/module/financial-modelling/",
+  "chapters": [
+   {
+    "title": "Introduction to Financial Modelling",
+    "url": "https://zerodha.com/varsity/chapter/introduction-to-financial-modelling/"
+   },
+   {
+    "title": "Excel workbook setup",
+    "url": "https://zerodha.com/varsity/chapter/excel-workbook-setup/"
+   },
+   {
+    "title": "Historical Data",
+    "url": "https://zerodha.com/varsity/chapter/historical-data/"
+   },
+   {
+    "title": "Assumptions (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/assumptions-part-1/"
+   },
+   {
+    "title": "Assumptions (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/financial-model-assumptions-part-2-pl-inventory-ratios/"
+   },
+   {
+    "title": "Revenue model",
+    "url": "https://zerodha.com/varsity/chapter/revenue-model/"
+   },
+   {
+    "title": "Asset Schedule (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/asset-schedule/"
+   },
+   {
+    "title": "Asset Schedule (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/asset-schedule-part-2/"
+   },
+   {
+    "title": "Debt Schedule",
+    "url": "https://zerodha.com/varsity/chapter/debt-schedule/"
+   },
+   {
+    "title": "Reserves Schedule (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/reserves-schedule-part-1/"
+   },
+   {
+    "title": "Reserves Schedule (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/reserves-schedule-part-2/"
+   },
+   {
+    "title": "Projections",
+    "url": "https://zerodha.com/varsity/chapter/projections/"
+   },
+   {
+    "title": "Cash flow statement",
+    "url": "https://zerodha.com/varsity/chapter/cash-flow-statement-2/"
+   },
+   {
+    "title": "Valuation (Part 1) – Overview",
+    "url": "https://zerodha.com/varsity/chapter/valuation-part-1-overview/"
+   },
+   {
+    "title": "Valuation (Part 2) – FCFF & FCFE",
+    "url": "https://zerodha.com/varsity/chapter/fcff-fcfe/"
+   },
+   {
+    "title": "Valuation (Part 3) – Risk Premium & Tax Shield",
+    "url": "https://zerodha.com/varsity/chapter/valuation-part-3-risk-premium-tax-shield/"
+   },
+   {
+    "title": "Weighted average cost of capital and Terminal Growth",
+    "url": "https://zerodha.com/varsity/chapter/weighted-average-cost-of-capital-and-terminal-growth/"
+   },
+   {
+    "title": "Discounted Cash Flow Analysis (DCF)",
+    "url": "https://zerodha.com/varsity/chapter/discounted-cash-flow-analysis-dcf/"
+   }
+  ]
+ },
+ {
+  "slug": "insurance",
+  "url": "https://zerodha.com/varsity/module/insurance/",
+  "chapters": [
+   {
+    "title": "Introduction",
+    "url": "https://zerodha.com/varsity/chapter/introduction/"
+   },
+   {
+    "title": "Perverse Incentives",
+    "url": "https://zerodha.com/varsity/chapter/perverse-incentives/"
+   },
+   {
+    "title": "The nudge",
+    "url": "https://zerodha.com/varsity/chapter/the-nudge/"
+   },
+   {
+    "title": "Skin in the game",
+    "url": "https://zerodha.com/varsity/chapter/skin-in-the-game/"
+   },
+   {
+    "title": "Dunning Kruger effect",
+    "url": "https://zerodha.com/varsity/chapter/dunning-kruger-effect/"
+   },
+   {
+    "title": "A mighty defence",
+    "url": "https://zerodha.com/varsity/chapter/a-mighty-defence/"
+   },
+   {
+    "title": "No free lunch",
+    "url": "https://zerodha.com/varsity/chapter/no-free-lunch/"
+   },
+   {
+    "title": "Gimmick or not (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/gimmik-or-not-part-1/"
+   },
+   {
+    "title": "Gimmick or not (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/gimmik-or-not-part-2/"
+   }
+  ]
+ },
+ {
+  "slug": "sector-analysis",
+  "url": "https://zerodha.com/varsity/module/sector-analysis/",
+  "chapters": [
+   {
+    "title": "Sector analysis overview",
+    "url": "https://zerodha.com/varsity/chapter/sector-analysis-overview/"
+   },
+   {
+    "title": "Cement",
+    "url": "https://zerodha.com/varsity/chapter/cement/"
+   },
+   {
+    "title": "Insurance (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/insurance-part-1/"
+   },
+   {
+    "title": "Insurance (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/understanding-insurance-sector-part-2/"
+   },
+   {
+    "title": "Information Technology",
+    "url": "https://zerodha.com/varsity/chapter/information-technology/"
+   },
+   {
+    "title": "Automobiles (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/automobiles-part-1/"
+   },
+   {
+    "title": "Automobiles (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/automobiles-part-2/"
+   },
+   {
+    "title": "Banking (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/banking-part-1/"
+   },
+   {
+    "title": "Banking (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/banking-part-2/"
+   },
+   {
+    "title": "Steel (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/steel-part-1/"
+   },
+   {
+    "title": "Steel (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/steel-part-2/"
+   },
+   {
+    "title": "Hotels (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/hotels-part-1/"
+   },
+   {
+    "title": "Hotels (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/hotels-part-2/"
+   },
+   {
+    "title": "Retail (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/retail-part-1/"
+   },
+   {
+    "title": "Retail (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/retail-part-2/"
+   },
+   {
+    "title": "Real Estate (Part 1)",
+    "url": "https://zerodha.com/varsity/chapter/real-estate-part-1/"
+   },
+   {
+    "title": "Real Estate (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/real-estate-part-2/"
+   }
+  ]
+ },
+ {
+  "slug": "social-stock-exchanges-sses",
+  "url": "https://zerodha.com/varsity/module/social-stock-exchanges-sses/",
+  "chapters": [
+   {
+    "title": "Social Stock Exchanges – An Introduction",
+    "url": "https://zerodha.com/varsity/chapter/social-stock-exchanges-an-introduction/"
+   },
+   {
+    "title": "Who can raise funds on SSE?",
+    "url": "https://zerodha.com/varsity/chapter/who-can-raise-funds-on-sse/"
+   },
+   {
+    "title": "Modes of raising funds (Part 1) : ZCZP and other instruments",
+    "url": "https://zerodha.com/varsity/chapter/modes-of-raising-funds-part-1-zczp-and-other-instruments/"
+   },
+   {
+    "title": "Modes of raising funds (Part 2)",
+    "url": "https://zerodha.com/varsity/chapter/modes-of-raising-funds-part-2/"
+   }
+  ]
+ },
+ {
+  "slug": "national-pension-scheme",
+  "url": "https://zerodha.com/varsity/module/national-pension-scheme/",
+  "chapters": [
+   {
+    "title": "Introduction to NPS",
+    "url": "https://zerodha.com/varsity/chapter/national-pension-system-nps/"
+   },
+   {
+    "title": "NPS vs. other retirement plans",
+    "url": "https://zerodha.com/varsity/chapter/nps-vs-other-retirement-plans/"
+   },
+   {
+    "title": "Investment Options in NPS",
+    "url": "https://zerodha.com/varsity/chapter/investment-options-in-nps/"
+   },
+   {
+    "title": "NPS: Exit & Withdrawals",
+    "url": "https://zerodha.com/varsity/chapter/exit-withdrawals/"
+   },
+   {
+    "title": "NPS Tier II Account",
+    "url": "https://zerodha.com/varsity/chapter/nps-tier-ii-account/"
+   },
+   {
+    "title": "NPS Tax rules & benefits",
+    "url": "https://zerodha.com/varsity/chapter/nps-tax-rules-benefits/"
+   },
+   {
+    "title": "NPS structure, fees, how to open an account, and start a SIP",
+    "url": "https://zerodha.com/varsity/chapter/nps-structure-fees-how-to-open-an-account-and-start-a-sip/"
+   },
+   {
+    "title": "NPS Vatsalya",
+    "url": "https://zerodha.com/varsity/chapter/nps-vatsalya/"
+   },
+   {
+    "title": "Corporate NPS",
+    "url": "https://zerodha.com/varsity/chapter/corporate-nps/"
+   }
+  ]
+ }
+]

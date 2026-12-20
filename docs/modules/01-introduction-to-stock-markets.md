@@ -1,0 +1,65 @@
+---
+title: "1. Introduction to Stock Markets"
+description: "Why to invest, who regulates the market, how IPOs, exchanges, indices, orders and settlement work."
+---
+
+# 1. Introduction to Stock Markets
+
+<span class="vp-badge">Beginner</span><span class="vp-badge">15 chapters</span>
+
+> Why to invest, who regulates the market, how IPOs, exchanges, indices, orders and settlement work.
+
+[:octicons-link-external-16: Open this module on Zerodha Varsity](https://zerodha.com/varsity/module/introduction-to-stock-markets/){ .md-button .md-button--primary target=_blank rel=noopener }
+
+<div class="vp-summary" data-module="introduction-to-stock-markets" data-total="15"></div>
+
+## Study notes
+
+### Key ideas
+
+- **Why invest at all?** Money in a savings account loses buying power to inflation. Investing tries to beat inflation, and compounding does most of the work over long periods. Each asset class (fixed deposits, gold, real estate, equity) trades off risk, return and liquidity differently.
+- **Regulator:** SEBI regulates India's securities markets and protects investors. RBI governs the banking system and monetary policy, which moves markets indirectly.
+- **Intermediaries:** stock brokers, depositories (NSDL and CDSL, which hold shares in electronic form), depository participants, banks and clearing corporations. Each one handles a step between "I click buy" and "the shares are in my demat account".
+- **Primary vs secondary market:** a company raises money from investors in the primary market (IPO, FPO, rights issue). After that, investors trade the shares among themselves on an exchange in the secondary market.
+- **Exchanges and indices:** NSE and BSE are the main exchanges. Indices such as the Nifty 50 and Sensex track a basket of large companies, weighted by free-float market capitalisation. They serve as benchmarks, as sentiment gauges and as underlyings for derivatives.
+- **Trading terminal basics:** order types (market, limit, stop-loss, stop-loss market), product types (delivery vs intraday) and market depth (the order book).
+- **Clearing and settlement:** Indian equities settle on a rolling basis. The exchange's clearing corporation guarantees settlement, so you never take counterparty risk on the person on the other side of your trade.
+- **Corporate actions:** dividends, bonus issues, stock splits, rights issues and buybacks change the share count or price. They do not, by themselves, change what your holding is worth.
+- **Events:** monetary policy decisions, inflation and growth data, the Union Budget and quarterly results all move prices.
+
+### Check yourself
+
+??? question "A stock trades at ₹1,000 and announces a 1:1 bonus. What happens on the ex-date?"
+    You get one extra share for every share you hold, and the price adjusts to about ₹500. Your shares double and the price halves, so your holding is worth roughly the same.
+
+??? question "Market order or limit order: which can fill at a price worse than you expect?"
+    A market order. It executes at the best available price, which can drift in a fast or illiquid market. A limit order never executes worse than your limit, but it may not execute at all.
+
+??? question "What does a depository do, and how is it different from a broker?"
+    A depository holds your securities electronically, in your demat account. A broker routes your orders to the exchange. If your broker shuts down, your shares are still held in your name at the depository.
+
+## Chapters
+
+Tick a chapter once you've read it on Varsity. Your progress is saved in this browser only.
+
+| # | Chapter | Done |
+|--:|---------|:----:|
+| 1 | [The Need to Invest](https://zerodha.com/varsity/chapter/the-need-to-invest/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-need-to-invest" aria-label="Mark chapter 1 as read"> |
+| 2 | [Regulators, the guardians of capital markets](https://zerodha.com/varsity/chapter/regulators/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="regulators" aria-label="Mark chapter 2 as read"> |
+| 3 | [Market Intermediaries in Stock Markets explained](https://zerodha.com/varsity/chapter/financial-intermediaries/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="financial-intermediaries" aria-label="Mark chapter 3 as read"> |
+| 4 | [The IPO Markets (Part 1)](https://zerodha.com/varsity/chapter/the-ipo-markets-part-1/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-ipo-markets-part-1" aria-label="Mark chapter 4 as read"> |
+| 5 | [The IPO Markets (Part 2)](https://zerodha.com/varsity/chapter/the-ipo-markets-part-2/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-ipo-markets-part-2" aria-label="Mark chapter 5 as read"> |
+| 6 | [The Stock Markets](https://zerodha.com/varsity/chapter/the-stock-markets/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-stock-markets" aria-label="Mark chapter 6 as read"> |
+| 7 | [Stock market index explained: Sensex, Nifty & how they work](https://zerodha.com/varsity/chapter/the-stock-markets-index/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-stock-markets-index" aria-label="Mark chapter 7 as read"> |
+| 8 | [Commonly Used Jargons](https://zerodha.com/varsity/chapter/commonly-used-jargons/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="commonly-used-jargons" aria-label="Mark chapter 8 as read"> |
+| 9 | [The Trading Terminal](https://zerodha.com/varsity/chapter/the-trading-terminal/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="the-trading-terminal" aria-label="Mark chapter 9 as read"> |
+| 10 | [Clearing and Settlement Process](https://zerodha.com/varsity/chapter/clearing-and-settlement-process/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="clearing-and-settlement-process" aria-label="Mark chapter 10 as read"> |
+| 11 | [Corporate actions and impact on stock prices](https://zerodha.com/varsity/chapter/five-corporate-actions-and-its-impact-on-stock-prices/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="five-corporate-actions-and-its-impact-on-stock-prices" aria-label="Mark chapter 11 as read"> |
+| 12 | [Key Events and Their Impact on Markets](https://zerodha.com/varsity/chapter/key-events-and-their-impact-on-markets/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="key-events-and-their-impact-on-markets" aria-label="Mark chapter 12 as read"> |
+| 13 | [Getting started](https://zerodha.com/varsity/chapter/getting-started/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="getting-started" aria-label="Mark chapter 13 as read"> |
+| 14 | [Supplementary note – Rights, OFS, FPO](https://zerodha.com/varsity/chapter/supplementary-note-ipo-ofs-fpo/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="supplementary-note-ipo-ofs-fpo" aria-label="Mark chapter 14 as read"> |
+| 15 | [Supplementary note – The 20 market depth or level 3 data](https://zerodha.com/varsity/chapter/supplementary-note-the-20-market-depth/){ target=_blank rel=noopener } | <input type="checkbox" class="vp-check" data-module="introduction-to-stock-markets" data-id="supplementary-note-the-20-market-depth" aria-label="Mark chapter 15 as read"> |
+
+---
+
+<small>Chapter titles link to the original lessons on [Zerodha Varsity](https://zerodha.com/varsity/module/introduction-to-stock-markets/). The study notes above are an independent summary, not Varsity's text.</small>
