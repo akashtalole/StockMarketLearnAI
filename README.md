@@ -9,6 +9,7 @@ The site has:
 - A page for each of the 17 Varsity modules, with original study notes (key ideas, formulas, self-check questions).
 - A checklist of every chapter, linking to the original lesson on zerodha.com, with progress saved in the browser.
 - Learning paths, a glossary, search, and dark mode.
+- **An AI tutor on every module page.** It's backed by 17 [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents), one per module, and offers free-form Q&A plus one-click *Explain simply*, *Quiz me*, *Flashcards* and *Worked example* (calculations run in Python). See [docs/ai-tutor.md](docs/ai-tutor.md).
 
 > Varsity's lessons are © Zerodha, and reproducing them is not permitted. This project collects **chapter titles and links only**. It does not copy lesson text or images. It is unofficial and is not investment advice.
 
@@ -20,6 +21,10 @@ data/notes/<slug>.md      original study notes, one file per module (edit these)
 scripts/modules.py        module catalogue: order, titles, levels, summaries
 scripts/build_pages.py    generates docs/modules/*.md and the home page table
 scripts/fetch_chapters.py refreshes data/chapters.json from Varsity
+scripts/build_agents.py   generates agents/varsity-<module>.md (one tutor agent per module)
+agents/, environments/    Managed Agents definitions, synced with `ant apply`
+tutor-api/                FastAPI service between the site and Managed Agents (holds the API key)
+overrides/                MkDocs theme override that passes the tutor API URL to the page
 docs/                     MkDocs sources (generated module pages live in docs/modules/)
 mkdocs.yml                site configuration and navigation
 ```
@@ -41,6 +46,28 @@ mkdocs serve
 Then open http://127.0.0.1:8000.
 
 To pick up chapters that Varsity has added since, run `python scripts/fetch_chapters.py` and then `python scripts/build_pages.py`.
+
+## AI tutor
+
+The chat panel only appears when the site is built with `TUTOR_API_URL` set. To run the tutor:
+
+```bash
+ant auth login   # or set ANTHROPIC_API_KEY
+```
+
+```bash
+python scripts/build_agents.py
+```
+
+```bash
+ant apply --dry-run agents environments
+```
+
+```bash
+ant apply agents environments
+```
+
+Commit the `claude-lock.json` that `ant apply` writes, deploy `tutor-api/` (see its Dockerfile), and set the `TUTOR_API_URL` repository variable. The full guide is in [docs/ai-tutor.md](docs/ai-tutor.md).
 
 ## Deploy
 

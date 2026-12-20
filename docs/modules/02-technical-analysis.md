@@ -13,6 +13,8 @@ description: "Candlesticks, support and resistance, volume, moving averages, ind
 
 <div class="vp-summary" data-module="technical-analysis" data-total="22"></div>
 
+<div class="vt-tutor" data-module="technical-analysis" data-title="Technical Analysis" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block scripts %}
+  <script>
+    window.VARSITY_TUTOR = {
+      apiUrl: {{ (config.extra.ai_tutor.api_url or "") | tojson }}
+    };
+  </script>
+  {{ super() }}
+{% endblock %}

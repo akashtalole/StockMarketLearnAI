@@ -11,6 +11,7 @@ copyright: >-
 
 theme:
   name: material
+  custom_dir: overrides
   language: en
   icon:
     logo: material/school
@@ -74,10 +75,18 @@ extra_javascript:
   - javascripts/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
   - javascripts/progress.js
+  - javascripts/tutor.js
+
+extra:
+  ai_tutor:
+    # Base URL of the tutor API (tutor-api/), e.g. https://varsity-tutor.example.com
+    # Set TUTOR_API_URL when building, or leave empty to hide the chat panel.
+    api_url: !ENV [TUTOR_API_URL, ""]
 
 nav:
   - Home: index.md
   - Learning paths: learning-paths.md
+  - AI tutor: ai-tutor.md
   - Modules:
       - "1. Introduction to Stock Markets": modules/01-introduction-to-stock-markets.md
       - "2. Technical Analysis": modules/02-technical-analysis.md

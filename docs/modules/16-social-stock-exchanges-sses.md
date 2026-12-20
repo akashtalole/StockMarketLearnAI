@@ -13,6 +13,8 @@ description: "How social enterprises raise money on stock exchanges, including Z
 
 <div class="vp-summary" data-module="social-stock-exchanges-sses" data-total="4"></div>
 
+<div class="vt-tutor" data-module="social-stock-exchanges-sses" data-title="Social Stock Exchanges (SSEs)" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

@@ -13,6 +13,8 @@ description: "Sector-specific KPIs for cement, insurance, IT, autos, banks, stee
 
 <div class="vp-summary" data-module="sector-analysis" data-total="17"></div>
 
+<div class="vt-tutor" data-module="sector-analysis" data-title="Sector Analysis" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 Sector analysis builds on fundamental analysis. Every sector has its own **value drivers** and its own **key performance indicators (KPIs)**, and the generic ratios don't capture them.

@@ -13,6 +13,8 @@ description: "A large archive of short essays on trading psychology: discipline,
 
 <div class="vp-summary" data-module="innerworth" data-total="603"></div>
 
+<div class="vt-tutor" data-module="innerworth" data-title="Innerworth – Mind over Markets" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 *Innerworth* is a large archive of short essays on trading psychology. Don't read it in order: dip in by theme whenever you need it. These are the themes that keep coming back:

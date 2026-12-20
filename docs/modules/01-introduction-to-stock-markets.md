@@ -13,6 +13,8 @@ description: "Why to invest, who regulates the market, how IPOs, exchanges, indi
 
 <div class="vp-summary" data-module="introduction-to-stock-markets" data-total="15"></div>
 
+<div class="vt-tutor" data-module="introduction-to-stock-markets" data-title="Introduction to Stock Markets" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas
