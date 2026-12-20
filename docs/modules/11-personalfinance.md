@@ -15,6 +15,9 @@ description: "Personal finance maths, retirement planning, mutual fund types, ev
 
 <div class="vt-tutor" data-module="personalfinance" data-title="Personal Finance – Mutual Funds" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Compounding and SIPs](../explainers/compounding.md) · [Bond prices and yields](../explainers/bond-yield.md)
+
 ## Study notes
 
 ### Personal finance maths

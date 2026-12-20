@@ -13,7 +13,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from modules import MODULES, VARSITY_MODULE_URL, page_name  # noqa: E402
+from modules import EXPLAINERS, MODULE_EXPLAINERS, MODULES, VARSITY_MODULE_URL, page_name  # noqa: E402
 
 DOCS = ROOT / "docs"
 OUT = DOCS / "modules"
@@ -27,6 +27,14 @@ def chapter_id(url: str) -> str:
 
 def esc(text: str) -> str:
     return text.replace("|", "\\|").replace("[", "\\[").replace("]", "\\]")
+
+
+def explainer_block(slug):
+    names = MODULE_EXPLAINERS.get(slug, [])
+    if not names:
+        return []
+    links = " · ".join(f"[{EXPLAINERS[n]}](../explainers/{n}.md)" for n in names)
+    return [f'!!! tip "Interactive explainers"', f"    {links}", ""]
 
 
 def module_page(num, slug, title, level, summary, chapters, notes):
@@ -51,6 +59,7 @@ def module_page(num, slug, title, level, summary, chapters, notes):
         "",
         f"<div class=\"vt-tutor\" data-module=\"{slug}\" data-title=\"{title}\" data-help=\"../../ai-tutor/\"></div>",
         "",
+        *explainer_block(slug),
         notes.strip(),
         "",
         "## Chapters",

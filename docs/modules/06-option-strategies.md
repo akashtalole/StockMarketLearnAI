@@ -15,6 +15,9 @@ description: "Spreads, ratio back spreads, straddles, strangles and iron condors
 
 <div class="vt-tutor" data-module="option-strategies" data-title="Option Strategies" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Option payoff builder](../explainers/option-payoff.md) · [Option Greeks](../explainers/option-greeks.md)
+
 ## Study notes
 
 Pick a strategy by answering three questions: **which direction** do you expect, what will **volatility** do, and **how much time** is left?

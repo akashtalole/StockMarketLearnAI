@@ -15,6 +15,9 @@ description: "Forwards vs futures, margins and M2M, leverage, shorting, pricing,
 
 <div class="vt-tutor" data-module="futures-trading" data-title="Futures Trading" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Futures leverage and M2M](../explainers/futures-leverage.md)
+
 ## Study notes
 
 ### Key ideas

@@ -15,6 +15,9 @@ description: "Calls and puts, moneyness, the Greeks, volatility and the normal d
 
 <div class="vt-tutor" data-module="option-theory" data-title="Options Theory for Professional Trading" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Option Greeks](../explainers/option-greeks.md) · [Volatility and price ranges](../explainers/volatility-ranges.md) · [Option payoff builder](../explainers/option-payoff.md)
+
 ## Study notes
 
 ### Key ideas

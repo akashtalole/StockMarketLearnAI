@@ -15,6 +15,9 @@ description: "Candlesticks, support and resistance, volume, moving averages, ind
 
 <div class="vt-tutor" data-module="technical-analysis" data-title="Technical Analysis" data-help="../../ai-tutor/"></div>
 
+!!! tip "Interactive explainers"
+    [Candlestick anatomy](../explainers/candlestick.md)
+
 ## Study notes
 
 ### Key ideas
