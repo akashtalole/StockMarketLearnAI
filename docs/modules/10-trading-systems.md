@@ -13,6 +13,8 @@ description: "Rules-based trading: pair trading with ratios and regression, cale
 
 <div class="vp-summary" data-module="trading-systems" data-total="16"></div>
 
+<div class="vt-tutor" data-module="trading-systems" data-title="Trading Systems" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

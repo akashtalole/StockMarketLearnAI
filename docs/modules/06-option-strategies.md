@@ -13,6 +13,8 @@ description: "Spreads, ratio back spreads, straddles, strangles and iron condors
 
 <div class="vp-summary" data-module="option-strategies" data-total="14"></div>
 
+<div class="vt-tutor" data-module="option-strategies" data-title="Option Strategies" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 Pick a strategy by answering three questions: **which direction** do you expect, what will **volatility** do, and **how much time** is left?

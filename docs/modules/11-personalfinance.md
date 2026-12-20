@@ -13,6 +13,8 @@ description: "Personal finance maths, retirement planning, mutual fund types, ev
 
 <div class="vp-summary" data-module="personalfinance" data-total="33"></div>
 
+<div class="vt-tutor" data-module="personalfinance" data-title="Personal Finance – Mutual Funds" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Personal finance maths

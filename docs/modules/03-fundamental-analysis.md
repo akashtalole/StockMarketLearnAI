@@ -13,6 +13,8 @@ description: "Read annual reports and financial statements, analyse ratios and v
 
 <div class="vp-summary" data-module="fundamental-analysis" data-total="16"></div>
 
+<div class="vt-tutor" data-module="fundamental-analysis" data-title="Fundamental Analysis" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

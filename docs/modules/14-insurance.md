@@ -13,6 +13,8 @@ description: "Behavioural traps in buying insurance, and why term and health cov
 
 <div class="vp-summary" data-module="insurance" data-total="9"></div>
 
+<div class="vt-tutor" data-module="insurance" data-title="Personal Finance – Insurance" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

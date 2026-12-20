@@ -13,6 +13,8 @@ description: "Currency pairs, bullion, energy, metals and agri commodities, elec
 
 <div class="vp-summary" data-module="commodities-currency-government-securities" data-total="20"></div>
 
+<div class="vt-tutor" data-module="commodities-currency-government-securities" data-title="Currency, Commodity, and Government Securities" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Currencies

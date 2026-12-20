@@ -1,0 +1,12 @@
+# Sandbox shared by every Varsity tutor agent.
+# Networking is limited to zerodha.com so the agent can read Varsity chapters
+# and nothing else. No package managers, no MCP servers, no secrets.
+name: varsity-tutor-env
+config:
+  type: cloud
+  networking:
+    type: limited
+    allow_package_managers: false
+    allow_mcp_servers: false
+    allowed_hosts:
+      - zerodha.com

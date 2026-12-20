@@ -13,6 +13,8 @@ description: "Build a three-statement model in Excel, with schedules and a DCF v
 
 <div class="vp-summary" data-module="financial-modelling" data-total="18"></div>
 
+<div class="vt-tutor" data-module="financial-modelling" data-title="Integrated Financial Modelling" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

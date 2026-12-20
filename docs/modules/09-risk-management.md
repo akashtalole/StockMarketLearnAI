@@ -13,6 +13,8 @@ description: "Variance and correlation, portfolio optimisation, VaR, position si
 
 <div class="vp-summary" data-module="risk-management" data-total="16"></div>
 
+<div class="vt-tutor" data-module="risk-management" data-title="Risk Management and Trading Psychology" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

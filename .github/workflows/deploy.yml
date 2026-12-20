@@ -29,6 +29,9 @@ jobs:
         run: python scripts/build_pages.py
       - name: Build site
         run: mkdocs build --strict
+        env:
+          # Repository variable (Settings → Secrets and variables → Actions → Variables).
+          TUTOR_API_URL: ${{ vars.TUTOR_API_URL }}
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

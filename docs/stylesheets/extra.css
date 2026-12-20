@@ -55,3 +55,100 @@
 .md-typeset table:not([class]) td:last-child {
   text-align: center;
 }
+
+/* ---- AI tutor panel ---- */
+.vt-off {
+  margin: 1rem 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.2rem;
+  font-size: 0.7rem;
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color--light);
+}
+
+.vt-panel {
+  margin: 1.2rem 0;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.3rem;
+}
+
+.vt-panel > summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.vt-actions {
+  margin: 0.6rem 0;
+}
+
+.md-typeset .vt-chip {
+  margin: 0 0.3rem 0.3rem 0;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.65rem;
+}
+
+.vt-log {
+  max-height: 28rem;
+  overflow-y: auto;
+}
+
+.vt-msg {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.4rem;
+  font-size: 0.75rem;
+}
+
+.vt-msg > :first-child { margin-top: 0; }
+.vt-msg > :last-child { margin-bottom: 0; }
+
+.vt-user {
+  margin-left: 15%;
+  background: var(--md-accent-fg-color--transparent);
+}
+
+.vt-bot {
+  margin-right: 5%;
+  background: var(--md-code-bg-color);
+}
+
+.vt-err {
+  background: rgba(255, 82, 82, 0.1);
+}
+
+.vt-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+}
+
+.vt-form textarea {
+  flex: 1;
+  padding: 0.4rem;
+  font: inherit;
+  font-size: 0.75rem;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--md-default-fg-color--lighter);
+  border-radius: 0.2rem;
+  resize: vertical;
+}
+
+.vt-foot {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.3rem;
+  font-size: 0.65rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.vt-new {
+  cursor: pointer;
+  color: var(--md-typeset-a-color);
+}
+
+.vt-note {
+  font-size: 0.6rem;
+  color: var(--md-default-fg-color--light);
+}

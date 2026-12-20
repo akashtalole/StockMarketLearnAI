@@ -13,6 +13,8 @@ description: "Classify market income, understand capital gains vs business incom
 
 <div class="vp-summary" data-module="markets-and-taxation" data-total="8"></div>
 
+<div class="vt-tutor" data-module="markets-and-taxation" data-title="Markets and Taxation" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 !!! warning "Rules change every year"

@@ -13,6 +13,8 @@ description: "Calls and puts, moneyness, the Greeks, volatility and the normal d
 
 <div class="vp-summary" data-module="option-theory" data-total="25"></div>
 
+<div class="vt-tutor" data-module="option-theory" data-title="Options Theory for Professional Trading" data-help="../../ai-tutor/"></div>
+
 ## Study notes
 
 ### Key ideas

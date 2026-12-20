@@ -49,6 +49,8 @@ def module_page(num, slug, title, level, summary, chapters, notes):
         "",
         f"<div class=\"vp-summary\" data-module=\"{slug}\" data-total=\"{len(chapters)}\"></div>",
         "",
+        f"<div class=\"vt-tutor\" data-module=\"{slug}\" data-title=\"{title}\" data-help=\"../../ai-tutor/\"></div>",
+        "",
         notes.strip(),
         "",
         "## Chapters",
