@@ -78,6 +78,8 @@ class Company:
     is_financial: bool = False
     notes: list[str] = field(default_factory=list)
     source: str = "Yahoo Finance"
+    fx: pd.Series | None = None  # set when the statements were converted from another currency
+    ebit_only: bool = False      # Yahoo's operating income was unusable, so EBIT stands in for it
 
     @property
     def market_cap(self) -> float:
@@ -108,6 +110,7 @@ class _Cache:
 
 _prices = _Cache(900)
 _companies = _Cache(3600)
+_quarters = _Cache(3600)
 
 
 def normalise_symbol(text: str, market: str = "NSE") -> str:
@@ -119,6 +122,8 @@ def normalise_symbol(text: str, market: str = "NSE") -> str:
         raise DataError(f"'{symbol[:20]}' isn't a valid symbol.")
     if symbol == DEMO or symbol.startswith("^") or "=" in symbol or symbol.endswith((".NS", ".BO")):
         return symbol
+    if symbol.isdigit():
+        raise DataError(f"{symbol} looks like a BSE scrip code. Use the BSE symbol instead, for example RELIANCE for 500325.")
     return symbol + MARKETS.get(market, "")
 
 
@@ -191,7 +196,7 @@ def get_company(symbol: str) -> Company:
     return _companies.get(symbol, lambda: _fetch_company(symbol))
 
 
-def normalise_statements(*tables: pd.DataFrame) -> pd.DataFrame:
+def normalise_statements(*tables: pd.DataFrame, needed=("net_income", "total_assets", "equity"), how="any") -> pd.DataFrame:
     """Merge raw Yahoo statements into one frame: fiscal years down, FIELDS across."""
     tables = [t for t in tables if t is not None and not t.empty]
     if not tables:
@@ -206,7 +211,7 @@ def normalise_statements(*tables: pd.DataFrame) -> pd.DataFrame:
     out.index = pd.DatetimeIndex(out.index)
     out = out.sort_index()
     # Yahoo often lists an older year with almost every value missing.
-    return out.dropna(subset=["net_income", "total_assets", "equity"])
+    return out.dropna(subset=list(needed), how=how)
 
 
 def yearly_rates(fx: pd.Series, years: pd.DatetimeIndex) -> pd.Series:
@@ -217,6 +222,17 @@ def yearly_rates(fx: pd.Series, years: pd.DatetimeIndex) -> pd.Series:
     """
     average = pd.Series([fx[y - pd.DateOffset(years=1):y].mean() for y in years], index=years)
     return average * fx.iloc[-1] / average.iloc[-1]
+
+
+def operating_income_unusable(statements: pd.DataFrame) -> bool:
+    """Whether Yahoo's operating income leaves out major costs.
+
+    EBIT normally exceeds operating income, because it adds other income. When operating
+    income is far above EBIT year after year (HCL Technologies), costs are missing from it.
+    A single bad year is different: that's usually an impairment inside EBIT.
+    """
+    ratio = (statements["operating_income"] / statements["ebit"].where(statements["ebit"] > 0)).dropna()
+    return len(ratio) >= 2 and ratio.median() > 1.25
 
 
 def already_converted(statements: pd.DataFrame, shares: float, book_value, rate: float) -> bool:
@@ -231,9 +247,14 @@ def already_converted(statements: pd.DataFrame, shares: float, book_value, rate:
     return abs(np.log(ours / book_value)) < abs(np.log(ours * rate / book_value))
 
 
-def oddities(statements: pd.DataFrame, shares: float, info: dict, currency: str) -> list[str]:
+def oddities(statements: pd.DataFrame, shares: float, info: dict, currency: str, lender: bool = False) -> list[str]:
     """Warn when the annual figures are far from Yahoo's recent ones, as after a demerger or one-off gain."""
     last, found = statements.iloc[-1], []
+    book, stated = last["equity"] / shares, info.get("bookValue")
+    if lender and stated and stated > 0 and not 0.8 < book / stated < 1.25:
+        # Book value drives a lender's whole valuation, so a gap that's minor elsewhere matters here.
+        return [f"Check book value before relying on this: the annual accounts give {book:,.2f} a share, but Yahoo's own latest figure is {stated:,.2f} ({currency}). "
+                "Use the figure from the bank's results, because P/B, return on equity and the valuation all depend on it."]
     for label, ours, theirs in (("book value", last["equity"] / shares, info.get("bookValue")), ("profit", last["net_income"] / shares, info.get("trailingEps"))):
         if theirs and np.isfinite(ours) and (ours * theirs < 0 or not 0.5 < ours / theirs < 2):
             found.append(f"{ours:,.2f} against {theirs:,.2f} for {label}")
@@ -276,6 +297,7 @@ def _fetch_company(symbol: str) -> Company:
     sector = info.get("sector") or "Unknown"
     industry = info.get("industry") or "Unknown"
     reported = info.get("financialCurrency") or currency
+    converted = None
     if reported and currency and reported != currency:
         try:
             fx = get_prices(f"{reported}{currency}=X", "10y").frame["Close"]
@@ -289,12 +311,57 @@ def _fetch_company(symbol: str) -> Company:
             statements[money] = statements[money].mul(rates, axis=0)
             notes.append(f"Reports in {reported}. The latest year is converted to {currency} at today's rate of {fx.iloc[-1]:.2f}, "
                          f"and earlier years in line with the exchange rate at the time, so growth is in {currency} terms.")
-    notes += oddities(statements, shares, info, currency)
+            converted = fx
+    ebit_only = operating_income_unusable(statements)
+    if ebit_only:
+        statements["operating_income"] = statements["ebit"]
+        notes.append("Yahoo's operating income leaves out major costs for this company, so EBIT, which includes other income, is used instead.")
+    notes += oddities(statements, shares, info, currency, is_lender(sector, industry, statements))
     if len(statements) < 3:
         notes.append(f"Only {len(statements)} year(s) of statements are available, so trends are weak.")
     return Company(symbol, info.get("longName") or info.get("shortName") or symbol, sector,
                    industry, currency, float(price), float(shares),
-                   statements, is_lender(sector, industry, statements), notes)
+                   statements, is_lender(sector, industry, statements), notes, fx=converted, ebit_only=ebit_only)
+
+
+def get_quarters(co: Company) -> pd.DataFrame:
+    """Recent quarters in FIELDS form, oldest first. Yahoo leaves gaps, which stay as NaN."""
+    if co.symbol == DEMO:
+        return demo_quarters()
+    return _quarters.get(co.symbol, lambda: _fetch_quarters(co))
+
+
+def _fetch_quarters(co: Company) -> pd.DataFrame:
+    import yfinance as yf
+
+    try:
+        ticker = yf.Ticker(co.symbol)
+        frame = normalise_statements(ticker.quarterly_income_stmt, ticker.quarterly_balance_sheet, needed=["revenue", "net_income"], how="all")
+    except Exception as error:
+        raise DataError(f"Yahoo Finance didn't return quarterly results for {co.symbol}.") from error
+    if co.ebit_only:
+        frame["operating_income"] = frame["ebit"]
+    if co.fx is not None and len(frame):  # translate each quarter at its own average rate
+        rates = pd.Series([co.fx[q - pd.DateOffset(months=3):q].mean() for q in frame.index], index=frame.index)
+        money = [c for c in frame.columns if c != "shares"]
+        frame[money] = frame[money].mul(rates, axis=0)
+    return frame
+
+
+def latest_year(co: Company, quarters: pd.DataFrame) -> tuple[pd.Series, str]:
+    """The last twelve months if four unbroken quarters exist, otherwise the last fiscal year."""
+    annual, four = co.statements.iloc[-1].copy(), quarters.tail(4)
+    label = f"FY{co.statements.index[-1].year % 100:02d}"
+    flows = ["revenue", "net_income"] + ([] if co.is_financial else ["operating_income", "da"])
+    unbroken = len(four) == 4 and all(80 <= d <= 100 for d in np.diff(four.index).astype("timedelta64[D]").astype(int))
+    if not unbroken or four[flows].isna().any().any() or four.index[-1] <= co.statements.index[-1]:
+        return annual, label
+    annual[flows] = four[flows].sum()
+    for item in ("total_debt", "cash", "equity", "minority"):  # balance sheets come half-yearly
+        known = quarters[item].dropna()
+        if len(known) and known.index[-1] > co.statements.index[-1]:
+            annual[item] = known.iloc[-1]
+    return annual, f"12 months to {four.index[-1]:%b %Y}"
 
 
 # --------------------------------------------------------------------- demo data
@@ -357,3 +424,15 @@ def demo_company() -> Company:
     price = float(demo_prices().frame["Close"].iloc[-1])
     return Company(DEMO, "Demo Industries (synthetic)", "Industrials", "Specialty Manufacturing", "INR", price,
                    22 * cr, frame[list(FIELDS)], False, ["Invented company for trying the tools offline."], "Synthetic demo data")
+
+
+def demo_quarters() -> pd.DataFrame:
+    """Eight invented quarters that add up to the demo company's last two fiscal years."""
+    annual = demo_company().statements
+    dates = pd.DatetimeIndex(["2024-06-30", "2024-09-30", "2024-12-31", "2025-03-31", "2025-06-30", "2025-09-30", "2025-12-31", "2026-03-31"])
+    split = np.array([.235, .245, .255, .265])
+    flows = ["revenue", "cogs", "sga", "operating_income", "ebit", "interest", "pretax", "tax", "net_income", "da"]
+    out = pd.DataFrame(np.nan, index=dates, columns=list(FIELDS))
+    for i, year in enumerate((-2, -1)):
+        out.loc[dates[4 * i:4 * i + 4], flows] = np.outer(split, annual[flows].iloc[year])
+    return out

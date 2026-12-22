@@ -1,0 +1,12 @@
+{
+  "name": "stockmarketlearn",
+  "owner": { "name": "StockMarketLearnAI" },
+  "metadata": { "description": "Equity research plugins for Indian markets (NSE and BSE)" },
+  "plugins": [
+    {
+      "name": "india-equities",
+      "source": "./plugins/india-equities",
+      "description": "Comps, DCF, quarterly results, initiation reports, company profiles and data packs for NSE and BSE companies"
+    }
+  ]
+}

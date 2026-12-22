@@ -228,7 +228,7 @@ def peers(symbols: list[str]) -> dict:
             best = len(known) > 1 and ok(col[i]) and col[i] == (known.max() if better > 0 else known.min())
             cells.append(Cell(show(col[i]), "good" if best else ""))
         rows.append(cells)
-    unusual = [f"{co.name}'s annual accounts don't match its recent figures, so its ratios may mislead; open it above for details." for co, _, _ in good if any(n.startswith("Treat") for n in co.notes)]
+    unusual = [f"{co.name}'s annual accounts don't match its recent figures, so its ratios may mislead; open it above for details." for co, _, _ in good if any(n.startswith(("Treat", "Check")) for n in co.notes)]
     return {"peer_table": table(["Company", "Market value", *[x[0] for x in items]], rows), "peer_note": " ".join([x for x in found if isinstance(x, str)] + unusual)}
 
 

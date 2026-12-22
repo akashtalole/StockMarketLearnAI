@@ -198,3 +198,37 @@ def test_demergers_and_one_offs_are_flagged(co):
     assert data.oddities(s, shares, {"bookValue": book, "trailingEps": eps * 1.3}, "INR") == []
     assert "profit" in data.oddities(s, shares, {"bookValue": book, "trailingEps": -5}, "INR")[0]
     assert "book value" in data.oddities(s, shares, {"bookValue": book / 3, "trailingEps": eps}, "INR")[0]
+
+
+def test_lenders_get_a_stricter_book_value_check(co):
+    s, shares = co.statements, co.shares
+    book, eps = float(s.equity.iloc[-1]) / shares, float(s.net_income.iloc[-1]) / shares
+    info = {"bookValue": book / 1.34, "trailingEps": eps}  # HDFC Bank's gap
+    assert data.oddities(s, shares, info, "INR") == []
+    assert "book value" in data.oddities(s, shares, info, "INR", lender=True)[0]
+
+
+def test_operating_income_that_misses_costs_is_replaced(co):
+    s = co.statements.copy()
+    assert not data.operating_income_unusable(s)
+    s.iloc[1, s.columns.get_loc("operating_income")] *= 3          # one odd year isn't enough
+    assert not data.operating_income_unusable(s)
+    s["operating_income"] = s["ebit"] * 1.8                         # HCL's pattern
+    assert data.operating_income_unusable(s)
+
+
+def test_last_twelve_months(co):
+    q = data.demo_quarters()
+    later = q.copy()
+    later.index = later.index + pd.DateOffset(months=6) + pd.offsets.MonthEnd(0)
+    latest, label = data.latest_year(co, later)
+    assert label == "12 months to Sep 2026" and latest.revenue == pytest.approx(later.revenue.tail(4).sum())
+    assert data.latest_year(co, q)[1] == "FY26"                     # nothing newer than the annual report
+    assert data.latest_year(co, later.drop(later.index[-2]))[1] == "FY26"  # a gap: don't add up
+    later.iloc[-3, later.columns.get_loc("operating_income")] = np.nan
+    assert data.latest_year(co, later)[1] == "FY26"
+
+
+def test_bse_scrip_codes_get_a_helpful_message():
+    with pytest.raises(data.DataError, match="BSE symbol"):
+        data.normalise_symbol("500325", "BSE")
