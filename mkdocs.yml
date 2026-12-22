@@ -77,6 +77,7 @@ extra_javascript:
   - javascripts/progress.js
   - javascripts/tutor.js
   - javascripts/explainers.js
+  - javascripts/quiz.js
 
 extra:
   ai_tutor:
@@ -98,6 +99,7 @@ nav:
       - Bond prices and yields: explainers/bond-yield.md
       - Diversification: explainers/diversification.md
       - Position sizing simulator: explainers/position-sizing.md
+  - Quizzes: quizzes.md
   - AI tutor: ai-tutor.md
   - Modules:
       - "1. Introduction to Stock Markets": modules/01-introduction-to-stock-markets.md

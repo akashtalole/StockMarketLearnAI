@@ -548,3 +548,105 @@
 }
 
 .md-typeset details.vx-table > summary { text-align: left; }
+
+/* ---- Module quizzes ---- */
+.vq-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset fieldset.vq-q {
+  margin: 0 0 0.8rem;
+  padding: 0.6rem 0.9rem 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.3rem;
+}
+
+.md-typeset fieldset.vq-q > legend {
+  padding: 0 0.3rem;
+  font-weight: 700;
+}
+
+.md-typeset .vq-q.is-right { border-color: #0aac23; }
+.md-typeset .vq-q.is-wrong { border-color: #dc3c3d; }
+
+.vq-opt {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  margin: 0.2rem 0;
+  padding: 0.25rem 0.4rem;
+  border-radius: 0.2rem;
+  cursor: pointer;
+}
+
+.vq-opt:hover { background: var(--md-accent-fg-color--transparent); }
+
+.vq-opt input {
+  margin-top: 0.2rem;
+  accent-color: #257de0;
+}
+
+.vq-opt.vq-correct {
+  background: rgba(10, 172, 35, 0.12);
+}
+
+.vq-opt.vq-correct::after {
+  content: "✓ correct answer";
+  margin-left: auto;
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.vq-opt.vq-chosen-wrong {
+  background: rgba(220, 60, 61, 0.12);
+}
+
+.vq-opt.vq-chosen-wrong::after {
+  content: "✗ your answer";
+  margin-left: auto;
+  font-size: 0.6rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.md-typeset .vq-explain {
+  margin: 0.4rem 0 0.2rem;
+  font-size: 0.7rem;
+}
+
+.vq-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.md-typeset .vq-foot .md-button { margin: 0; }
+.md-typeset .vq-foot .md-button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.vq-count {
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.vq-result {
+  margin: 0 0 0.8rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.75rem;
+  border-left: 4px solid;
+  border-radius: 0.2rem;
+  outline: none;
+}
+
+.vq-result.is-pass { border-color: #0aac23; background: rgba(10, 172, 35, 0.08); }
+.vq-result.is-fail { border-color: #f18a59; background: rgba(241, 138, 89, 0.1); }
+
+.vq-badge { font-size: 0.7rem; white-space: nowrap; }
+.vq-badge.is-pass { font-weight: 700; }

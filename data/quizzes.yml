@@ -1,0 +1,723 @@
+# Module quizzes. Original questions written for this site.
+# The first option is the correct one; the quiz shuffles options and questions
+# on every attempt. Avoid facts that change often (tax rates, lot sizes, limits).
+
+introduction-to-stock-markets:
+  - q: Who regulates the securities markets in India?
+    options: [SEBI, RBI, NSE, NSDL]
+    explain: SEBI regulates securities markets and protects investors. RBI runs monetary policy and banking, NSE is an exchange, and NSDL is a depository.
+  - q: What does a depository such as NSDL or CDSL do?
+    options:
+      - Holds your securities electronically on your behalf
+      - Executes your buy and sell orders on the exchange
+      - Sets the repo rate
+      - Decides which companies can list
+    explain: A depository holds shares in demat form. Your broker routes orders; the depository records who owns what.
+  - q: A company sells its shares to the public for the first time through
+    options: [an IPO, a buyback, a stock split, a dividend]
+    explain: An initial public offering (IPO) happens in the primary market. After listing, shares trade between investors in the secondary market.
+  - q: Buying shares of a listed company from another investor on NSE happens in the
+    options: [secondary market, primary market, money market, grey market]
+    explain: The secondary market is where existing shares change hands between investors. The company receives no money from these trades.
+  - q: The Nifty 50 weights its constituents by
+    options: [free-float market capitalisation, share price, revenue, equal weights]
+    explain: Larger companies by free-float market cap (shares available to the public × price) carry more weight in the index.
+  - q: A stock at ₹1,000 announces a 1:1 bonus issue. Around the ex-date its price will typically
+    options: ["adjust to about ₹500", "rise to about ₹2,000", "stay at ₹1,000", "fall to zero"]
+    explain: You get one extra share for each share you hold, so the share count doubles and the price roughly halves. Your holding's value is about the same.
+  - q: Which order type is designed to execute right away, but doesn't guarantee the price?
+    options: [Market order, Limit order, Stop-loss limit order, Good-till-cancelled limit order]
+    explain: A market order fills at the best available price, which can drift in a fast or illiquid market. A limit order protects the price but may not fill.
+  - q: Why does the exchange's clearing corporation matter to you as an investor?
+    options:
+      - It guarantees settlement, so you don't bear the risk of the other side defaulting
+      - It tells you which stocks to buy
+      - It sets the brokerage you pay
+      - It decides IPO prices
+    explain: The clearing corporation stands between buyers and sellers and guarantees that trades settle.
+
+technical-analysis:
+  - q: Which is a core assumption of technical analysis?
+    options:
+      - Price already reflects the information available
+      - Prices move randomly with no trends
+      - Only quarterly earnings move prices
+      - Volume never matters
+    explain: Technical analysis studies how price moves, on the view that price discounts what is known and tends to trend.
+  - q: A candle where the close is below the open is
+    options: [bearish, bullish, always a doji, a gap]
+    explain: Close below open means sellers gained ground over the session, which is usually drawn as a red candle.
+  - q: A hammer is meaningful as a bullish reversal signal when it appears
+    options: [after a downtrend, after an uptrend, in the middle of a sideways range, on any day]
+    explain: Reversal patterns need a move to reverse. The same shape after an uptrend is a hanging man, a bearish signal.
+  - q: A doji, where the open and close are almost equal, signals
+    options: [indecision between buyers and sellers, strong buying, strong selling, a guaranteed reversal]
+    explain: Neither side won the session. A doji means more after a strong trend, and still needs confirmation.
+  - q: A breakout above resistance is more trustworthy when it comes with
+    options: [above-average volume, very low volume, a doji, an RSI of exactly 50]
+    explain: Volume shows conviction. Breakouts on thin volume fail more often.
+  - q: An RSI reading above 70 is traditionally read as
+    options: [overbought, oversold, neutral, a volume signal]
+    explain: RSI runs from 0 to 100; readings above 70 are called overbought and below 30 oversold. In strong trends RSI can stay overbought for a long time.
+  - q: Which are common Fibonacci retracement levels?
+    options: ["38.2%, 50% and 61.8%", "10%, 20% and 30%", "33%, 66% and 99%", "25%, 75% and 100%"]
+    explain: Pullbacks within a trend often pause near 38.2%, 50% or 61.8% of the previous move.
+  - q: When should you decide a trade's stop-loss?
+    options: [Before you enter the trade, After the trade moves against you, Only once the trade is in profit, Never; stop-losses hurt returns]
+    explain: Deciding the exit before entry keeps the decision free of fear and hope, and tells you the risk-reward up front.
+
+fundamental-analysis:
+  - q: Which financial statement shows a company's position at a single point in time?
+    options: [Balance sheet, Profit and loss statement, Cash flow statement, Directors' report]
+    explain: The balance sheet is a snapshot on a date. The P&L and the cash flow statement cover a period.
+  - q: The balance sheet always satisfies
+    options:
+      - Assets = liabilities + shareholders' equity
+      - Assets = revenue − expenses
+      - Equity = assets + liabilities
+      - Profit = cash − debt
+    explain: Everything a company owns is funded either by what it owes (liabilities) or by its owners (equity).
+  - q: The DuPont analysis splits ROE into
+    options:
+      - Net profit margin × asset turnover × equity multiplier
+      - P/E × P/B × dividend yield
+      - Revenue × EBITDA × tax rate
+      - Debt × interest rate × capex
+    explain: It shows whether ROE comes from profitability, efficiency or leverage.
+  - q: Two companies report the same ROE, but one has much more debt. Which statement is right?
+    options:
+      - The leveraged company's ROE is riskier
+      - Both are equally risky
+      - The leveraged company is always the better investment
+      - Debt has no effect on ROE
+    explain: Leverage boosts ROE through the equity multiplier, but debt must be serviced in bad years too.
+  - q: The P/E ratio is
+    options:
+      - Share price ÷ earnings per share
+      - Earnings ÷ revenue
+      - Share price ÷ book value per share
+      - Share price ÷ sales per share
+    explain: It shows how much the market pays for each ₹1 of annual profit.
+  - q: In a DCF valuation, raising the discount rate (all else equal) makes the value
+    options: [lower, higher, unchanged, negative]
+    explain: Future cash flows are divided by a bigger number, so their present value falls.
+  - q: '"Margin of safety" means'
+    options:
+      - Buying well below your estimate of intrinsic value
+      - Always using a stop-loss
+      - Holding at least 20 stocks
+      - Buying only large-cap stocks
+    explain: Valuations are estimates. A wide gap between price and value protects you if your estimate is wrong.
+  - q: Which of these is a red flag in due diligence?
+    options:
+      - A large share of promoter holdings pledged
+      - Consistently positive operating cash flow
+      - Low debt relative to equity
+      - An unqualified audit report
+    explain: Heavy pledging can force promoters to sell if the share price falls, and it may signal financial stress.
+
+futures-trading:
+  - q: What problem of forward contracts do exchange-traded futures solve?
+    options:
+      - Counterparty default risk and poor liquidity
+      - Forwards have no expiry date
+      - Forwards can only be used for stocks
+      - Forwards can't be used to go short
+    explain: Futures are standardised and the clearing corporation guarantees them, so you can exit easily and don't depend on the other party.
+  - q: Mark-to-market (M2M) means
+    options:
+      - Profit or loss is settled into your account every day
+      - Profit or loss is settled only at expiry
+      - Your broker sets the settlement price
+      - Margins never change
+    explain: Each day's gain or loss moves in or out of your margin account at the settlement price.
+  - q: Your margin is 10% of the contract value. Roughly what share of that margin does a 3% adverse move cost you?
+    options: ["30%", "3%", "10%", "0.3%"]
+    explain: Leverage is 10×, so a 3% move in price is about a 30% move relative to your margin.
+  - q: Index futures usually trade above spot mainly because of
+    options: [the cost of carry (interest net of dividends), brokerage charges, taxes, low liquidity]
+    explain: Holding the underlying until expiry has a financing cost, which the futures price reflects. Arbitrage keeps the gap in line.
+  - q: To hedge a ₹10 lakh portfolio with a beta of 1.2 using Nifty futures, you'd short futures worth about
+    options: ["₹12 lakh", "₹10 lakh", "₹8.3 lakh", "₹1.2 lakh"]
+    explain: Hedge value = beta × portfolio value = 1.2 × ₹10 lakh.
+  - q: Price rising together with rising open interest usually suggests
+    options: [new long positions, short covering, long unwinding, new short positions]
+    explain: Rising open interest means new contracts are being opened. With price rising, buyers are the aggressive side.
+  - q: Shorting a futures contract lets you
+    options:
+      - Profit from a falling price without owning the underlying
+      - Trade without posting margin
+      - Hold the position forever without rolling over
+      - Avoid losses if the price rises
+    explain: A short futures position gains when the price falls and loses when it rises, without limit.
+  - q: Stock futures positions held until expiry in India settle by
+    options: [physical delivery of the shares, cash only, automatic cancellation, automatic rollover]
+    explain: Stock derivatives are physically settled, so either close the position before expiry or be ready to deliver or receive the shares.
+
+option-theory:
+  - q: The buyer of a call option has
+    options:
+      - The right, but not the obligation, to buy at the strike price
+      - The obligation to buy at the strike price
+      - The obligation to sell at the strike price
+      - The right to sell at the strike price
+    explain: The buyer pays a premium for the right. The seller takes on the obligation.
+  - q: The most an option buyer can lose is
+    options: [the premium paid, an unlimited amount, the strike price, the margin blocked]
+    explain: If the option expires worthless, the buyer loses only the premium.
+  - q: With Nifty at 24,000, a 23,500 call option is
+    options: [in the money, out of the money, at the money, worthless]
+    explain: A call is in the money when the spot price is above the strike. This one has ₹500 of intrinsic value.
+  - q: What is the breakeven at expiry for a long 24,000 call bought at a premium of ₹150?
+    options: ["24,150", "23,850", "24,000", "150"]
+    explain: A call buyer breaks even at strike + premium.
+  - q: Time decay (theta) works hardest against
+    options:
+      - At-the-money options close to expiry
+      - Deep in-the-money options with months to expiry
+      - Futures contracts
+      - Options with no time value left
+    explain: Time value is largest at the money and drains fastest in the last days before expiry.
+  - q: The delta of a deep in-the-money call is close to
+    options: ["1", "0", "−1", "0.5"]
+    explain: A deep ITM call moves almost one-for-one with the underlying.
+  - q: Annual volatility is 16%. Roughly what is a 1 standard-deviation move over 25 trading days?
+    options: ["About 5%", "About 16%", "About 1.6%", "About 25%"]
+    explain: Volatility scales with the square root of time. 16% × √(25/252) ≈ 5%.
+  - q: Vega measures how an option's premium responds to
+    options: [a 1% change in volatility, one day passing, a change in delta, a change in interest rates]
+    explain: Higher volatility makes both calls and puts more valuable, and vega quantifies that.
+
+option-strategies:
+  - q: A bull call spread is built by
+    options:
+      - Buying a lower-strike call and selling a higher-strike call
+      - Buying an at-the-money call and an at-the-money put
+      - Selling an out-of-the-money call and an out-of-the-money put
+      - Buying a higher-strike call and selling a lower-strike call
+    explain: The sold call lowers the cost and caps the profit.
+  - q: A long straddle makes money when
+    options: [the price moves sharply in either direction, the price stays still, volatility falls, time passes quietly]
+    explain: You own both a call and a put, so you need a move big enough to cover both premiums.
+  - q: The maximum loss on a short strangle is
+    options: [unlimited, the premium received, the gap between strikes, zero]
+    explain: You've sold uncovered options on both sides, so a big move either way can cause large losses.
+  - q: An iron condor fits a view that the market will be
+    options:
+      - Range-bound, with risk you want capped
+      - Strongly bullish
+      - Strongly bearish
+      - About to become very volatile
+    explain: It's a short strangle with protective wings bought further out, which caps the loss.
+  - q: A bear call spread is entered for
+    options: [a net credit, a net debit, zero cost, unlimited profit potential]
+    explain: You sell a lower-strike call (more premium) and buy a higher-strike call (less), so you collect a credit.
+  - q: The put–call ratio (PCR) is usually calculated as
+    options:
+      - Put open interest ÷ call open interest
+      - Call premium ÷ put premium
+      - Strike price ÷ spot price
+      - Put delta ÷ call delta
+    explain: PCR compares put and call positions, and extreme readings are often read as contrarian sentiment signals.
+  - q: A 24,000/24,200 bull call spread costs a net ₹90. What is the maximum profit per unit?
+    options: ["₹110", "₹200", "₹90", "Unlimited"]
+    explain: Maximum profit = strike gap − net premium = 200 − 90.
+  - q: Which three things should drive your choice of option strategy?
+    options:
+      - Your view on direction, volatility and time to expiry
+      - Only the stock's past returns
+      - Only the premium
+      - Only the lot size
+    explain: The same view on direction calls for different strategies depending on what you expect from volatility and time.
+
+markets-and-taxation:
+  - q: Income from trading futures and options is usually treated as
+    options: [non-speculative business income, capital gains, salary, speculative business income]
+    explain: F&O trading is classified as non-speculative business income, even if you trade as a hobby.
+  - q: Income from intraday equity trading is treated as
+    options: [speculative business income, long-term capital gains, salary, exempt income]
+    explain: Equity trades opened and closed on the same day without delivery are speculative business income.
+  - q: Profit from selling shares you held in your demat account is taxed under
+    options: [capital gains, salary, income from house property, speculative business income]
+    explain: Delivery-based investing produces capital gains, short-term or long-term.
+  - q: Whether a capital gain is short-term or long-term depends on
+    options: [how long you held the asset, the size of the profit, your broker, which exchange you used]
+    explain: The holding period decides the classification. The thresholds and rates are set by law and can change.
+  - q: Why file your return on time even in a year with trading losses?
+    options:
+      - So you can carry the loss forward and set it off against future income
+      - There's no benefit
+      - It guarantees a refund
+      - It lowers your brokerage
+    explain: Most losses can be carried forward only if the return is filed by the due date.
+  - q: For F&O traders, "turnover" for tax purposes is
+    options:
+      - Worked out from trade-wise profits and losses, not the contract value
+      - The total contract value of all trades
+      - The margin you used
+      - The brokerage you paid
+    explain: Turnover follows a specific method and decides whether a tax audit applies.
+  - q: If you're an Indian resident holding foreign stocks, you should
+    options:
+      - Disclose them, and the income from them, in your tax return
+      - Ignore them; they're taxed only abroad
+      - Report them only if you sell
+      - Report them only if they rose in value
+    explain: Residents must disclose foreign assets and income in their return.
+
+commodities-currency-government-securities:
+  - q: A USD/INR quote of 83 means
+    options: ["$1 costs ₹83", "₹1 costs $83", "83 dollars buy one rupee", "an interest rate of 83 basis points"]
+    explain: USD is the base currency and INR the quote currency.
+  - q: Under interest rate parity, a currency's forward rate differs from spot mainly because of
+    options: [the interest rate differential between the two currencies, trade volumes, broker spreads, taxes]
+    explain: The higher-interest currency trades at a forward discount, which offsets the interest gap.
+  - q: When market yields rise, existing bond prices
+    options: [fall, rise, don't change, double]
+    explain: New bonds pay more, so older bonds must get cheaper until their yields match.
+  - q: Which bond's price is most sensitive to a change in yields, all paying the same coupon?
+    options: [A 30-year bond, A 2-year bond, A 91-day treasury bill, They're all equally sensitive]
+    explain: Longer maturity means higher duration, so prices swing more for the same change in yields.
+  - q: Treasury bills
+    options:
+      - Are issued at a discount and redeemed at face value
+      - Pay a monthly coupon
+      - Are equity instruments
+      - Never mature
+    explain: The difference between the discounted issue price and the face value is the return.
+  - q: An inverted yield curve means
+    options:
+      - Short-term yields are higher than long-term yields
+      - Long-term yields are higher than short-term yields
+      - All maturities yield the same
+      - Yields are negative
+    explain: An inverted curve is unusual and is often read as a sign of slowing growth or tight policy.
+  - q: Gold prices tend to get support when
+    options:
+      - Real interest rates fall or uncertainty rises
+      - Real interest rates rise sharply
+      - Crude oil inventories fall
+      - The monsoon is good
+    explain: Gold pays no interest, so lower real rates reduce the cost of holding it, and it's often sought as a safe haven.
+  - q: Before trading a commodity futures contract you should know its
+    options:
+      - Lot size, tick value, margin, expiry and delivery terms
+      - Price only
+      - Exchange name only
+      - Return over the last year only
+    explain: The contract specification decides your exposure, the margin you need and what happens at expiry.
+
+risk-management:
+  - q: Diversification can remove
+    options: [unsystematic (company-specific) risk, systematic (market) risk, all risk, interest-rate risk entirely]
+    explain: Company-specific risks cancel out across holdings. Market-wide risk remains.
+  - q: A correlation of −1 between two stocks means they
+    options: [move in exactly opposite directions, move exactly together, are unrelated, have the same volatility]
+    explain: Perfect negative correlation lets you combine them into a portfolio with much lower volatility.
+  - q: A 95% one-day Value at Risk of ₹1 lakh means
+    options:
+      - On 95% of days, the loss shouldn't exceed ₹1 lakh
+      - The maximum possible loss is ₹1 lakh
+      - You lose ₹1 lakh on 95% of days
+      - There's a 5% chance of a ₹1 lakh profit
+    explain: VaR says nothing about how bad the other 5% of days can get.
+  - q: With a 50% win rate and an average win twice the average loss, what is the Kelly fraction?
+    options: ["25%", "50%", "10%", "2%"]
+    explain: Kelly = W − (1 − W) / R = 0.5 − 0.5 / 2 = 0.25.
+  - q: Why do traders often bet only a fraction of the Kelly amount?
+    options:
+      - The inputs are uncertain, and full Kelly brings severe drawdowns
+      - Kelly sizing is not allowed by exchanges
+      - Kelly sizing always loses money
+      - Kelly ignores the win rate
+    explain: Overestimating your edge with full Kelly can be ruinous, and half or quarter Kelly is much smoother.
+  - q: The disposition effect is the tendency to
+    options:
+      - Sell winners too early and hold losers too long
+      - Buy only after losses
+      - Trade too rarely
+      - Ignore all news
+    explain: It comes from loss aversion. Pre-set exits counter it.
+  - q: A strategy's equity curve drawdowns tell you most about
+    options: [how painful the strategy is to stick with, its exact future returns, the brokerage you'll pay, nothing useful]
+    explain: Deep drawdowns test discipline and capital, whatever the average return.
+  - q: The efficient frontier is the set of portfolios that
+    options:
+      - Give the highest expected return for each level of risk
+      - Contain only index stocks
+      - Have equal weights
+      - Have zero volatility
+    explain: Portfolios below the frontier take on risk without being paid for it.
+
+trading-systems:
+  - q: Pair trading is
+    options:
+      - A market-neutral trade, long one stock and short a related one when their relationship stretches
+      - Buying two stocks from the same sector
+      - Trading options on two indices
+      - Buying on NSE and selling on BSE
+    explain: It bets on the relationship reverting, not on the market's direction.
+  - q: In pair trading, the ADF test checks whether
+    options: [the regression residuals are stationary, a stock is overbought, the stocks are liquid, brokerage is low]
+    explain: Stationary residuals suggest the spread tends to revert to its mean, which the trade relies on.
+  - q: The error ratio used to time a pair trade is
+    options:
+      - The current residual ÷ the standard error of the residuals
+      - Price ÷ earnings per share
+      - Win rate ÷ loss rate
+      - Beta ÷ correlation
+    explain: It's a z-score for how stretched the relationship is now.
+  - q: Look-ahead bias in a backtest means
+    options:
+      - Using data that wasn't available when the trade would have been placed
+      - Testing on too little data
+      - Ignoring brokerage
+      - Trading only in the morning
+    explain: It makes backtests look better than any real-time strategy could be.
+  - q: Survivorship bias comes from
+    options:
+      - Testing only on stocks that still exist today
+      - Using too many indicators
+      - Trading too often
+      - Using stop-losses
+    explain: Delisted and failed companies drop out, which inflates historical returns.
+  - q: Overfitting a trading system means
+    options:
+      - Tuning parameters until history looks perfect, so the system fails on new data
+      - Using too few trades in the backtest
+      - Keeping position sizes small
+      - Testing on out-of-sample data
+    explain: Keep some data aside that you never tune on, and test on it at the end.
+  - q: A momentum portfolio typically
+    options:
+      - Ranks stocks by recent return, holds the top names and rebalances on a schedule
+      - Buys the worst performers of the last year
+      - Holds the same stocks forever
+      - Trades only options
+    explain: It bets that recent winners keep outperforming for a while.
+  - q: A calendar spread trades
+    options:
+      - The price difference between two expiries of the same underlying
+      - Two different stocks in the same sector
+      - The same stock on two exchanges
+      - A stock and its options
+    explain: It profits when the gap between near and far contracts moves in your favour.
+
+personalfinance:
+  - q: A mutual fund's NAV is
+    options:
+      - The per-unit value of the fund's net assets
+      - The fund's annual profit
+      - The minimum SIP amount
+      - The fund's expense ratio
+    explain: NAV = (assets − liabilities) ÷ units outstanding, calculated daily.
+  - q: Why does a direct plan cost less than a regular plan of the same fund?
+    options:
+      - It pays no distributor commission, so its expense ratio is lower
+      - It holds different stocks
+      - Regular plans are tax-free
+      - Direct plans have no fund manager
+    explain: Same portfolio, lower costs, so direct plans earn more over time.
+  - q: ₹1 lakh grows to ₹2 lakh in 6 years. What is the CAGR, roughly?
+    options: ["About 12.2%", "About 16.7%", "About 100%", "About 6%"]
+    explain: CAGR = (2 / 1)^(1/6) − 1 ≈ 12.2%. Simple division (100% ÷ 6) overstates it.
+  - q: Rolling returns are more informative than a single point-to-point return because they
+    options:
+      - Show how consistent returns were across many start dates
+      - Always look higher
+      - Ignore bad years
+      - Include dividends twice
+    explain: A single period can flatter or punish a fund depending on the start and end dates.
+  - q: The Sharpe ratio measures
+    options:
+      - Excess return per unit of total risk
+      - Return per unit of downside risk only
+      - How closely a fund tracks its index
+      - The fund's expense ratio
+    explain: Sharpe = (fund return − risk-free rate) ÷ standard deviation. The Sortino ratio uses downside risk only.
+  - q: The two main risks in debt funds are
+    options:
+      - Interest-rate (duration) risk and credit risk
+      - Equity market risk only
+      - No risk at all
+      - Currency risk only
+    explain: Longer duration means bigger NAV swings when rates move, and lower-rated bonds carry default risk.
+  - q: An index fund should mainly be judged on
+    options: [tracking error and cost, beating its index, its manager's stock picks, its number of holdings]
+    explain: Its job is to match the index cheaply.
+  - q: XIRR is the right measure of return for
+    options:
+      - Investments with irregular cash flows, such as SIPs
+      - A single lump sum held for exactly one year
+      - Comparing expense ratios
+      - Measuring volatility
+    explain: XIRR accounts for the timing of every cash flow in and out.
+
+innerworth:
+  - q: A trade should mainly be judged by
+    options:
+      - Whether you followed your trading plan
+      - Whether it made money
+      - What other traders did
+      - How quickly it closed
+    explain: A good process can lose and a bad one can win. Over many trades, process decides results.
+  - q: Refusing to accept a small loss often
+    options: [turns it into a large loss, guarantees it recovers, makes it tax-free, makes no difference]
+    explain: Holding losers in hope is how small, planned losses become account-threatening ones.
+  - q: The best defence against fear and greed in the moment is
+    options:
+      - Following rules you wrote in advance
+      - Trading bigger to recover faster
+      - Stopping your trading journal
+      - Following tips from social media
+    explain: Decisions made before the trade, in a calm state, are less driven by emotion.
+  - q: A trading journal mainly helps you
+    options:
+      - Spot patterns in your own behaviour and mistakes
+      - Predict the market
+      - Lower brokerage
+      - Avoid taxes
+    explain: Reviewing what you did and why reveals repeated errors that the P&L alone hides.
+  - q: After a run of losses, a disciplined response is to
+    options:
+      - Reduce position size and review your process
+      - Double your size to win it back
+      - Abandon your plan for a new one each day
+      - Stop reviewing trades
+    explain: Smaller size protects capital and confidence while you work out whether the problem is the strategy or its execution.
+  - q: Overconfidence is most likely to creep in after
+    options: [a string of winning trades, a string of losing trades, a market holiday, reading a textbook]
+    explain: Recent success can make traders take bigger, less careful bets.
+  - q: Patience in trading mostly means
+    options:
+      - Waiting for the setups your plan calls for
+      - Trading every day
+      - Holding every position until it's profitable
+      - Ignoring stop-losses
+    explain: Much of a trader's edge comes from not taking trades outside the plan.
+  - q: Sizing positions so that no single trade can badly hurt your account also protects your
+    options: [confidence and decision-making, brokerage costs, tax rate, internet connection]
+    explain: Big losses damage both capital and the clear thinking needed for the next trade.
+
+financial-modelling:
+  - q: An integrated financial model links
+    options:
+      - The P&L, balance sheet and cash flow statement, so changes in assumptions flow through all three
+      - Only the P&L to the share price
+      - The share price to the dividend
+      - Only the cash flow statement to the valuation
+    explain: A change in any assumption should update all three statements and the valuation.
+  - q: Net block equals
+    options:
+      - Gross block − accumulated depreciation
+      - Gross block + capex
+      - Revenue − depreciation
+      - Total assets − total liabilities
+    explain: The asset schedule tracks gross block, depreciation and net block over time.
+  - q: In the reserves schedule, closing reserves equal
+    options:
+      - Opening reserves + profit after tax − dividends
+      - Opening reserves + revenue
+      - Profit after tax − capex
+      - Opening reserves − debt
+    explain: Profit that isn't paid out as dividends adds to reserves.
+  - q: Free cash flow to the firm (FCFF) is
+    options:
+      - EBIT × (1 − tax rate) + depreciation and amortisation − capex − change in working capital
+      - Net profit + dividends
+      - Revenue − EBITDA
+      - EBITDA + capex
+    explain: It's the cash available to all capital providers, both debt and equity.
+  - q: WACC uses the after-tax cost of debt because
+    options:
+      - Interest is tax-deductible, which creates a tax shield
+      - Debt is always cheaper than equity
+      - Lenders pay the company's taxes
+      - Equity is tax-free
+    explain: Each ₹1 of interest reduces taxable profit, so debt effectively costs less.
+  - q: Using CAPM, the cost of equity is
+    options:
+      - Risk-free rate + beta × equity risk premium
+      - Dividend ÷ price
+      - Interest rate × (1 − tax rate)
+      - Earnings growth + inflation
+    explain: Investors expect the risk-free rate plus compensation for market risk, scaled by beta.
+  - q: If the terminal growth rate is set close to the discount rate, the DCF value
+    options:
+      - Balloons, so the result should be treated with suspicion
+      - Becomes more accurate
+      - Doesn't change
+      - Becomes negative
+    explain: The terminal value formula divides by (r − g), so as g approaches r the value explodes.
+  - q: A three-statement model "balances" when
+    options:
+      - Total assets equal total liabilities plus equity in every year
+      - Revenue equals expenses
+      - Cash equals profit
+      - Debt equals equity
+    explain: If it doesn't balance, a link between the statements is broken.
+
+insurance:
+  - q: Which insurance should come first in most financial plans?
+    options:
+      - Term life and health insurance
+      - Endowment plans
+      - ULIPs
+      - Money-back policies
+    explain: Pure protection gives the most cover for the money. Investment-linked policies mix two jobs and usually do both worse.
+  - q: A term insurance policy
+    options:
+      - Pays the sum assured only if the insured person dies during the term
+      - Always returns your premiums
+      - Is mainly an investment product
+      - Pays out at the end of the term in all cases
+    explain: >-
+      That's why it's cheap: it's pure protection.
+  - q: Why are "return of premium" term plans much more expensive?
+    options:
+      - The returned premium is paid for through a much higher premium
+      - They provide more cover
+      - They're tax-free
+      - The insurer is not allowed to profit from them
+    explain: There is no free lunch. The extra premium invested yourself would usually do better.
+  - q: In health insurance, a room-rent sub-limit can
+    options:
+      - Reduce how much of the whole hospital bill gets paid
+      - Only cap the room charge itself
+      - Never affect a claim
+      - Increase the sum insured
+    explain: Many policies reduce related charges proportionately if you pick a room above the limit, so read this clause carefully.
+  - q: A super top-up health policy is
+    options:
+      - A cheaper way to get high cover above a deductible
+      - A policy that pays only for outpatient care
+      - A life insurance rider
+      - A savings plan
+    explain: It pays once total claims in a year cross the deductible, which keeps the premium low.
+  - q: Not disclosing an existing health condition in the proposal form
+    options: [can lead to a claim being rejected, has no consequences, lowers the premium safely, increases the cover]
+    explain: Disclose everything truthfully. Non-disclosure is a common reason claims are denied.
+  - q: A "perverse incentive" in insurance selling refers to
+    options:
+      - Commission-driven selling that pushes high-margin products over suitable ones
+      - Discounts for healthy people
+      - Tax benefits on premiums
+      - No-claim bonuses
+    explain: Ask who benefits from a recommendation before you buy.
+  - q: The human life value method sizes term cover based on
+    options:
+      - The income your dependants would lose
+      - Your age only
+      - The premium you can afford
+      - Your current bank balance only
+    explain: Cover should replace future income and pay off liabilities.
+
+sector-analysis:
+  - q: Which metric is specific to banks?
+    options: [Net interest margin (NIM), EBITDA per tonne, RevPAR, Same-store sales growth]
+    explain: NIM measures the spread a bank earns between lending and borrowing.
+  - q: RevPAR (revenue per available room) is a key metric for
+    options: [hotels, cement makers, banks, IT services companies]
+    explain: It combines occupancy and room rates in one number.
+  - q: EBITDA per tonne is most useful for comparing
+    options: [cement and steel companies, hotels, banks, insurers]
+    explain: For commodity producers, profit per unit of volume shows cost efficiency and pricing power.
+  - q: A high CASA ratio is good for a bank because
+    options:
+      - Current and savings deposits are a cheap source of funds
+      - It means the bank lends more to companies
+      - It means bad loans are low
+      - It raises the capital adequacy ratio directly
+    explain: Cheaper deposits support a higher net interest margin.
+  - q: For an IT services company, constant-currency revenue growth removes the effect of
+    options: [exchange-rate movements, employee attrition, new deal wins, tax changes]
+    explain: It shows underlying business growth separate from rupee moves.
+  - q: In life insurance, persistency measures
+    options:
+      - The share of policies still paying premiums after a period
+      - The claim settlement speed
+      - The number of agents
+      - The investment return on premiums
+    explain: Policies that lapse early hurt profitability and can signal mis-selling.
+  - q: Which sector is typically the most cyclical?
+    options: [Steel, FMCG staples, Pharmaceuticals, Electricity utilities]
+    explain: Steel demand and prices swing with industrial activity and global cycles.
+  - q: For a real estate developer, pre-sales measures
+    options:
+      - The value of new bookings in a period
+      - Revenue recognised in the P&L
+      - The land bank's market value
+      - Rental income from offices
+    explain: Revenue is often recognised later, as projects complete, so bookings are a better guide to demand.
+
+social-stock-exchanges-sses:
+  - q: A Social Stock Exchange is
+    options:
+      - A separate segment on a stock exchange where social enterprises raise money
+      - A new stock exchange for small companies only
+      - A platform for trading crypto assets
+      - A government fund for charities
+    explain: It brings listed-market disclosure and transparency to the social sector.
+  - q: Investors in Zero Coupon Zero Principal (ZCZP) instruments get
+    options:
+      - Neither interest nor their principal back; in effect it's a donation
+      - A fixed coupon every year
+      - Their principal back with no interest
+      - Equity shares in the organisation
+    explain: ZCZP lets donors fund verified social work through the exchange.
+  - q: ZCZP instruments are issued by
+    options: [not-for-profit organisations, listed for-profit companies, the central government, banks]
+    explain: Not-for-profit organisations registered on the SSE use them.
+  - q: The social impact of an organisation raising money on an SSE is
+    options:
+      - Assessed by an independent social auditor
+      - Never checked
+      - Measured only by its share price
+      - Self-declared with no review
+    explain: Independent assessment is central to the SSE's credibility.
+  - q: For-profit social enterprises on an SSE can raise money through
+    options:
+      - Equity, debt and social impact funds, like other listed entities
+      - ZCZP instruments only
+      - Donations only
+      - Nothing; only not-for-profits can raise money
+    explain: For-profit social enterprises use the regular capital-raising routes, with social impact disclosure on top.
+
+national-pension-scheme:
+  - q: The National Pension System is regulated by
+    options: [PFRDA, SEBI, RBI, IRDAI]
+    explain: The Pension Fund Regulatory and Development Authority oversees NPS.
+  - q: The NPS Tier II account is
+    options:
+      - An optional, more flexible savings account
+      - The mandatory core pension account
+      - An insurance policy
+      - A fixed deposit
+    explain: Tier I is the core pension account with withdrawal restrictions; Tier II is optional and more liquid.
+  - q: In NPS, asset class E invests in
+    options: [equities, corporate bonds, government securities, alternative assets]
+    explain: The asset classes are E (equity), C (corporate debt), G (government securities) and A (alternatives).
+  - q: The "Auto choice" option in NPS
+    options:
+      - Follows a lifecycle mix that reduces equity as you get older
+      - Keeps 100% in equity forever
+      - Lets you trade stocks yourself
+      - Invests only in gold
+    explain: Active choice lets you set the mix yourself; Auto choice adjusts it by age.
+  - q: Under the NPS exit rules, part of the corpus at retirement generally has to be used to
+    options: [buy an annuity, buy government bonds, repay home loans, pay tax in advance]
+    explain: The annuity provides a regular pension. The exact limits have changed over time, so check the current PFRDA rules.
+  - q: NPS Vatsalya is an account
+    options:
+      - Opened by parents or guardians for minors
+      - For senior citizens only
+      - For corporate employers only
+      - For non-resident Indians only
+    explain: It lets parents start retirement saving for their children early.
+  - q: Compared with equity mutual funds, NPS generally has
+    options:
+      - Very low costs, but restricted liquidity and a compulsory annuity
+      - Higher costs and full liquidity
+      - Guaranteed returns
+      - No equity exposure
+    explain: Low cost and discipline are its strengths; restricted withdrawals are the trade-off.
