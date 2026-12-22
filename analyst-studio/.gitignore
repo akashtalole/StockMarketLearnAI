@@ -1,0 +1,10 @@
+*.py[cod]
+.states
+.web
+.web/
+.states/
+*.db
+__pycache__/
+.pytest_cache/
+.venv/
+assets/external/

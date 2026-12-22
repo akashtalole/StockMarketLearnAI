@@ -1,0 +1,28 @@
+name: Claude plugin tests
+
+on:
+  push:
+    branches: [main]
+    paths: ["plugins/**", ".claude-plugin/**", "scripts/sync_quantkit.py", "analyst-studio/quantkit/**", ".github/workflows/claude-plugins.yml"]
+  pull_request:
+    paths: ["plugins/**", ".claude-plugin/**", "scripts/sync_quantkit.py", "analyst-studio/quantkit/**", ".github/workflows/claude-plugins.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: plugins/*/requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends libreoffice-calc
+      - run: pip install -r plugins/india-equities/requirements.txt -r plugins/kite-portfolio/requirements.txt pytest
+      - run: pytest -q tests
+        working-directory: plugins/india-equities
+      - run: pytest -q tests
+        working-directory: plugins/kite-portfolio

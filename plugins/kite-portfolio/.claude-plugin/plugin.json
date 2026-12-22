@@ -1,0 +1,9 @@
+{
+  "name": "kite-portfolio",
+  "version": "0.1.0",
+  "description": "Review your Zerodha portfolio and use exchange market data through Kite MCP. Read-only: placing, changing or cancelling orders, GTTs and alerts is blocked.",
+  "author": { "name": "StockMarketLearnAI" },
+  "repository": "https://github.com/akashtalole/StockMarketLearnAI",
+  "license": "MIT",
+  "keywords": ["zerodha", "kite", "portfolio", "nse", "bse"]
+}
