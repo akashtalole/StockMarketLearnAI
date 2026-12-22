@@ -15,6 +15,10 @@ The site has:
 
 > Varsity's lessons are © Zerodha, and reproducing them is not permitted. This project collects **chapter titles and links only**. It does not copy lesson text or images. It is unofficial and is not investment advice.
 
+## Analyst Studio
+
+[`analyst-studio/`](analyst-studio/) is a separate Python app with advanced technical and fundamental analysis tools: a scored technical view, backtesting, forensic accounting scores, DCF valuation, pairs and portfolio analysis. See its README to run it.
+
 ## Repository layout
 
 ```
