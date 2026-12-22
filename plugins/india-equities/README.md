@@ -47,7 +47,7 @@ For research and learning, not investment advice. A person should review anythin
 `scripts/quantkit/` is a copy of `analyst-studio/quantkit`. Edit it there, then:
 
 ```bash
-python scripts/sync_quantkit.py
+python ../../scripts/sync_quantkit.py
 ```
 
 ```bash

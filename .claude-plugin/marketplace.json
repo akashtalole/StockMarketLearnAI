@@ -1,12 +1,21 @@
 {
   "name": "stockmarketlearn",
-  "owner": { "name": "StockMarketLearnAI" },
-  "metadata": { "description": "Equity research plugins for Indian markets (NSE and BSE)" },
+  "owner": {
+    "name": "StockMarketLearnAI"
+  },
+  "metadata": {
+    "description": "Equity research plugins for Indian markets (NSE and BSE)"
+  },
   "plugins": [
     {
       "name": "india-equities",
       "source": "./plugins/india-equities",
       "description": "Comps, DCF, quarterly results, initiation reports, company profiles and data packs for NSE and BSE companies"
+    },
+    {
+      "name": "kite-portfolio",
+      "source": "./plugins/kite-portfolio",
+      "description": "Review a Zerodha portfolio and use exchange market data through Kite MCP. Read-only: it can't trade"
     }
   ]
 }

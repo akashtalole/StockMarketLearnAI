@@ -31,6 +31,12 @@ claude plugin marketplace add akashtalole/StockMarketLearnAI
 claude plugin install india-equities@stockmarketlearn
 ```
 
+[`plugins/kite-portfolio/`](plugins/kite-portfolio/) reviews a Zerodha portfolio through Zerodha's official Kite MCP. It's read-only by design: orders, GTTs and alerts are blocked.
+
+```bash
+claude plugin install kite-portfolio@stockmarketlearn
+```
+
 ## Repository layout
 
 ```

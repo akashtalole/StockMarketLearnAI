@@ -1,4 +1,4 @@
-# Copied from analyst-studio/quantkit by sync_quantkit.py. Edit the original, not this file.
+# Copied from analyst-studio/quantkit by scripts/sync_quantkit.py. Edit the original, not this file.
 """Intrinsic value: driver-based DCF, reverse DCF, Monte Carlo, residual income and cross-checks."""
 from __future__ import annotations
 

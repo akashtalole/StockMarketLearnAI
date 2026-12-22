@@ -32,7 +32,7 @@ def run(capsys, *args):
 
 
 def test_the_bundled_library_is_current():
-    subprocess.run([sys.executable, PLUGIN / "scripts" / "sync_quantkit.py", "--check"], check=True)
+    subprocess.run([sys.executable, PLUGIN.parent.parent / "scripts" / "sync_quantkit.py", "--check"], check=True)
 
 
 @needs_office

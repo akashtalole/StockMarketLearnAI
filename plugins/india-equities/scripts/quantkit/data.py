@@ -1,4 +1,4 @@
-# Copied from analyst-studio/quantkit by sync_quantkit.py. Edit the original, not this file.
+# Copied from analyst-studio/quantkit by scripts/sync_quantkit.py. Edit the original, not this file.
 """Market data: Yahoo Finance through yfinance, plus a synthetic offline demo.
 
 Statements are normalised to one set of field names, and converted to the

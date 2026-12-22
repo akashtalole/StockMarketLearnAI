@@ -1,4 +1,4 @@
-# Copied from analyst-studio/quantkit by sync_quantkit.py. Edit the original, not this file.
+# Copied from analyst-studio/quantkit by scripts/sync_quantkit.py. Edit the original, not this file.
 """Ratios, DuPont, and the quality, distress and earnings-manipulation scores."""
 from __future__ import annotations
 
