@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from quantkit import backtest as bt
-from quantkit import data, patterns, signals, volatility
+from quantkit import data, patterns, screener, signals, volatility, watch
 from quantkit import fundamentals as fun
 from quantkit import indicators as ind
 from quantkit import portfolio as pf
@@ -327,3 +327,41 @@ def portfolio(symbols: list[str], period: str, risk_free: float, cap: float) -> 
         "risk": table(["Portfolio", "Estimated return", "Volatility", "Sharpe", "Diversification", "VaR 95%", "VaR 95%, tail-adjusted", "Expected shortfall", "Worst day"], risk),
         "corr": table(["Correlation", *corr.columns], [[Cell(i, strong=True), *[Cell(num(x), bg=shade(x, 1) if i != j else "transparent") for j, x in corr.loc[i].items()]] for i in corr.index]),
     }
+
+
+# ------------------------------------------------------------------ screener and watchlist
+
+CHECKED = {"confirmed": ("Fits", "good"), "doubtful": ("Doubtful", "bad"), "unchecked": ("No accounts", "")}
+
+
+def screen(filters: dict, exchange: str, check: bool) -> dict:
+    """Matches for the filters. With `check`, the first 15 are recalculated from their accounts."""
+    r, cover = screener.screen(filters, exchange), screener.coverage(exchange)
+    if not r["rows"]:
+        raise data.DataError("No company passes all of these filters. Loosen one of them.")
+    checks = {c["symbol"]: c for c in screener.verify([x["symbol"] for x in r["rows"][:15]], filters)} if check else {}
+    rows = []
+    for x in r["rows"]:
+        c = checks.get(x["symbol"])
+        why = "" if not c else "; ".join(c["misses"]) or ("Figures may be distorted" if c["warnings"] else "")
+        verdict = ([Cell(*CHECKED[c["status"]]), why] if c else ["Not checked", ""]) if check else []
+        rows.append([Cell(short(x["symbol"]), strong=True), *verdict, x["name"], price(x["price"]), big(x["market_value"] * 1e7) if x["market_value"] else NONE, num(x["pe"], 1), num(x["pb"], 1), pct(x["dividend_yield"]), Cell(pct(x["year_change"], 0, True), tone(x["year_change"])), pct(x["from_high"], 0),
+                     *([c["piotroski"] or NONE if c else NONE] if check else [])])
+    shown, total = len(rows), r["total"]
+    missing = cover["listed"] - cover["with_market_value"]
+    return {"table": table(["Symbol", *(["Accounts", "Where it misses"] if check else []), "Company", "Price", "Market value", "P/E", "P/B", "Dividend yield", "1 year", "From 52-week high", *(["F-score"] if check else [])], rows),
+            "summary": f"{total:,} {'company passes' if total == 1 else 'companies pass'}" + (f". The largest {shown} are shown" if total > shown else "") + ".", "criteria": " · ".join(screener.describe(r["filters"])),
+            "gap": f"{missing:,} of {cover['listed']:,} {exchange} listings have no market value on Yahoo, so a size filter can't see them. Most are tiny, but large companies drop out at times. A company missing here hasn't necessarily failed."}
+
+
+def watchlist(symbols: list[str], days: int) -> dict:
+    w = watch.watch(symbols, days)
+    rows, calm = [], []
+    for s in w["stocks"]:
+        if s["events"]:
+            rows.append([Cell(short(s["symbol"]), strong=True), price(s["price"], s["currency"]), Cell(pct(s["day"], 1, True), tone(s["day"])), Cell(pct(s["period"], 1, True), tone(s["period"])), ". ".join(e["text"] for e in s["events"]) + "."])
+        else:
+            calm.append(f"{short(s['symbol'])} ({pct(s['period'], 1, True)})")
+    n = w["nifty"]
+    return {"table": table(["Stock", "Price", "Last session", f"{days} sessions", "What happened"], rows), "calm": f"Nothing unusual: {', '.join(calm)}." if calm else "", "problem": " ".join(w["failed"]),
+            "subtitle": f"Nifty 50: {pct(n['day'], 1, True)} in the last session, {pct(n['period'], 1, True)} over {days} sessions" if n else "The Nifty 50 isn't available right now"}

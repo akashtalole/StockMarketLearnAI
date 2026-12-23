@@ -57,3 +57,5 @@ Give a valuation range and the reasoning. Add a rating or a price target only if
 - Facts, management's claims and your judgement are clearly separated.
 - Charts have titles, units and sources.
 - Read it as someone who owns the stock, then as someone who has sold it. Fix what each would object to.
+
+Then get a second opinion. Run `numbers-checker` and `thesis-challenger` on the finished draft, at the same time. Fix what's wrong, answer the challenges in the risks section, and tell the user what's still open. For long filings, use a `filings-reader` for each document while you gather.

@@ -114,6 +114,21 @@ _companies = _Cache(3600)
 _quarters = _Cache(3600)
 
 
+def patiently(fetch, usable=lambda x: True, tries: int = 3, wait: float = 1.0):
+    """Call `fetch` until its result is usable. Yahoo rejects some requests, mostly in bursts."""
+    for attempt in range(tries):
+        try:
+            result = fetch()
+            if usable(result):
+                return result
+        except Exception:
+            if attempt == tries - 1:
+                raise
+        if attempt < tries - 1:
+            time.sleep(wait * (attempt + 1))
+    return result
+
+
 def normalise_symbol(text: str, market: str = "NSE") -> str:
     """'reliance' on NSE -> 'RELIANCE.NS'. Indices, FX and suffixed symbols pass through."""
     symbol = (text or "").strip().upper()
@@ -276,12 +291,16 @@ def _fetch_company(symbol: str) -> Company:
 
     try:
         ticker = yf.Ticker(symbol)
-        info = ticker.info or {}
+        info = patiently(lambda: yf.Ticker(symbol).info or {}, lambda i: i.get("currency") or i.get("quoteType") == "NONE")
         statements = normalise_statements(ticker.income_stmt, ticker.balance_sheet, ticker.cashflow)
     except Exception as error:
         raise DataError(f"Yahoo Finance didn't return financials for {symbol}. Try again, or use the demo data.") from error
     if statements.empty:
         raise DataError(f"No financial statements found for {symbol}. Indices, funds and some small companies have none.")
+
+    if not info.get("currency"):
+        # Without it there's no telling whether the accounts need converting, so don't guess.
+        raise DataError(f"Yahoo Finance didn't say which currency {symbol} trades in. Try again in a minute.")
 
     notes: list[str] = []
     price = info.get("currentPrice") or info.get("regularMarketPrice")

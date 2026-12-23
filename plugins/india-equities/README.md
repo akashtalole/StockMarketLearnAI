@@ -10,9 +10,24 @@ A Claude plugin for researching companies listed on NSE and BSE. It covers the w
 | `/india-equities:initiate TITAN` | Full research report with models |
 | `/india-equities:one-pager TITAN` | Company profile |
 | `/india-equities:data-pack` | Excel data pack from annual reports, offer documents or a data room |
+| `/india-equities:screen low debt, high returns` | Search all of NSE or BSE, with matches checked against their accounts |
+| `/india-equities:watchlist TCS INFY ITC` | What's unusual in your stocks, and why |
 | `/india-equities:market-data TCS` | Figures, with Indian conventions applied; the others build on it |
 
 You can also just ask: "Is HDFC Bank cheap against its peers?"
+
+## Agents
+
+Claude can hand work to these, or you can ask for one by name: "Have the thesis-challenger look at my view on Titan."
+
+| Agent | Job | Can change files? |
+|---|---|---|
+| `equity-analyst` | Researches one company from start to finish. Several can run at once | Yes |
+| `filings-reader` | Pulls facts with page numbers from annual reports and offer documents | No |
+| `numbers-checker` | Checks a finished report or model against the sources | Told not to |
+| `thesis-challenger` | Makes the best honest case against a view | Told not to |
+
+The last two exist because an author is a poor judge of their own work. Each agent uses extra tokens, so ask for them when the answer matters.
 
 ## Install
 

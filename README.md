@@ -17,11 +17,11 @@ The site has:
 
 ## Analyst Studio
 
-[`analyst-studio/`](analyst-studio/) is a separate Python app with advanced technical and fundamental analysis tools: a scored technical view, backtesting, forensic accounting scores, DCF valuation, pairs and portfolio analysis. See its README to run it.
+[`analyst-studio/`](analyst-studio/) is a separate Python app with advanced technical and fundamental analysis tools: a market screener and watchlist, a scored technical view, backtesting, forensic accounting scores, DCF valuation, pairs and portfolio analysis. See its README to run it.
 
 ## Claude plugin for NSE and BSE
 
-[`plugins/india-equities/`](plugins/india-equities/) gives Claude skills for Indian equity research: comps, DCF, quarterly results, initiation reports, company profiles and data packs. This repository is also the marketplace that serves it:
+[`plugins/india-equities/`](plugins/india-equities/) gives Claude skills for Indian equity research: screening, comps, DCF, quarterly results, initiation reports, company profiles and data packs, plus four agents that research a company, read filings, check figures and challenge a view. This repository is also the marketplace that serves it:
 
 ```bash
 claude plugin marketplace add akashtalole/StockMarketLearnAI

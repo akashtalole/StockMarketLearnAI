@@ -4,15 +4,16 @@ from __future__ import annotations
 import reflex as rx
 
 from quantkit import backtest as bt
+from quantkit import screener
 
 from .components import BAD, GOOD, MUTED, body, columns, field, figure, grid_table, header, market_select, panel, period_select, shell, stat_grid, symbol_bar, tone_color, verdict
-from .state import Backtest, Fundamentals, Pairs, Peers, Portfolio, Technical, Valuation
+from .state import CUSTOM, DAYS, Backtest, Fundamentals, Pairs, Peers, Portfolio, Screener, Technical, Valuation, Watchlist
 from .views import OVERLAYS, WINDOWS
 
 
 def names_form(state, label: str, *extra, width: str = "24rem", button: str = "Analyse", period: bool = True) -> rx.Component:
     return rx.el.form(
-        rx.flex(field(label, rx.input(name="names", default_value=state.names, width="100%", max_length=200), width=f"min({width}, 100%)"), market_select(),
+        rx.flex(field(label, rx.input(name="names", default_value=state.names, width="100%", max_length=400), width=f"min({width}, 100%)"), market_select(),
                 period_select(state.run) if period else rx.fragment(), *extra, rx.button(button, type="submit"), gap="0.75rem", wrap="wrap", align="end"),
         on_submit=state.submit)
 
@@ -133,3 +134,33 @@ def portfolio() -> rx.Component:
         columns(panel("Weights", grid_table(s.weights)), panel("Where the risk comes from", grid_table(s.shares), note="Risk parity ignores the weight cap so that every stock can contribute equally.")),
         panel("Risk in bad times", grid_table(s.risk), note="One-day losses as a share of the portfolio. VaR 95% is exceeded on about one day in twenty; expected shortfall is the average loss on those days."),
         panel("Correlation", grid_table(s.corr)), demo=False))
+
+
+def screener_page() -> rx.Component:
+    s = Screener
+
+    def box(key: str):
+        c = screener.CRITERIA[key]
+        one = lambda side: rx.input(name=f"{key}_{side}", default_value=s.boxes[f"{key}_{side}"], key=f"{key}-{side}-{s.revision}", placeholder="any", width="100%", input_mode="decimal", aria_label=f"{c.label}, {'lowest' if side == 'low' else 'highest'}")  # noqa: E731
+        return rx.box(rx.text(c.label, rx.text.span(f" ({c.unit})", color=MUTED), size="1", margin_bottom="0.2rem"), rx.flex(one("low"), rx.text("to", size="1", color=MUTED), one("high"), gap="0.4rem", align="center"))
+    return shell("/screener", rx.el.form(
+        rx.flex(field("Start from", rx.select([*screener.PRESETS, CUSTOM], value=s.preset, on_change=s.set_preset)),
+                field("Exchange", rx.segmented_control.root(*[rx.segmented_control.item(x, value=x) for x in screener.EXCHANGES], value=s.exchange, on_change=s.set_exchange)), gap="0.75rem", wrap="wrap", align="end"),
+        rx.text(s.about, " ", rx.text.span(s.weakness, color=MUTED), size="2", max_width="80ch", margin="0.75rem 0"),
+        rx.box(*[box(k) for k in screener.CRITERIA], display="grid", grid_template_columns="repeat(auto-fill, minmax(12.5rem, 1fr))", gap="0.75rem 1.25rem"),
+        rx.button("Search", type="submit", margin_top="1rem"), on_submit=s.submit), body(
+        s, s.run, rx.box(rx.heading(s.summary, as_="h1", size="5", weight="medium"), rx.text(s.criteria, size="2", color=MUTED)),
+        rx.cond(s.checked,
+                rx.text("The first 15 were recalculated from their own accounts, allowing for small differences. “Doubtful” means our figure misses one of your limits. It isn't a verdict on the company.", size="2", color=MUTED, max_width="80ch"),
+                rx.flex(rx.button("Check the first 15 against their accounts", on_click=s.check, variant="soft"), rx.text("Screeners get figures wrong. This recalculates them and takes a few seconds.", size="2", color=MUTED), gap="0.75rem", align="center", wrap="wrap")),
+        panel("Matches", grid_table(s.table), note=s.gap), demo=False))
+
+
+def watchlist() -> rx.Component:
+    s = Watchlist
+    span = field("Look back", rx.segmented_control.root(*[rx.segmented_control.item(x, value=x) for x in DAYS], value=s.span, on_change=s.set_span))
+    return shell("/watchlist", names_form(s, "Up to 30 symbols, remembered in this browser", span, width="30rem", button="Update", period=False), body(
+        s, s.run, rx.box(rx.heading("What needs a look", as_="h1", size="6", weight="medium"), rx.text(s.subtitle, size="2", color=MUTED)),
+        rx.cond(s.problem != "", rx.text(s.problem, size="2", color=BAD)),
+        panel("Most unusual first", rx.cond(s.table.rows.length() > 0, grid_table(s.table, prose=True), rx.text("Nothing unusual in any of them.")), note="Each stock is judged against its own normal behaviour, so a 4% day counts for a calm stock and not for a wild one."),
+        rx.text(s.calm, size="2", color=MUTED), demo=False))

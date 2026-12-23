@@ -10,7 +10,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "analyst-studio" / "quantkit"
 MODULES = {
-    "india-equities": ["__init__.py", "data.py", "fundamentals.py", "valuation.py"],
+    "india-equities": ["__init__.py", "data.py", "fundamentals.py", "valuation.py", "indicators.py", "screener.py", "watch.py"],
     "kite-portfolio": ["__init__.py", "data.py", "fundamentals.py"],
 }
 NOTE = "# Copied from analyst-studio/quantkit by scripts/sync_quantkit.py. Edit the original, not this file.\n"

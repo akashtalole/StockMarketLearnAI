@@ -1,9 +1,17 @@
 {
   "name": "india-equities",
-  "version": "0.1.0",
-  "description": "Comps, DCF, quarterly results, initiation reports, company profiles and data packs for NSE and BSE companies, with Excel models that use live formulas.",
-  "author": { "name": "StockMarketLearnAI" },
+  "version": "0.2.0",
+  "description": "Research NSE and BSE companies: screening, comps, DCF, quarterly results, reports, profiles and data packs, with Excel models that use live formulas and agents that check the work.",
+  "author": {
+    "name": "StockMarketLearnAI"
+  },
   "repository": "https://github.com/akashtalole/StockMarketLearnAI",
   "license": "MIT",
-  "keywords": ["nse", "bse", "india", "equity-research", "valuation"]
+  "keywords": [
+    "nse",
+    "bse",
+    "india",
+    "equity-research",
+    "valuation"
+  ]
 }

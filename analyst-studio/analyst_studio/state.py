@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 import reflex as rx
 
 from quantkit import backtest as bt
-from quantkit import data
+from quantkit import data, screener
 
 from . import views
 from .format import Stat, Table
@@ -360,3 +360,116 @@ class Portfolio(Tool, rx.State):
     def submit(self, form: dict):
         self.names, self.risk_free, self.cap = (str(form.get(k, "")) for k in ("names", "risk_free", "cap"))
         return Portfolio.run
+
+
+FILTERS = list(screener.CRITERIA)
+CUSTOM = "Your own filters"
+DAYS = {"1 session": 1, "5 sessions": 5, "21 sessions": 21}
+
+
+def _texts(filters: dict) -> dict[str, str]:
+    """Filters as the text shown in the boxes, keyed 'pe_low', 'pe_high' and so on."""
+    out = {}
+    for key in FILTERS:
+        for side, x in zip(("low", "high"), filters.get(key, (None, None))):
+            out[f"{key}_{side}"] = "" if x is None else f"{x:.10g}"
+    return out
+
+
+class Screener(Tool, rx.State):
+    preset: str = "Quality at a fair price"
+    exchange: str = "NSE"
+    boxes: dict[str, str] = _texts(screener.PRESETS["Quality at a fair price"][2])
+    checked: bool = False
+    revision: int = 0
+    summary: str = ""
+    criteria: str = ""
+    gap: str = ""
+    table: Table = Table()
+
+    @rx.var
+    def about(self) -> str:
+        return screener.PRESETS[self.preset][0] if self.preset in screener.PRESETS else "Leave a box empty to ignore it."
+
+    @rx.var
+    def weakness(self) -> str:
+        return screener.PRESETS[self.preset][1] if self.preset in screener.PRESETS else ""
+
+    async def _go(self, force: bool, check: bool):
+        async with self:
+            boxes, exchange = dict(self.boxes), self.exchange
+
+        def work():
+            filters = {}
+            for key in FILTERS:
+                pair = [boxes.get(f"{key}_{side}", "").replace(",", "").strip() for side in ("low", "high")]
+                filters[key] = tuple(number(x, screener.CRITERIA[key].label) if x else None for x in pair)
+            return {**views.screen(filters, exchange, check), "checked": check}
+        await self._compute((exchange, check, tuple(sorted(boxes.items()))), work, force)
+
+    @rx.event(background=True)
+    async def run(self):
+        await self._go(True, False)
+
+    @rx.event(background=True)
+    async def open(self):
+        async with self:
+            check = self.checked
+        await self._go(False, check)
+
+    @rx.event(background=True)
+    async def check(self):
+        await self._go(True, True)
+
+    @rx.event
+    def set_preset(self, value: str):
+        self.preset = value
+        if value == CUSTOM:
+            return None  # keep what's in the boxes, ready to edit
+        self.boxes = _texts(screener.PRESETS[value][2])
+        self.revision += 1
+        return Screener.run
+
+    @rx.event
+    def set_exchange(self, value: str | list[str]):
+        self.exchange = str(value)
+        return Screener.run
+
+    @rx.event
+    def submit(self, form: dict):
+        boxes = {k: str(form.get(k, "")) for k in self.boxes}
+        if boxes != self.boxes:
+            self.boxes, self.preset = boxes, CUSTOM
+        return Screener.run
+
+
+class Watchlist(Tool, rx.State):
+    names: str = rx.LocalStorage("RELIANCE, TCS, HDFCBANK, INFY, ITC, TITAN", name="studio-watchlist")
+    span: str = "5 sessions"
+    calm: str = ""
+    problem: str = ""
+    table: Table = Table()
+
+    async def _go(self, force: bool):
+        async with self:
+            desk = await self.get_state(Desk)
+            names, market, days = self.names, desk.market, DAYS[self.span]
+        await self._compute((names, market, days), lambda: views.watchlist(data.parse_symbols(names, market, 1, 30), days), force)
+
+    @rx.event(background=True)
+    async def run(self):
+        await self._go(True)
+
+    @rx.event(background=True)
+    async def open(self):
+        await self._go(False)
+
+    @rx.event
+    def set_span(self, value: str | list[str]):
+        self.span = str(value)
+        return Watchlist.run
+
+    @rx.event
+    def submit(self, form: dict):
+        self.names = str(form.get("names", ""))
+        return Watchlist.run
