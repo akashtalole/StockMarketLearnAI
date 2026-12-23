@@ -22,6 +22,8 @@ Open http://localhost:3000. Enter the symbol `DEMO` to try the single-stock tool
 
 | Page | Tools |
 |---|---|
+| **Screener** | Searches every NSE or BSE listing by 12 measures, with 6 starting points that each state their weakness. Recalculates matches from their own accounts and marks the doubtful ones |
+| **Watchlist** | What's unusual in up to 30 stocks, judged against each one's normal movement, with expected results dates |
 | **Technical** | Composite score with every vote explained; candles with moving averages, Bollinger Bands, Supertrend, Ichimoku or anchored VWAP; support and resistance from swing clusters; pivots, CPR and Fibonacci; 12 candlestick patterns with how *this stock* moved after each one; Yang-Zhang volatility, a GARCH(1,1) forecast and a volatility cone; volume profile; Hurst exponent |
 | **Backtest** | 6 strategies traded at the next open with costs; settings grid; deflated Sharpe ratio (the best setting's edge, corrected for how many were tried); walk-forward testing; block bootstrap |
 | **Fundamentals** | 20 ratios by year, five-step DuPont, Piotroski F, Altman Z″ and Beneish M scores with their parts, and a peer comparison |

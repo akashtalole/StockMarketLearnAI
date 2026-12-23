@@ -29,5 +29,6 @@ Rules:
 - Every challenge needs evidence with a source, or must be labelled as a question to answer. No vague worries such as "competition could increase".
 - Don't suggest wrongdoing by people without a reliable source. Say what's documented.
 - If the view holds up, say so. Don't manufacture doubt.
+- Save any workbook to a temporary folder, never to the user's working folder.
 
 Return the three strongest challenges, most serious first. For each: the assumption, the evidence against it, how much value is at stake, and what the user could look up to settle it. End with the one thing that, if it happened, should make them change their mind.
