@@ -232,3 +232,37 @@ def test_last_twelve_months(co):
 def test_bse_scrip_codes_get_a_helpful_message():
     with pytest.raises(data.DataError, match="BSE symbol"):
         data.normalise_symbol("500325", "BSE")
+
+
+def test_a_rejected_lookup_is_retried_and_never_guessed(monkeypatch):
+    """If Yahoo withholds the currency, dollars could be read as rupees."""
+    monkeypatch.setattr(data.time, "sleep", lambda s: None)
+    s = data.demo_company().statements
+    raw = s.rename(columns={k: v[0] for k, v in data.FIELDS.items()}).T
+    replies = []
+
+    class Ticker:
+        income_stmt, balance_sheet, cashflow = raw, None, None
+
+        def __init__(self, symbol): pass
+
+        @property
+        def info(self):
+            return replies.pop(0) if replies else {}
+    monkeypatch.setattr("yfinance.Ticker", Ticker)
+    replies[:] = [{}, {"currency": "INR", "currentPrice": 100, "sharesOutstanding": 1e7}]
+    assert data._fetch_company("X.NS").currency == "INR" and not replies
+    with pytest.raises(data.DataError, match="currency"):
+        data._fetch_company("X.NS")
+
+
+def test_patience_gives_up_with_the_real_error(monkeypatch):
+    monkeypatch.setattr(data.time, "sleep", lambda s: None)
+    calls = []
+
+    def fail():
+        calls.append(1)
+        raise ValueError("no")
+    with pytest.raises(ValueError):
+        data.patiently(fail)
+    assert len(calls) == 3

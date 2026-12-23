@@ -5,6 +5,10 @@
   india.py results  TCS
   india.py comps    TCS INFY HCLTECH WIPRO --out comps.xlsx
   india.py dcf      TCS --risk-free 6.5 --premium 7 --out dcf.xlsx
+  india.py watch    TCS INFY ITC --days 5
+  india.py screen   --preset "Deep value" --check 15
+  india.py screen   --filter roe=18: --filter pe=5:25 --filter market_value=5000:
+  india.py screen   --list
 
 Symbols are NSE symbols by default. Use --market BSE for BSE. DEMO works offline.
 """
@@ -21,7 +25,7 @@ try:
     import numpy as np
     import pandas as pd
 
-    from quantkit import data, fundamentals as fun, valuation as val
+    from quantkit import data, fundamentals as fun, screener, valuation as val, watch
 except ModuleNotFoundError as missing:
     print(json.dumps({"error": f"Python package '{missing.name}' is missing.", "fix": f"pip install -r {pathlib.Path(__file__).resolve().parent.parent / 'requirements.txt'}"}))
     sys.exit(2)
@@ -99,6 +103,36 @@ def results(symbol: str) -> dict:
     }
 
 
+def span(text: str) -> tuple[str, tuple]:
+    """'pe=5:25', 'roe=18:' or 'pe=:20'."""
+    try:
+        key, limits = text.split("=", 1)
+        low, high = (float(x) if x.strip() else None for x in limits.split(":"))
+        return key.strip(), (low, high)
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"'{text}' should look like pe=5:25, roe=18: or pe=:20") from None
+
+
+def screen(a) -> dict:
+    if a.list:
+        return {"filters": {k: f"{c.label}, in {c.unit}" for k, c in screener.CRITERIA.items()}, "presets": {k: {"finds": about, "weakness": weak, "filters": f} for k, (about, weak, f) in screener.PRESETS.items()}}
+    if a.preset and a.preset not in screener.PRESETS:
+        raise data.DataError(f"No preset called '{a.preset}'. Choose from: {', '.join(screener.PRESETS)}.")
+    filters = {**(screener.PRESETS[a.preset][2] if a.preset else {}), **dict(a.filter)}
+    r = screener.screen(filters, a.market, a.limit)
+    out = {"passed": r["total"], "shown": len(r["rows"]), "criteria": screener.describe(r["filters"]), "companies": r["rows"], "unit": "market_value in INR crore", "source": "Yahoo Finance"}
+    if a.preset:
+        out["weakness"] = screener.PRESETS[a.preset][1]
+    if a.check and r["rows"]:
+        out["checked"] = screener.verify([x["symbol"] for x in r["rows"][:min(a.check, 30)]], filters)
+    try:
+        c = screener.coverage(a.market)
+        out["cannot_see"] = f"{c['listed'] - c['with_market_value']} of {c['listed']} {a.market} listings have no market value on Yahoo, so size filters skip them, sometimes including large companies."
+    except data.DataError:
+        pass
+    return out
+
+
 def percent(text: str) -> float:
     x = float(text)
     if not 0 < x < 30:
@@ -116,6 +150,11 @@ def main(argv=None) -> int:
         sub.choices[name].add_argument("--out", required=True)
     d = sub.choices["dcf"]
     d.add_argument("--risk-free", type=percent, default=0.065), d.add_argument("--premium", type=percent, default=0.07), d.add_argument("--beta", type=float)
+    sub.add_parser("watch").add_argument("symbols", nargs="+")
+    sub.choices["watch"].add_argument("--days", type=int, default=5)
+    s = sub.add_parser("screen")
+    s.add_argument("--list", action="store_true", help="show the filters and presets"), s.add_argument("--preset"), s.add_argument("--filter", type=span, action="append", default=[], help="name=low:high, either side may be empty")
+    s.add_argument("--limit", type=int, default=30), s.add_argument("--check", type=int, default=0, metavar="N", help="recalculate the first N from their accounts, up to 30")
     for c in sub.choices.values():
         c.add_argument("--market", choices=["NSE", "BSE"], default="NSE")
     a = p.parse_args(argv)
@@ -123,6 +162,10 @@ def main(argv=None) -> int:
         if a.command == "comps":
             from sheets import comps
             out = comps(list(dict.fromkeys(data.normalise_symbol(s, a.market) for s in a.symbols)), a.out)
+        elif a.command == "screen":
+            out = screen(a)
+        elif a.command == "watch":
+            out = watch.watch(list(dict.fromkeys(data.normalise_symbol(s, a.market) for s in a.symbols)), a.days)
         elif a.command == "dcf":
             from sheets import dcf
             out = dcf(data.normalise_symbol(a.symbol, a.market), a.out, a.risk_free, a.premium, a.beta)

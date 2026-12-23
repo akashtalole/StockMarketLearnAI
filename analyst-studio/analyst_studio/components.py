@@ -11,7 +11,7 @@ from .state import Desk
 
 SURFACE, LINE, INK, MUTED = "#191919", "rgba(255,255,255,0.10)", "#efefef", "#9c9c9c"
 GOOD, BAD = "#53c556", "#f0787a"
-PAGES = [("/", "Technical", "candlestick-chart"), ("/backtest", "Backtest", "history"), ("/fundamentals", "Fundamentals", "file-spreadsheet"),
+PAGES = [("/screener", "Screener", "list-filter"), ("/watchlist", "Watchlist", "eye"), ("/", "Technical", "candlestick-chart"), ("/backtest", "Backtest", "history"), ("/fundamentals", "Fundamentals", "file-spreadsheet"),
          ("/valuation", "Valuation", "scale"), ("/pairs", "Pairs", "git-compare"), ("/portfolio", "Portfolio", "pie-chart")]
 
 

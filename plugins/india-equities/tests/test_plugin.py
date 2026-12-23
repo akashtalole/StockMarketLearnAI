@@ -145,9 +145,48 @@ def test_errors_are_json(capsys):
 
 def test_skills_are_well_formed():
     found = sorted(p.parent.name for p in PLUGIN.glob("skills/*/SKILL.md"))
-    assert found == ["comps", "data-pack", "dcf", "initiate", "market-data", "one-pager", "results"]
+    assert found == ["comps", "data-pack", "dcf", "initiate", "market-data", "one-pager", "results", "screen", "watchlist"]
     for name in found:
         text = (PLUGIN / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
         assert re.match(rf"---\nname: {name}\ndescription: .{{80,1024}}\n", text), name
         for command in re.findall(r"india\.py\" (\w+)", text):
-            assert command in ("snapshot", "results", "comps", "dcf")
+            assert command in ("snapshot", "results", "comps", "dcf", "screen", "watch")
+
+
+def test_agents_are_well_formed():
+    tools = {}
+    for path in sorted(PLUGIN.glob("agents/*.md")):
+        text = path.read_text(encoding="utf-8")
+        head = re.match(r"---\nname: ([a-z-]+)\ndescription: (.{80,1024})\n(?:tools: (.+)\n)?---\n\n", text)
+        assert head and head[1] == path.stem
+        tools[path.stem] = head[3]
+    assert set(tools) == {"equity-analyst", "filings-reader", "numbers-checker", "thesis-challenger"}
+    assert tools["filings-reader"] == "Read, Grep, Glob"  # it reads untrusted documents, so it can't act on them
+    assert all("Write" not in tools[a] and "Edit" not in tools[a] for a in ("numbers-checker", "thesis-challenger"))
+
+
+def test_screen_command(capsys, monkeypatch):
+    from quantkit import screener
+    seen = {}
+
+    def fake(filters, exchange, limit):
+        seen.update(filters=filters, exchange=exchange, limit=limit)
+        return {"total": 1, "rows": [{"symbol": "DEMO", "name": "Demo"}], "filters": filters, "exchange": exchange}
+    monkeypatch.setattr(screener, "screen", fake)
+    monkeypatch.setattr(screener, "coverage", lambda e: {"listed": 10, "with_market_value": 7})
+    code, out = run(capsys, "screen", "--preset", "Deep value", "--filter", "pe=:8", "--check", "5")
+    assert code == 0 and seen["filters"]["pe"] == (None, 8) and seen["filters"]["pb"] == (0.1, 1.5)  # the filter overrides the preset
+    assert out["checked"][0]["status"] in ("confirmed", "doubtful") and out["cannot_see"].startswith("3 of 10")
+    assert "roe" in run(capsys, "screen", "--list")[1]["filters"]
+    assert run(capsys, "screen", "--preset", "Magic")[0] == 1
+
+
+@pytest.mark.parametrize("text", ["pe", "pe=5", "pe=a:b", "pe=1:2:3"])
+def test_badly_written_filters(text):
+    with pytest.raises(SystemExit):
+        india.main(["screen", "--filter", text])
+
+
+def test_watch_command(capsys):
+    code, out = run(capsys, "watch", "DEMO", "--days", "21")
+    assert code == 0 and out["stocks"][0]["symbol"] == "DEMO" and out["nifty"] is None  # offline, so no index
